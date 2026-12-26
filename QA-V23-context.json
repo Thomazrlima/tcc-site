@@ -1,0 +1,131 @@
+{
+  "Sport": {
+    "low": [
+      {
+        "name": "Ronaldo Tavares",
+        "score": 67.69108377896615,
+        "upper": 67.69108377896615,
+        "coverage": 1,
+        "sufficient": true
+      },
+      {
+        "name": "Isaac Camargo",
+        "score": 29.591868092691616,
+        "upper": 71.46352584670232,
+        "coverage": 0.581283422459893,
+        "sufficient": false
+      }
+    ],
+    "mid": [
+      "Ronaldo Tavares",
+      "Cléber",
+      "Nicolás Guerra",
+      "Vinicius Mingotti",
+      "Iván Morales"
+    ],
+    "high": [
+      "José Rivera",
+      "Nathan Fogaça",
+      "Ronaldo Tavares",
+      "Cléber",
+      "Álex Valera"
+    ],
+    "weights": {
+      "conversion": 0.3272727272727273,
+      "goals": 0.1836007130124777,
+      "shots": 0.0784313725490196,
+      "shotAccuracy": 0.09144385026737967,
+      "assists": 0.035650623885918005,
+      "passCompletion": 0.06559714795008913,
+      "passes": 0.031194295900178252,
+      "duelSuccess": 0.12976827094474153,
+      "starts": 0.0570409982174688
+    }
+  },
+  "Boca": {
+    "low": [
+      {
+        "name": "Ronaldo Tavares",
+        "score": 62.10166684290297,
+        "upper": 62.10166684290297,
+        "coverage": 1,
+        "sufficient": true
+      },
+      {
+        "name": "Isaac Camargo",
+        "score": 30.43401131437031,
+        "upper": 66.546591061295,
+        "coverage": 0.6388742025307531,
+        "sufficient": false
+      }
+    ],
+    "mid": [
+      "Ronaldo Tavares",
+      "Cléber",
+      "Nicolás Guerra",
+      "Vinicius Mingotti",
+      "Iván Morales"
+    ],
+    "high": [
+      "José Rivera",
+      "Nathan Fogaça",
+      "Ronaldo Tavares",
+      "Cléber",
+      "Álex Valera"
+    ],
+    "weights": {
+      "conversion": 0.30720630221000317,
+      "goals": 0.14248704663212436,
+      "shots": 0.09543195516548587,
+      "shotAccuracy": 0.05391949525924359,
+      "assists": 0.044059074406964854,
+      "passCompletion": 0.12512777131578018,
+      "passes": 0.06608861161044728,
+      "duelSuccess": 0.09518522434880687,
+      "starts": 0.07049451905114376
+    }
+  },
+  "Flamengo": {
+    "low": [
+      {
+        "name": "Ronaldo Tavares",
+        "score": 60.48288127294982,
+        "upper": 60.48288127294982,
+        "coverage": 1,
+        "sufficient": true
+      },
+      {
+        "name": "Isaac Camargo",
+        "score": 39.36022521419829,
+        "upper": 63.98690820073439,
+        "coverage": 0.7537331701346389,
+        "sufficient": false
+      }
+    ],
+    "mid": [
+      "Ronaldo Tavares",
+      "Nicolás Guerra",
+      "Cléber",
+      "Iván Morales",
+      "Vinicius Mingotti"
+    ],
+    "high": [
+      "José Rivera",
+      "Nathan Fogaça",
+      "Álex Valera",
+      "Ronaldo Tavares",
+      "Nicolás Guerra"
+    ],
+    "weights": {
+      "conversion": 0.18580171358629133,
+      "goals": 0.1591187270501836,
+      "shots": 0.16401468788249693,
+      "shotAccuracy": 0.06046511627906977,
+      "assists": 0.04895960832313342,
+      "passCompletion": 0.1449204406364749,
+      "passes": 0.07711138310893513,
+      "duelSuccess": 0.08127294981640147,
+      "starts": 0.07833537331701346
+    }
+  }
+}

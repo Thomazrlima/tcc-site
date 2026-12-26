@@ -36,5 +36,8 @@ export function playerClubFit(r,team,record,role=r?.role){
 }
 export function sortClubFit(a,b){
  const x=a.clubFit,y=b.clubFit;
- return Number(!!y?.sufficient)-Number(!!x?.sufficient)||(y?.sufficient&&x?.sufficient?y.lower-x.lower||y.upper-x.upper:0)||(b.fit??-1)-(a.fit??-1)||(b.minutes??-1)-(a.minutes??-1);
+ return Number(!!y?.sufficient)-Number(!!x?.sufficient)||((y?.lower??-1)-(x?.lower??-1))||((y?.coverage??-1)-(x?.coverage??-1))||(b.fit??-1)-(a.fit??-1)||(b.minutes??-1)-(a.minutes??-1);
 }
+
+// Preserve the record with strongest evidence for the requested club and role; never sum leagues.
+export function distinctClubCandidates(rows){const seen=new Set();return rows.filter(r=>!seen.has(String(r.id))&&seen.add(String(r.id)))}
