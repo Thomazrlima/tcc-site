@@ -24,3 +24,7 @@ O ranking usa indicadores observados por temporada, não garante contratação o
 
 ## Identidade visual V7
 Prancheta e seletores redesenhados, cartões de desempenho com hierarquia financeira e gráficos ampliáveis. O cache de escudos por identificador de clube permanece na edição privada autorizada; os dados e marcas não são redistribuídos neste repositório.
+
+
+## Divisões (V8)
+Os gráficos e os seletores usam nomes legíveis e identificadores de competição. As cinco marcas visuais, com manifesto de origem, ficam na edição privada em `dist/assets/leagues/`; não são redistribuídas pelo repositório público. Os valores históricos não têm associação automática à divisão.
