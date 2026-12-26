@@ -328,3 +328,12 @@ main{max-width:1580px;padding-top:28px}.head{border-bottom:1px solid var(--edge)
 #sourceCoverage,.coverage,.coverage-heading h2{scroll-margin-top:90px}
 @media(max-width:760px){.candidate-evidence-link{font-size:11px;line-height:1.3;gap:4px;margin-top:5px}.candidate-evidence-link+.candidate-context{margin-top:5px;padding-top:6px}}
 @media(max-width:360px){.candidate-evidence-link{font-size:10px}.candidate-evidence-link .ico{width:11px;height:11px;flex-basis:11px}}
+
+/* V14 · observed XI auto-filled, source and unplaced starters stay explicit. */
+.formation-footer .fill-note{flex-basis:100%;font-size:10px;line-height:1.45;color:#b2c6ce}
+.fill-candidate-note{color:#cde7ac}.fill-unplaced{margin-top:5px;border:1px solid #4b606a;background:#1b2c35;border-radius:5px;padding:5px 7px;font-size:11px;color:#d2e0e4}
+.fill-unplaced summary{cursor:pointer;color:#c3d5dc;font-weight:650}.fill-unplaced div{display:flex;gap:4px 8px;flex-wrap:wrap;margin-top:5px}
+.fill-unplaced div span{padding:3px 5px;background:#24343e;border-radius:3px;color:#c8d8de;font-size:10px}
+.unlinked-note{font-size:11px;color:#c9d4da;margin-right:8px}
+.lineup-variant{display:inline-flex;align-items:center;gap:5px;font:650 11px var(--font);color:#bcdae3;background:#203640;border:1px solid #4f6b77;border-radius:5px;padding:4px 7px;margin:5px 0 0;text-align:left}
+.lineup-variant .ico{width:11px;height:11px}.lineup-variant:hover{border-color:#b9f279;color:#e8f6da}

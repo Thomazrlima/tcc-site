@@ -28,3 +28,7 @@ Prancheta e seletores redesenhados, cartões de desempenho com hierarquia financ
 
 ## Divisões (V8)
 Os gráficos e os seletores usam nomes legíveis e identificadores de competição. As cinco marcas visuais, com manifesto de origem, ficam na edição privada em `dist/assets/leagues/`; não são redistribuídas pelo repositório público. Os valores históricos não têm associação automática à divisão.
+
+
+## V14: preenchimento automático do campo
+O XI vem de escalações observadas ou de disposição esquemática do próprio recorte, sem inferir posições táticas específicas. As bases e manifestos são versionados separadamente no repositório de pesquisa privado; para executar os testes, restaure os dados/manifestos correspondentes. `scripts/test-lineup-placement.mjs` valida a alocação; `scripts/test-autofill.cjs` e `scripts/test-macro-evidence.cjs` validam os fluxos em Chromium.
