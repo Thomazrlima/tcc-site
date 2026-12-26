@@ -20,3 +20,7 @@ Interface web de inteligência de recrutamento do TCC de Thomaz Lima: prancheta 
 O ranking usa indicadores observados por temporada, não garante contratação ou economia. As posições cadastrais e históricas são distinguidas; mapa esquemático não é mapa de calor. Goleiros não recebem nota de produção ofensiva.
 
 Ícones [Lucide](https://lucide.dev/) sob licença ISC, disponível em `dist/assets/LUCIDE-LICENSE.txt`. A pesquisa de interface se inspira em Wyscout, FotMob, Sofascore, DataMB, StatsBomb, Opta, ScoutDecision e Football Manager, sem reutilizar as interfaces proprietárias como código.
+
+
+## Identidade visual V7
+Prancheta e seletores redesenhados, cartões de desempenho com hierarquia financeira e gráficos ampliáveis. O cache de escudos por identificador de clube permanece na edição privada autorizada; os dados e marcas não são redistribuídos neste repositório.
