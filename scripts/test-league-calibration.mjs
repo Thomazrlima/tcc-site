@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {ageBand,calibratedRates,calibrationIndex,adjustedOrder} from '../dist/league-calibration.mjs';
+const d=JSON.parse(fs.readFileSync(new URL('../dist/data.json',import.meta.url))).players;
+const c=JSON.parse(fs.readFileSync(new URL('../dist/league-calibration.json',import.meta.url)));
+assert.equal(ageBand(16),'15–24');assert.equal(ageBand(40),'35+');
+const sample={...d.find(r=>r.valid&&r.minutes>=900&&r.days<=180&&r.macro==='atacante'),goals:50,minutes:1800,assists:0,valid:true};
+const a=calibratedRates({...sample,league:'BRA1'},c.tcc),b=calibratedRates({...sample,league:'BRA2'},c.tcc);
+assert(a.g>b.g);assert.equal(calibratedRates({...sample,league:'BRA4'},c.tcc),null);
+assert(c.cbf.goals.BRA1.factor>c.cbf.goals.BRA2.factor&&c.cbf.goals.BRA2.factor>c.cbf.goals.BRA3.factor&&c.cbf.goals.BRA3.factor>c.cbf.goals.BRA4.factor);
+const i=calibrationIndex(d,c.tcc),rank=adjustedOrder(d,i,[55,35,10]);assert(i.size>1000);assert(rank[0].calibrated.score<=100);assert(rank[0].calibrated.score>=rank[1].calibrated.score);assert(rank.find(r=>r.calibrated===null));assert.equal(adjustedOrder(d,i,[0,0,0])[0].calibrated,null);
+console.log('PASS liga ajusta G/90, liga fora do domínio não imputada, faixa etária separada, '+i.size+' atletas com produção calibrável.');

@@ -24,10 +24,10 @@ export function clubWeights(p,role){
  }else return null;
  const sum=Object.values(w).reduce((a,b)=>a+b,0);return Object.fromEntries(Object.entries(w).map(([k,v])=>[k,v/sum]));
 }
-export function playerClubFit(r,team,record,role=r?.role){
+export function playerClubFit(r,team,record,role=r?.role,calibration=undefined){
  const w=clubWeights(team,role);if(!r||!w||!r.valid)return null;
  const basic={assists:r.scores?.[0],goals:r.scores?.[1],starts:r.scores?.[2]};
- const rows=Object.entries(w).map(([key,weight])=>{const m=record?.metrics?.[key],p=basic[key]??m?.percentile;return {key,weight,percentile:Number.isFinite(p)?p:null,value:m?.value??(key==='goals'&&r.minutes>0?r.goals*90/r.minutes:key==='assists'&&r.minutes>0?r.assists*90/r.minutes:key==='starts'&&r.games>0?r.starts/r.games*100:null),minutes:m?.minutes??r.minutes,denominator:m?.denominator,numerator:m?.numerator,peers:m?.peers??r.peers}});
+ const rows=Object.entries(w).map(([key,weight])=>{const m=record?.metrics?.[key],cross=calibration!==undefined&&['goals','assists'].includes(key),p=cross?calibration?.points?.[key==='goals'?1:0]:basic[key]??m?.percentile;return {key,weight,basis:cross?'liga-calibrada':'liga-local',percentile:Number.isFinite(p)?p:null,value:cross?(calibration?.[key==='goals'?'g':'a']??null):m?.value??(key==='goals'&&r.minutes>0?r.goals*90/r.minutes:key==='assists'&&r.minutes>0?r.assists*90/r.minutes:key==='starts'&&r.games>0?r.starts/r.games*100:null),minutes:m?.minutes??r.minutes,denominator:m?.denominator,numerator:m?.numerator,peers:cross?calibration?.peerCount:m?.peers??r.peers}});
  const coverage=rows.reduce((a,x)=>a+(x.percentile==null?0:x.weight),0),lower=rows.reduce((a,x)=>a+(x.percentile==null?0:x.weight*x.percentile),0),upper=Math.min(100,lower+100*(1-coverage));
  // A scarce-chance forward needs confirmed conversion. For other roles require their main evidence.
  const essential=role==='Goalkeeper'?['savePct','passCompletion']:role==='Centre-Forward'||role==='Second Striker'||/Winger|Left Midfield|Right Midfield/.test(role)?['conversion']: /Defensive Midfield|Back/.test(role)?['duelSuccess','passCompletion']:['passes','passCompletion'];
