@@ -1,0 +1,11 @@
+# Entradas e saídas derivadas da pesquisa privada
+dist/*.json
+dist/*.json.gz
+dist/*.json.gz.part*
+dist/assets/verified/
+dist/assets/verified.json
+dist/assets/verified-assets.zip
+dist/assets/sport.png
+__pycache__/
+.env*
+node_modules/
