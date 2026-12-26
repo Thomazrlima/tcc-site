@@ -128,3 +128,69 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
  .hero-value .profile-score b{font-size:19px!important}
 }
 @media(max-width:360px){.head h1{font-size:23px!important}.head>.text-button,.head>.secondary{max-width:86px;font-size:10px!important}}
+
+/* V22: tactical board is a coherent match sheet; align stat baselines
+   and reveal names (rather than arbitrary ellipses) on narrow pitches. */
+.slot-short-name{display:none}
+.team-style-values{align-items:stretch;gap:0}
+.team-style-values>div{display:grid;grid-template-rows:minmax(23px,1fr) auto;align-items:end;gap:3px;padding:0 8px;border-color:#424754}
+.team-style-values>div:first-child{padding-left:0}.team-style-values>div:last-child{padding-right:0}
+.team-style-values small{align-self:end;line-height:1.2;color:#b8c2ce}
+.team-style-values b{font-variant-numeric:tabular-nums;line-height:1.1;white-space:nowrap}
+.slot .slot-code,.slot.active .slot-code{background:transparent!important;border:0!important;box-shadow:none!important}
+.slot.active .slot-name,.slot.active .slot-code{color:#17191d!important}
+.slot.active .slot-plate{background:#ff714f!important;border-color:#ff714f!important}
+.topnav #countCompare:empty{display:none}
+@media(max-width:760px){
+ #board .head{align-items:center!important;gap:8px;padding:0 0 10px!important;margin-bottom:10px!important;border-bottom:0}
+ #board .head h1{font-size:clamp(21px,5.7vw,26px)!important;line-height:1.12;letter-spacing:-.045em}
+ #board #clearBoard{width:40px;height:40px;min-height:40px;max-width:40px!important;display:grid!important;place-items:center;padding:0!important;border-radius:8px;border-color:#454c59}
+ #board #clearBoard .ico{width:18px;height:18px}
+ .clear-board-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ #board .formation-header{gap:8px;padding:10px!important}
+ #board .formation-header .club-select-wrap{gap:9px}
+ #board .formation-header .big-crest{width:37px;height:37px}
+ #board .formation-header .picker-button{height:38px!important;min-height:38px!important}
+ #board .formation-header label,#board .formation-controls label>span{font-size:10px;letter-spacing:.06em}
+ #board .team-style-strip{margin:0!important;padding:9px 10px 11px!important;border-top:1px solid #3b414b;border-bottom:0;border-radius:0;background:#242830}
+ .team-style-open{display:flex!important;justify-content:space-between;align-items:center;font-size:13px!important;gap:7px;margin-bottom:7px}
+ .team-style-open small{margin-left:auto;white-space:nowrap;font-size:10px}
+ .team-style-values{gap:0;grid-template-columns:repeat(4,minmax(0,1fr))}
+ .team-style-values>div{padding:0 5px;grid-template-rows:23px auto;gap:4px;border-right:1px solid #424754}
+ .team-style-values>div:last-child{border:0}
+ .team-style-values small{font-size:10px!important;line-height:1.15;max-width:100%;overflow-wrap:normal}
+ .team-style-values b{font-size:clamp(12px,3.65vw,17px)!important;letter-spacing:-.035em;line-height:1.12}
+ #board .pitch-wrap{padding:9px 8px!important}
+ #board .pitch-heading{margin-bottom:8px;gap:6px;align-items:center}
+ #board .pitch-heading b{font-size:12px;letter-spacing:.05em}
+ #board .pitch-heading small{font-size:9px;letter-spacing:.045em;line-height:1.35}
+ #boardCount{font-size:12px;white-space:nowrap;padding:5px 8px}
+ #board .tactical-pitch{aspect-ratio:100/126;width:100%;max-width:100%}
+ #board .slot{width:18.5%;height:15%;min-height:0;gap:3px}
+ #board .slot-core,#board .slot.filled .slot-core{width:clamp(31px,9.3vw,39px);height:clamp(34px,9.6vw,41px);border-radius:5px;box-shadow:none}
+ #board .slot.filled .avatar{object-position:50% 18%!important;object-fit:cover!important;background:#c9cfc9}
+ #board .slot-plate{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-width:0;max-width:100%;padding:3px 2px;min-height:22px;gap:2px;border-radius:4px;box-shadow:none}
+ #board .slot-name{font-family:var(--font);width:100%;text-align:center;line-height:1.12;font-size:clamp(9px,2.55vw,11px);letter-spacing:-.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ #board .slot-full-name{display:none}#board .slot-short-name{display:inline}
+ #board .slot-code{font-size:9px;font-weight:650;letter-spacing:.02em;line-height:1;padding:0;color:#d4e3d8;max-width:100%;white-space:nowrap}
+ #board .slot.active .slot-core{border:2px solid #ff714f;box-shadow:0 0 0 2px #ff714f45!important}
+ #board .slot.active .slot-code,#board .slot.active .slot-name{color:#17191d!important}
+ #board .pitch-legend{gap:7px;font-size:10px;padding:8px 3px 0}
+ #board .pitch-legend span{white-space:normal}
+ .topnav #countCompare{font-variant-numeric:tabular-nums;line-height:1.4}
+ .topnav #countCompare[data-empty="true"]{display:none}
+}
+@media(max-width:350px){
+ #board .team-style-values b{font-size:12px!important}
+ #board .team-style-values small{font-size:9px!important}
+ #board .slot-core,#board .slot.filled .slot-core{width:29px;height:32px}
+ #board .slot-code{font-size:8px}
+ #board .slot-name{font-size:8.5px}
+}
+@media(max-width:760px){
+ #board .slot-code{font-size:8px;letter-spacing:0;overflow:visible;text-overflow:clip}
+ #board .slot-short-name:is([data-length="10"],[data-length="11"],[data-length="12"],[data-length="13"],[data-length="14"]){font-size:9px;letter-spacing:-.055em}
+ #board .slot:not(.filled) .slot-name{display:none}
+ #board .slot:not(.filled) .slot-code{font-size:10px}
+}
+@media(max-width:350px){#board .slot-short-name:is([data-length="10"],[data-length="11"],[data-length="12"],[data-length="13"],[data-length="14"]){font-size:8px}}

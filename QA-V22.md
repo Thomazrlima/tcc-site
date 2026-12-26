@@ -1,0 +1,2 @@
+# Halftime V22 — Prancheta móvel
+Reproduzido o caso Boca Juniors 2025, 4-3-1-2, em viewport 390px (375px úteis): 11/11 atletas, Cavani, Merentiel, Palacios e demais titulares identificáveis, sem rolagem horizontal global. Os quatro valores do perfil de jogo têm a mesma coordenada vertical. Cabeçalho e seletores mais compactos, ação Limpar com rótulo acessível, nomes curtos só na prancheta móvel e nome completo permanece no aria-label/title. Seleção usa laranja contínuo, sem cápsula verde. Sport também visualizado em 360 e 412px. Nenhum dado alterado.
