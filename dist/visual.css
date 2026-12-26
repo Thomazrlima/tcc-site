@@ -252,3 +252,10 @@ main{max-width:1580px;padding-top:28px}.head{border-bottom:1px solid var(--edge)
 @media(max-width:360px){.head{flex-wrap:wrap}.head .text-button,.head .secondary{margin-left:auto}.head .crumb{font-size:10px}.head h1{font-size:27px}}
 .profile-primary>.panel,.profile-secondary>.panel{width:100%;box-sizing:border-box}
 @media(max-width:380px){.candidate-top{grid-template-columns:42px minmax(0,1fr);align-items:start;gap:7px}.candidate-top .avatar{width:42px;height:50px}.candidate-right{grid-column:1/-1;display:flex!important;align-items:center;justify-content:space-between;gap:7px;text-align:left;border-top:1px solid #304955;padding-top:7px}.candidate-right .candidate-actions{display:flex;gap:6px}.candidate-person h3 button{white-space:normal;text-align:left}.candidate-right .fit-badge{display:flex;align-items:baseline;gap:6px;font-size:18px}.candidate-right .fit-badge small{font-size:9px}.candidate-context{margin-top:6px}.keeper-card .candidate-right{justify-content:flex-end}}
+
+.coverage-unavailable{display:inline-block;color:#ffd4a3;font-size:11px;white-space:nowrap;padding:2px 6px;border-radius:4px;background:#513b2c;border:1px solid #76583d}
+
+/* Reserve distinct vertical strips for shirt and nameplate at narrower pitches. */
+@media(761px <= width <= 1100px){.tactical-pitch{aspect-ratio:100/132}}
+@media(max-width:760px){.tactical-pitch{aspect-ratio:100/126}}
+.tactical-pitch,.slot{scroll-margin-top:104px;scroll-margin-bottom:24px}
