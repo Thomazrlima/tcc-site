@@ -343,3 +343,21 @@ main{max-width:1580px;padding-top:28px}.head{border-bottom:1px solid var(--edge)
 .score-dialog{overflow-x:hidden;scrollbar-gutter:stable}
 .score-unavailable{display:block;color:#b8cbd2;font-size:11px;line-height:1.4;margin-top:8px;padding-top:6px;border-top:1px solid #425a64}
 .score-method{margin-top:9px}
+
+/* V17: the model-vs-observed margin is the visual focal point, not a promised saving. */
+.finance-strip:has(.value-margin),.valuation-summary .value-grid:has(.value-margin){grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.finance-strip .value-margin,.valuation-summary .value-grid .value-margin{grid-column:1/-1;display:flex;flex-direction:column;gap:3px;min-width:0;padding:10px 12px;border:1px solid #506571;background:#25343d;border-radius:7px}
+.value-margin .margin-label{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+.value-margin .margin-label small{font-family:inherit;letter-spacing:.01em;font-size:clamp(10px,1vw,13px);font-weight:750;line-height:1.2;max-width:52%;color:inherit}
+.value-margin .margin-label b,.valuation-summary .value-grid .value-margin .margin-label b,.finance-strip .value-margin .margin-label b{font-family:var(--data-font);font-size:clamp(19px,1.7vw,27px);letter-spacing:-.045em;font-weight:850;line-height:1.15;margin:0;color:inherit;white-space:nowrap}
+.value-margin span,.finance-strip .value-margin span,.valuation-summary .value-grid .value-margin span{font-size:10px;line-height:1.3;color:inherit;opacity:.85}
+.finance-strip .value-margin.positive,.valuation-summary .value-grid .value-margin.positive,.value-margin-compact.positive{color:#c7fa94;background:#233d2c;border-color:#7ab865;border-left:3px solid #9cdd69}
+.finance-strip .value-margin.negative,.valuation-summary .value-grid .value-margin.negative,.value-margin-compact.negative{color:#ffcf9a;background:#382e27;border-color:#a87844;border-left:3px solid #e4a65d}
+.value-margin.neutral,.value-margin.unavailable{color:#c3d3df}
+.value-margin-compact{padding:5px 7px;min-width:145px;border:1px solid #506571;border-radius:5px}
+.value-margin-compact .margin-label{display:grid;gap:4px}
+.value-margin-compact .margin-label small{max-width:none;font-size:10px}
+.value-margin-compact .margin-label b{font-size:16px}
+.value-margin-compact span{font-size:9px}
+@media(max-width:400px){.finance-strip .value-margin,.valuation-summary .value-grid .value-margin{padding:9px 8px}.value-margin .margin-label small{font-size:10px}.finance-strip .value-margin .margin-label b,.valuation-summary .value-grid .value-margin .margin-label b{font-size:19px}}
+@media(max-width:330px){.value-margin .margin-label{flex-wrap:wrap;gap:4px}.value-margin .margin-label small{max-width:100%}}
