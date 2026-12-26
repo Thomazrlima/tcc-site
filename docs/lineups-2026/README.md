@@ -1,0 +1,4 @@
+# XI observado 2026 — Halftime V28
+A tabela de fonte é um complemento de apresentação, não o dataset de treino. O catálogo de entrada V27 mantém as 40 escalações CBF para 2026; o complemento fornece apenas a formação e as vagas observadas nessas partidas, sem gerar posições sazonais artificialmente. [Auditoria detalhada V28](../../QA-V28.md).
+
+No repositório privado TCC, consultar `dados/scout-sul/xi-observado-2026-v28/` para o manifesto de arquivos, código e evidência dos confrontos, inclusive aliases e o número duplicado de Vilar. Restaurar V27, copiar `source-match-evidence.json` para este diretório e executar `python docs/lineups-2026/build_overlay.py`. Copiar `incumbent-benchmarks.json` para dist. Verificar `node scripts/test-2026-xi.mjs`. O código público não precisa duplicar o acervo de dados.

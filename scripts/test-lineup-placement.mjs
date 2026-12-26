@@ -8,7 +8,7 @@ const fine=round('lineups.json'),macro=round('lineups-macro-2025.json'),archive=
 const base=fs.readFileSync(new URL('../dist/data.json',import.meta.url));
 assert.equal(crypto.createHash('sha256').update(base).digest('hex'),'959cc3f68cf1122e7a364bfd71fb3c2ff8856474b561dda6fca42ae21f3e15b8');
 assert.equal(Object.keys(fine.clubs).length,50);assert.equal(Object.keys(macro.clubs).length,55);assert.equal(Object.keys(macro.latestAlternatives).length,21);
-assert.equal(recognizedFormation('4-3-3 Attacking'),'4-3-3');assert.equal(recognizedFormation('5-4-1'),null);
+assert.equal(recognizedFormation('4-3-3 Attacking'),'4-3-3');assert.equal(recognizedFormation('5-4-1'),'5-4-1');
 const counts={clubs:0,fullCompatible:0,partial:0,macroUnknown:0,sourceOnly:0},verify=(r,mode)=>{
  assert.equal(r.players.length,11);assert.equal(new Set(r.players.map(p=>p.id)).size,11);
  const shape=chooseSchemeForObserved(r,mode,'4-2-3-1');assert.ok(formations[shape]);

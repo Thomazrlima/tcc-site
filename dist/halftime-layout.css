@@ -201,3 +201,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
 .calibrated-badge{background:#203347;border:1px solid #476985;padding:10px;border-radius:8px;margin-top:8px;display:grid;gap:4px;color:#d8e7f6}.calibrated-badge>div{display:flex;align-items:center;gap:10px}.calibrated-badge b{font-size:20px;color:#c3deff}.calibrated-badge span,.calibrated-badge small{font-size:12px;line-height:1.4}.calibrated-badge a{font-size:12px;color:#89b7f5}
 .roster-coverage{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0}.roster-coverage>div{padding:14px;background:#252b34;border:1px solid #364152;border-radius:8px;min-width:0;display:grid;gap:3px}.roster-coverage b{font-size:25px;color:#f9f7f3;line-height:1.15}.roster-coverage span{font-size:12px;color:#bac5d4}.club-row-name button[data-roster-detail]{text-align:left;color:#f9f7f3;font-weight:700}.club-numbers .roster-open-profile{font-size:11px;min-height:28px;margin-top:3px}.historical-subset{margin-top:15px;padding:15px}.year-option small{overflow-wrap:anywhere;white-space:normal!important}.year-option.selected{border-color:#ff714f!important;background:#3d2825!important}
 @media(max-width:760px){.roster-coverage{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.roster-coverage>div{padding:10px}.roster-coverage b{font-size:21px}.club-card .club-row{min-width:0}.club-row-name,.club-numbers{min-width:0;overflow-wrap:anywhere}.club-numbers{font-size:12px}.year-option small{font-size:12px!important;line-height:1.35}.year-option{min-height:94px}}
+
+/* V28 — consistent shirt/name cards in every tactical formation. */
+#board .tactical-pitch{position:relative;container-type:inline-size;isolation:isolate;aspect-ratio:100/132}
+#board .slot{width:18.5%;height:auto;min-height:0;max-height:none;gap:3px;align-items:center;justify-content:center;box-sizing:border-box}
+#board .slot-core,#board .slot.filled .slot-core{width:clamp(28px,10.1cqw,49px);height:clamp(28px,10.1cqw,49px);flex:0 0 auto;border-radius:7px;overflow:hidden;display:grid;place-items:center}
+#board .slot-plate{width:100%;min-width:0;max-width:100%;padding:3px 2px;min-height:22px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;text-align:center;border-radius:4px;box-shadow:none}
+#board .slot-name{font-size:clamp(9px,2.75cqw,12px);line-height:1.2;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.035em;text-shadow:none}
+#board .slot-code{font-size:clamp(8px,2.2cqw,10px);line-height:1.1;letter-spacing:0;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+#board .slot .avatar.fallback{display:grid;place-items:center;background:#183a31!important;color:#f1f7f2!important;font-size:clamp(12px,4.1cqw,22px);font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.055em;width:100%;height:100%;border:0}
+#board .slot.filled img.avatar{object-fit:cover!important;object-position:50% 19%!important}
+#board .slot.active .slot-core{border:2px solid #ff714f;box-shadow:0 0 0 2px #ff714f55!important}
+#board .slot.filled.candidate .slot-core{border-color:#b5ef8c}
+#board .slot:not(.filled) .slot-name{display:none}
+#board .slot:not(.filled) .slot-core{background:#1b3d31b5}
+#board .slot:not(.filled) .slot-plate{min-height:19px}
+#board .slot .slot-full-name{display:none}
+#board .slot .slot-short-name{display:inline!important}
+#board .pitch-heading{align-items:center}
+#board .formation-footer{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#board .formation-footer button{flex:1 1 110px;min-width:0;justify-content:center}
+#board .pitch-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 12px}
+.incumbent-action{display:flex;justify-content:flex-end;border-bottom:1px solid #343d47;padding:0 0 12px;margin-top:-3px}
+.incumbent-action button{display:inline-flex;align-items:center;gap:6px;min-height:36px;border:1px solid #536172;border-radius:5px;background:#242d36;padding:6px 10px;color:#f2f4f6;font-weight:650;font-size:12px}
+.incumbent-dialog{width:min(670px,95vw);max-height:min(90dvh,800px);overflow:auto;padding:16px}
+.incumbent-players{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px;margin:12px 0}
+.incumbent-person{min-width:0;background:#252b34;border:1px solid #424b57;border-radius:7px;padding:12px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px}
+.incumbent-person .avatar{width:54px;height:56px;object-fit:cover;object-position:50% 20%;border-radius:5px;background:#34433e;color:#f4f7f3}
+.incumbent-person strong{font-size:15px;overflow-wrap:anywhere}.incumbent-person small{font-size:11px;color:#bec9d0;overflow-wrap:anywhere}
+.incumbent-table{width:100%;table-layout:fixed;border-collapse:collapse;margin:8px 0;font-variant-numeric:tabular-nums;font-size:12px}
+.incumbent-table th,.incumbent-table td{width:33.33%;padding:9px 4px;border-bottom:1px solid #414a53;text-align:right;overflow-wrap:anywhere}
+.incumbent-table th:first-child,.incumbent-table td:first-child{text-align:left;color:#bec9d0}.incumbent-table td{color:#f9f7f3;font-weight:650}
+.incumbent-options{display:grid;gap:4px;max-height:180px;overflow:auto;margin:6px 0}
+.incumbent-options button{min-height:40px;text-align:left;border:1px solid #4a5561;background:#202630;padding:7px 9px;border-radius:5px;color:#f9f7f3;display:flex;justify-content:space-between;gap:6px}
+.incumbent-options button[aria-pressed=true]{border-color:#ff714f;background:#412b27}.incumbent-options small{color:#bac5d0;font-size:11px}
+.incumbent-actions{display:flex;gap:8px;margin-top:12px}.incumbent-actions button{flex:1;padding:9px 7px;min-height:44px}
+@media(max-width:760px){#board .tactical-pitch{aspect-ratio:100/138}#board .slot{width:18.5%;height:auto;gap:3px}#board .slot-core,#board .slot.filled .slot-core{width:clamp(28px,10.1cqw,42px);height:clamp(28px,10.1cqw,42px)}#board .slot-name{font-size:clamp(9px,2.8cqw,11px)}#board .slot-code{font-size:clamp(8px,2.3cqw,9px)}#board .slot-plate{min-height:22px;padding:3px 1px}.incumbent-dialog{padding:12px}.incumbent-person{padding:9px 5px}.incumbent-table{font-size:11px}.incumbent-table th,.incumbent-table td{padding:8px 3px}}

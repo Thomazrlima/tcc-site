@@ -25,6 +25,7 @@ function macroPriority(slot,p){
  return 0;
 }
 function compatibility(slot,p,mode){
+ if(mode==='observed'){if(p.observedSlot===slot.id)return 140;if(p.position===slot.role)return 90;if(roleCompat[slot.role]?.includes(p.position))return 65;return macroPriority(slot,p);}
  if(mode==='macro'||p.positionMacro&&!p.position)return macroPriority(slot,p);
  if(p.position===slot.role)return 90;
  if(p.position&&roleCompat[slot.role]?.includes(p.position))return 65;
