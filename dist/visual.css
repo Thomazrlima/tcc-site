@@ -299,3 +299,19 @@ main{max-width:1580px;padding-top:28px}.head{border-bottom:1px solid var(--edge)
 .coverage-fine{font-size:10px;font-weight:650;background:#284333;border:1px solid #527d57;color:#b9e6a4;border-radius:4px;padding:2px 5px;white-space:normal}
 .coverage-dominant.specific-qualified{color:#b9d9bc;margin:7px 0}
 .coverage-dominant.specific-qualified b{color:#d4ebc4}
+
+/* V12 · participation observed without position is a separate evidence category. */
+.macro-evidence.no-position{background:#222f36;border-color:#526a75;border-left-color:#9eb5bf}
+.macro-evidence.no-position .macro-eyebrow,.macro-evidence.no-position .macro-state{color:#d0e0e5}
+.macro-evidence.no-position .macro-count{background:#31434d;border-color:#647d88;color:#e4eef0}
+.market-macro-badge.no-position{background:#31434d;border-color:#647d88;color:#d0e1e6}
+.coverage-kpis.v12{grid-template-columns:repeat(3,minmax(0,1fr))}
+.coverage-kpis .coverage-any{border-color:#6595a1;background:#203e49}.coverage-kpis .coverage-any strong{color:#d0eef3}
+.coverage-scope-note{margin:-5px 0 14px;padding:8px 10px;background:#1b2d36;border:1px solid #3c5461;border-radius:5px;color:#bbcfd6;font-size:11px;line-height:1.4}
+.coverage-participation{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:8px 9px;margin:8px 0 4px;border:1px solid #4d6977;background:#263944;border-radius:5px;font-size:11px;line-height:1.3;color:#d4e3e9}
+.coverage-participation strong{color:#e7f2f4;font-size:12px;font-variant-numeric:tabular-nums}
+.coverage-residual{font-size:10px;color:#b3c3cb;line-height:1.35;margin:4px 0 0}.coverage-residual b{color:#d0dce0}
+@media(max-width:760px){.coverage-kpis.v12{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Respect the sticky navigation when focusing the coverage section. */
+.coverage-heading,.coverage-grid,.coverage-card{scroll-margin-top:84px}
