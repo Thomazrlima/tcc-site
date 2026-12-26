@@ -1,0 +1,7 @@
+# V31 – Identidade e retratos de titulares (2026)
+
+Universo: 40 clubes das Séries A e B brasileiras, 440 posições titulares na última escalação observada, 1.815 relações atleta–clube. Não representa cobertura de todo o futebol latino-americano.
+
+A V30 tinha 372/440 retratos (84,55%); a V31 chega a 438/440 (99,55%). São 66 novos vínculos de retrato, 65 com HTTP 200, imagem decodificada e inspeção visual; um retrato exibido no índice público da web, com requisição direta expirada. URL verificada não garante disponibilidade futura. Foram verificadas as 68 identidades faltantes por ID CBF e fontes individuais independentes; não se infere o atleta apenas por apelido. Dados divergentes de nascimento de Kaio e Richarlyson foram mantidos como conflito, não sobrepostos. Manu e Richarlyson permanecem sem retrato individual validado. Foto externa não representa licença de republicação; utilizam-se links, nunca arquivos copiados. Fontes por atleta e evidências no repositório privado TCC; identidade pode ser válida sem vínculo com as observações do modelo. Nenhuma alteração de score, dados esportivos, valores, minutos ou escalação.
+
+Fontes usadas: perfis individuais CBF, Sofascore, Transfermarkt, oGol, clubes (Náutico, Ceará, Botafogo, Uberlândia e outros), perfis públicos OFEC, jornais identificados e fonte municipal de Richarlyson. Consultas e hashes verificados em 26/12/2026. Os 2 retratos OFEC são links já publicados nos respectivos perfis individuais, não coletados em lote pela CBF.

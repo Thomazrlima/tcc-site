@@ -241,3 +241,6 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
    Frame his head without downloading or republishing the image itself. */
 #board .slot.filled img.official-action-photo{object-position:50% 0!important;transform:scale(3.5);transform-origin:50% 0}
 .incumbent-person img.official-action-photo{object-position:50% 0!important}
+
+/* Verified full-torso portraits, crop only within the existing portrait frame. */
+#board .slot.filled img.portrait-upper{object-position:50% 0!important;transform:scale(1.85);transform-origin:50% 3%}

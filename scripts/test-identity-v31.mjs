@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const get=f=>JSON.parse(fs.readFileSync(new URL('../dist/'+f,import.meta.url),'utf8'));
+const d=get('identity-2026.json'),l=get('lineup-positions-2026.json'),b=get('biographies.json');
+const rows=Object.values(l.lineups).flatMap(x=>x.players);
+assert.equal(rows.length,440);
+assert.equal(rows.filter(p=>d.links[p.sourcePlayerId.slice(4)]?.photo).length,438);
+assert.deepEqual(rows.filter(p=>!d.links[p.sourcePlayerId.slice(4)]?.photo).map(p=>p.sourcePlayerId.slice(4)).sort(),['717667','844197']);
+assert.equal(Object.keys(d.links).length,1114);
+assert.equal(d.coverage.reduce((s,x)=>s+x.photoAvailable,0),1217);
+assert.equal(d.coverage.reduce((s,x)=>s+x.tmAfter,0),788);
+assert.equal(d.coverage.reduce((s,x)=>s+x.total,0),1815);
+assert.ok(Object.values(d.links).every(p=>!p.tm||!!b.players[p.tm]));
+assert.equal(d.officialProfiles['406637'].dob,null);
+assert.equal(d.officialProfiles['844197'].dob,null);
+assert.equal(d.links['419436'].tm,'432959');
+console.log('V31: 438/440 XI portraits, 1217/1815 roster photos, preserved TCC identity');
