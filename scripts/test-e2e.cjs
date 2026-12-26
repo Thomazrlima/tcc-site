@@ -1,10 +1,10 @@
 /* Real-browser local regression suite; use a local Playwright Chromium. */
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const {mkdirSync,writeFileSync}=require('fs'),assert=require('node:assert/strict');
-const BASE=process.env.SCOUT_TEST_URL||'http://127.0.0.1:8891/',out=process.env.SCOUT_TEST_OUT||require('node:path').join(require('node:os').tmpdir(),'scout-v9-e2e');
+const BASE=process.env.SCOUT_TEST_URL||'http://127.0.0.1:8891/',out=process.env.SCOUT_TEST_OUT||'/tmp/scout-v9-e2e';
 mkdirSync(out,{recursive:true});
 (async()=>{
-const b=await chromium.launch({...(process.env.CHROMIUM_BIN?{executablePath:process.env.CHROMIUM_BIN}:{}),headless:true,args:['--no-sandbox','--disable-dev-shm-usage','--no-zygote','--disable-gpu']});
+const b=await chromium.launch({executablePath:process.env.CHROMIUM_BIN||'/usr/bin/chromium',headless:true,args:['--no-sandbox','--disable-dev-shm-usage','--no-zygote','--disable-gpu']});
 const context=await b.newContext({viewport:{width:1440,height:980},acceptDownloads:true});
 const p=await context.newPage(),errs=[],checks=[];p.on('pageerror',e=>errs.push(e.message));
 const check=(name,cond)=>{assert.ok(cond,name);checks.push(name);console.log('PASS',name)};
@@ -41,7 +41,7 @@ await click('#formationPick');check('Oito formações disponíveis',await p.loca
 await click('#boardClubPick');check('Dialogo com título acessível atual',await p.locator('#pickerDialog').getAttribute('aria-labelledby')==='pickerTitle'&&await txt('#pickerTitle')==='Escolha o clube');await click('[data-pick-league=ARG]');check('Argentina: logos e clubes elegíveis',await p.locator('.club-option img').count()>20);await shot('06-clube-picker');await click('.club-option');await click('#boardYearPick');await click('.year-option[data-picker-value="2024"]');check('Troca de clube e temporada aplicada',await txt('#boardYearLabel')==='2024');
 await click('header [data-nav=clubs]');check('Elenco disponível na biblioteca',await p.locator('#clubPanel').innerText().then(s=>s.length>20));await shot('07-clubes');
 await click('header [data-nav=players]');await click('#marketAgePick');await click('.selection-option[data-picker-value=all]');const downloadPromise=p.waitForEvent('download');await click('#export');const download=await downloadPromise;check('Exportação CSV funciona',download.suggestedFilename().endsWith('.csv'));
-await click('header [data-nav=sources]');check('Metodologia e fontes carregadas',await p.locator('#sourceCoverage tbody tr').count()===5);
+await click('header [data-nav=sources]');check('Metodologia e fontes carregadas',await p.locator('#sourceCoverage .coverage-card').count()===5);
 await viewport(820,900);await shot('08-fontes-tablet');await click('header [data-nav=board]');check('Prancheta sem overflow tablet',await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
 await viewport(390,844);await click('#openFilter');check('Modal filtros cabe em 390',await p.locator('#filterDialog').evaluate(e=>e.scrollWidth<=e.clientWidth+1));await shot('09-filtros-mobile');await p.keyboard.press('Escape');await shot('09-campo-mobile');await click('header [data-nav=players]');check('Mercado sem overflow mobile',await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await shot('10-mercado-mobile');
 await click('#marketRolePick');check('Posições custom agrupadas',await p.locator('.selection-option .role-category').count()>10);await click('.selection-option[data-picker-value=""]');const name=p.locator('#marketResults [data-profile]').first();if(await name.count()){await name.click();await p.locator('#profileContent .profile-grid').waitFor({timeout:30000});check('Perfil mobile sem overflow',await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));check('Gráfico mobile preserva escala > 480px',await p.locator('.chart-scroll svg').first().evaluate(e=>e.getBoundingClientRect().width>=480));await shot('11-perfil-mobile');}
