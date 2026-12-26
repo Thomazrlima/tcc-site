@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const get=f=>JSON.parse(fs.readFileSync(new URL('../dist/'+f,import.meta.url),'utf8'));
+const d=get('identity-2026.json'),l=get('lineup-positions-2026.json'),b=get('biographies.json');
+assert.equal(Object.keys(d.links).length,1046);
+assert.equal(d.links['419436'].tm,'432959');
+assert.equal(d.links['404367'].profileTM,'555672');
+assert.equal(d.officialProfiles['404367'].dob,'1994-09-19');
+assert.ok(Object.values(d.links).every(p=>!p.tm||!!b.players[p.tm]));
+assert.equal(Object.values(l.lineups).flatMap(x=>x.players).filter(p=>d.links[p.sourcePlayerId.slice(4)]?.photo).length,372);
+assert.equal(d.coverage.reduce((s,x)=>s+x.photoAvailable,0),1151);
+assert.equal(d.coverage.reduce((s,x)=>s+x.tmAfter,0),783);
+assert.equal(d.coverage.reduce((s,x)=>s+x.total,0),1815);
+assert.equal(Object.keys(d.officialProfiles).length,81);
+console.log('V30 coverage, Perotti, Djalma, date of birth, TCC identity verified');
