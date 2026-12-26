@@ -273,7 +273,6 @@ main{max-width:1580px;padding-top:28px}.head{border-bottom:1px solid var(--edge)
 .macro-evidence.divergent,.macro-evidence.conflict{border-left-color:#f3c386;border-color:#806349;background:#352d27}.macro-evidence.divergent .macro-eyebrow,.macro-evidence.conflict .macro-eyebrow,.macro-evidence.divergent .macro-state,.macro-evidence.conflict .macro-state{color:#f5d09f}
 .macro-evidence.divergent .macro-count,.macro-evidence.conflict .macro-count{background:#493c30;border-color:#937658}
 .macro-profile-panel .macro-evidence{margin-top:8px}.macro-evidence.detail .macro-limit{font-size:11px}
-.market-macro-badge{display:inline-block;font-size:10px;color:#b9dde6;background:#254552;border:1px solid #517985;border-radius:4px;padding:2px 5px;margin-top:4px}.market-macro-badge.divergent,.market-macro-badge.conflict{color:#fbd4a0;background:#48362a;border-color:#93714d}
 .coverage{padding:18px;min-width:0}.coverage-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;margin-bottom:18px}
 .coverage-heading h2{margin:5px 0;color:#f0f6f6;font-size:23px;letter-spacing:-.025em}.coverage-heading p{font-size:13px;color:#b6c9d0}
 .coverage-tag{font-size:10px;font-weight:750;letter-spacing:.03em;color:#bfe3ea;background:#254553;border:1px solid #4e7684;border-radius:6px;padding:7px 9px;white-space:nowrap}
@@ -304,7 +303,6 @@ main{max-width:1580px;padding-top:28px}.head{border-bottom:1px solid var(--edge)
 .macro-evidence.no-position{background:#222f36;border-color:#526a75;border-left-color:#9eb5bf}
 .macro-evidence.no-position .macro-eyebrow,.macro-evidence.no-position .macro-state{color:#d0e0e5}
 .macro-evidence.no-position .macro-count{background:#31434d;border-color:#647d88;color:#e4eef0}
-.market-macro-badge.no-position{background:#31434d;border-color:#647d88;color:#d0e1e6}
 .coverage-kpis.v12{grid-template-columns:repeat(3,minmax(0,1fr))}
 .coverage-kpis .coverage-any{border-color:#6595a1;background:#203e49}.coverage-kpis .coverage-any strong{color:#d0eef3}
 .coverage-scope-note{margin:-5px 0 14px;padding:8px 10px;background:#1b2d36;border:1px solid #3c5461;border-radius:5px;color:#bbcfd6;font-size:11px;line-height:1.4}
@@ -316,18 +314,7 @@ main{max-width:1580px;padding-top:28px}.head{border-bottom:1px solid var(--edge)
 /* Respect the sticky navigation when focusing the coverage section. */
 .coverage-heading,.coverage-grid,.coverage-card{scroll-margin-top:84px}
 
-/* V13 — recruitment list keeps only one succinct evidence link; full record is in the player profile. */
-.candidate-evidence-link{display:inline-flex;align-items:center;gap:5px;max-width:100%;padding:2px 0;margin:7px 0 0;border:none;border-radius:0;background:transparent;color:#a9dce5;text-align:left;font-size:11px;line-height:1.25;font-weight:650;min-width:0;cursor:pointer}
-.candidate-evidence-link span{min-width:0;overflow-wrap:normal;white-space:normal}
-.candidate-evidence-link .ico{width:12px;height:12px;flex:0 0 12px}
-.candidate-evidence-link .ico:last-child{width:11px;height:11px;flex-basis:11px;opacity:.85}
-.candidate-evidence-link.divergent,.candidate-evidence-link.conflict{color:#f4ca92}
-.candidate-evidence-link.no-position,.candidate-evidence-link.partial{color:#c2d1d7}
-.candidate-evidence-link:hover span{text-decoration:underline}.candidate-evidence-link:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
-.candidate-evidence-link+.candidate-context{margin-top:7px;padding-top:7px}
 #sourceCoverage,.coverage,.coverage-heading h2{scroll-margin-top:90px}
-@media(max-width:760px){.candidate-evidence-link{font-size:11px;line-height:1.3;gap:4px;margin-top:5px}.candidate-evidence-link+.candidate-context{margin-top:5px;padding-top:6px}}
-@media(max-width:360px){.candidate-evidence-link{font-size:10px}.candidate-evidence-link .ico{width:11px;height:11px;flex-basis:11px}}
 
 /* V14 · observed XI auto-filled, source and unplaced starters stay explicit. */
 .formation-footer .fill-note{flex-basis:100%;font-size:10px;line-height:1.45;color:#b2c6ce}
