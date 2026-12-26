@@ -237,3 +237,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
 .incumbent-options button[aria-pressed=true]{border-color:#ff714f;background:#412b27}.incumbent-options small{color:#bac5d0;font-size:11px}
 .incumbent-actions{display:flex;gap:8px;margin-top:12px}.incumbent-actions button{flex:1;padding:9px 7px;min-height:44px}
 @media(max-width:760px){#board .tactical-pitch{aspect-ratio:100/138}#board .slot{width:18.5%;height:auto;gap:3px}#board .slot-core,#board .slot.filled .slot-core{width:clamp(28px,10.1cqw,42px);height:clamp(28px,10.1cqw,42px)}#board .slot-name{font-size:clamp(9px,2.8cqw,11px)}#board .slot-code{font-size:clamp(8px,2.3cqw,9px)}#board .slot-plate{min-height:22px;padding:3px 1px}.incumbent-dialog{padding:12px}.incumbent-person{padding:9px 5px}.incumbent-table{font-size:11px}.incumbent-table th,.incumbent-table td{padding:8px 3px}}
+/* The official Sport photo of Augusto is a full-body action photograph.
+   Frame his head without downloading or republishing the image itself. */
+#board .slot.filled img.official-action-photo{object-position:50% 0!important;transform:scale(3.5);transform-origin:50% 0}
+.incumbent-person img.official-action-photo{object-position:50% 0!important}

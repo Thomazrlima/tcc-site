@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const d=JSON.parse(fs.readFileSync(new URL('../dist/identity-2026.json',import.meta.url),'utf8'));
+assert.equal(Object.keys(d.links).length,907);
+assert.equal(d.links['419436'].tm,'432959');
+assert.match(d.links['419436'].photo,/432959/);
+assert.equal(d.links['419436'].historicalPositionOnly,true);
+assert.ok(d.links['419436'].historicalSeasons.includes(2025));
+const cover=Object.values(d).find(x=>Array.isArray(x)&&x.length===40);
+assert.ok(cover);
+assert.equal(cover.reduce((s,x)=>s+x.total,0),1815);
+assert.equal(cover.reduce((s,x)=>s+x.photoAvailable,0),1008);
+assert.equal(cover.reduce((s,x)=>s+x.tmAfter,0),717);
+assert.equal(cover.reduce((s,x)=>s+x.tmBefore,0),435);
+console.log('V29 identity coverage and Perotti verified');
