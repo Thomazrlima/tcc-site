@@ -146,3 +146,109 @@ main{max-width:1580px;padding-top:28px}.head{border-bottom:1px solid var(--edge)
 .candidate-division .league-logo{width:19px;height:19px;flex-basis:19px;padding:1px}
 .candidate-person .candidate-evidence{display:block}
 @media(max-width:760px){.league-tabs .league-logo{width:24px;height:24px;flex-basis:24px}.league-tabs button{padding:6px 8px}.league-tabs .league-badge{font-size:10px}.profile-tabs .profile-season-pick{width:100%;margin-left:0}.profile-season-grid{grid-template-columns:1fr}.league-legend .league-logo{width:19px;height:19px;flex-basis:19px}.league-legend{gap:6px 10px}.chart-league{font-size:10px}}
+
+/* V9 · scouting workspace: editorial hierarchy without burying filters. */
+:root{--ink:#edf3f4;--muted:#b4c5ca;--edge:#334a56}
+.topbar{box-shadow:0 1px 0 #ffffff0a;background:#0f1b23}
+.head{margin-bottom:14px;padding-bottom:13px}main{padding-top:19px}
+.formation-header{padding:11px 15px}.formation-controls{gap:10px}
+.pitch-wrap{padding:12px 16px 10px}.tactical-pitch{max-width: min(100%, 440px);aspect-ratio:100/117}
+.formation-footer{padding:10px 14px}.slot-core,.slot.filled .slot-core{width:44px;height:44px}
+.slot-plate{min-height:23px;padding:2px 5px}.slot-name{font-size:11px}.slot-code{font-size:10px}
+.scout-header{padding:15px 17px}.scout-header .panel-title h2{font-size:22px}.search-row{gap:8px}
+.candidate-scroll{padding:12px 14px}.candidate-scroll .candidate{padding:13px 14px;margin-bottom:9px;border-color:#2e434e}
+.candidate-top{grid-template-columns:55px minmax(0,1fr) auto}.candidate-top .avatar{width:55px;height:61px}
+.candidate-person h3 button{font-size:17px;line-height:1.2}.candidate-evidence{font-size:10px}
+.candidate-context{display:flex;flex-wrap:wrap;justify-content:space-between;color:#a9c0c8;font-size:11px;border-top:1px solid #314854;padding-top:9px;margin-top:10px}
+.candidate-metrics{border-top:0;margin:0 0 9px;padding:7px 0 10px}
+.finance-strip>div{border-color:#374b56;background:#192a34}
+.finance-strip .positive,.finance-strip .neutral{background:#26343f;border-color:#607581}.finance-strip .positive b,.finance-strip .neutral b{color:#dce9f0}
+.finance-strip small{font-size:10px}.finance-strip span{font-size:10px}
+.compare-tray{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:15px;padding:10px 14px;border-radius:8px;border:1px solid #58727a;background:#1c313b;box-shadow:0 3px 9px #0003}
+.compare-tray-eyebrow{font-size:11px;font-weight:750;color:#b8f18a;letter-spacing:.08em}
+.compare-tray-names{display:flex;flex-wrap:wrap;gap:6px;flex:1}
+.compare-chip{display:inline-flex;align-items:center;gap:7px;max-width:100%;color:#eaf1f2;border:1px solid #536d77;border-radius:6px;padding:3px 4px 3px 9px;background:#172630;font-size:13px;font-weight:650}
+.compare-chip button{border:0;background:transparent;color:#b0c4cc;padding:5px;line-height:1}.compare-chip button .ico{width:14px;height:14px}
+.ui-feedback:not(:empty){position:fixed;z-index:90;right:16px;bottom:18px;background:#263d47;color:#f6f9f9;border:1px solid #91acb6;border-radius:9px;padding:12px 18px;box-shadow:0 5px 20px #0008;max-width:min(420px,calc(100% - 32px));font-size:14px}
+.market-applied{font-size:13px;color:#dcf3c7!important;font-weight:700}
+.table-scroll-hint{display:none;color:#bfd0d7;font-size:12px;margin:8px 0}
+.compare-note{padding:14px 16px;background:#20343f;border-left:3px solid #7f9faa;border-radius:5px;margin-bottom:12px;display:flex;flex-wrap:wrap;gap:6px 13px;color:#c2d3da}.compare-note strong{color:#f3f8f7}
+.compare-matrix{overflow:visible}.compare-scroll,.market-table,.history-table{isolation:isolate}
+.compare-matrix table th:first-child,.compare-matrix table td:first-child{position:sticky;left:0;z-index:1;text-align:left;background:#1b2b34;box-shadow:2px 0 0 #3d5560}
+.compare-matrix table th:first-child{z-index:2;background:#1b303a}
+.scope-badge{display:block;font-size:10px;color:#cbd7db}
+.finance-profile-group{grid-column:span 7;display:flex;flex-direction:column;gap:7px;min-width:0}
+.finance-profile-group .valuation-summary,.finance-profile-group .latest-summary{padding:14px!important;margin:0}
+.finance-profile-group:empty{display:none}
+.valuation-summary .value-grid>div:last-child{background:#263746;border-color:#6a8899}
+.valuation-summary .gap-color{color:#cae8fb}
+.latest-summary .value-grid{grid-template-columns:minmax(0,1fr)}
+.latest-summary .value-grid>div{background:#182a32}.latest-summary .value-grid>div b{font-size:18px}.latest-summary .value-grid>div span{font-size:12px}
+.chart-summary{display:flex;gap:10px 20px;flex-wrap:wrap;padding:0 0 10px}
+.chart-summary>div{display:flex;flex-direction:column;flex:1;min-width:100px}
+.chart-summary small{font-size:11px;color:#b7cad1;font-weight:600}
+.chart-summary strong{font-size:24px;color:#e6f2f3;font-variant-numeric:tabular-nums;font-weight:780;letter-spacing:-.05em}
+.chart-summary i{font-style:normal;color:#b2c4ce;font-size:12px;font-weight:650;letter-spacing:0}
+.chart-scroll{overflow-x:auto;overflow-y:hidden;max-width:100%;padding-bottom:3px;scrollbar-color:#54707c #102028}
+.chart-scroll svg{display:block;width:100%;min-width:0;max-height:none}
+.chart-readout{min-height:33px;padding:7px 10px;color:#b9ccd3;background:#152933;border-radius:5px;font-size:12px;line-height:1.35}
+.chart-scroll rect[tabindex]:focus,.chart-scroll circle[tabindex]:focus{stroke:#fff;stroke-width:2;outline:none}
+.chart-dialog .chart-scroll svg{max-height:64vh;min-height:0}.chart-dialog header h2{font-size:19px}
+#filterError{color:#ffd1a9;font-size:13px;min-height:1em}
+@media(min-width:1101px) and (max-height:1000px){.tactical-pitch{max-width:415px;aspect-ratio:100/114}}
+@media(min-width:1101px){.profile-grid.overview{align-items:stretch}.profile-grid.overview .season-summary{grid-column:span 5}.profile-grid>.panel{min-width:0}}
+@media(max-width:1100px){.finance-profile-group{grid-column:1/-1}.chart-summary strong{font-size:21px}.chart-scroll svg{min-width:480px}.table-scroll-hint{display:block}}
+@media(max-width:760px){.head{padding-bottom:11px;margin-bottom:13px}.formation-header{padding:10px}.pitch-wrap{padding:10px}.tactical-pitch{max-width: min(100%, 390px)}.slot-plate{min-height:22px;padding:2px 3px}.slot-core,.slot.filled .slot-core{width:38px;height:38px}.slot-name{font-size:9px}.slot-code{font-size:8px}.candidate-top{grid-template-columns:46px minmax(0,1fr) auto}.candidate-top .avatar{width:46px;height:52px}.candidate-person h3 button{font-size:15px}.candidate-scroll .candidate{padding:10px}.candidate-context{font-size:10px}.finance-strip small{font-size:9px}.finance-strip span{font-size:9px}.chart-scroll{margin-right:-4px}.chart-scroll svg{min-width:490px}.chart-scroll::after{content:'Deslize para explorar o gráfico →';display:block;position:sticky;left:0;padding:4px 0;color:#b9cbd2;font-size:11px}.chart-dialog .chart-scroll svg{min-width:480px}.compare-tray{padding:10px}.compare-tray-names{flex-basis:100%;order:3}.compare-open{margin-left:auto}.compare-matrix th:first-child,.compare-matrix td:first-child{max-width:105px;min-width:105px;white-space:normal}.ui-feedback:not(:empty){bottom:12px;font-size:13px}.chart-summary strong{font-size:21px}.chart-summary small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:0s!important;transition-duration:0s!important}}
+
+/* V9.1 · compact profiles, non-native listboxes, readable comparison */
+.generic-picker{min-width:0;white-space:normal}.generic-picker:disabled{opacity:.48;cursor:not-allowed}
+.ordering{display:flex;align-items:center;justify-content:space-between;gap:9px}.ordering .generic-picker{margin:0;width:min(245px,66%);height:35px;font-size:12px}
+.market-tools .generic-picker{font:600 14px var(--font);height:42px;margin:0;padding:8px 10px;min-width:0}
+.option-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0}
+.selection-option{border:1px solid #4b6471;background:#1b303a;padding:13px 14px;border-radius:7px;color:#edf5f6;display:flex;justify-content:space-between;align-items:center;gap:9px;text-align:left;font-size:14px;font-weight:650}
+.selection-option.selected{background:#b9f279;color:#11261b;border-color:#b9f279}.selection-option:focus-visible{outline:2px solid #c5ee9e;outline-offset:2px}
+.profile-grid.overview{align-items:start!important}.profile-grid.overview .season-summary{align-self:start}
+.finance-profile-group .valuation-summary,.finance-profile-group .latest-summary{border-left:0!important}
+.latest-value{display:flex;align-items:center;justify-content:space-between;gap:10px}.latest-value h3{margin:0 0 4px!important}
+.latest-value small{display:block;color:#b4c6ce;font-size:11px;line-height:1.4}.latest-value b{color:#edf4f6;font-size:25px;font-weight:750;white-space:nowrap}
+.finance-profile-group .latest-summary{padding:11px 14px!important}.finance-profile-group .latest-summary .explain{margin-top:5px}
+.player-hero{grid-template-columns:92px minmax(0,1fr) minmax(140px,auto);padding:16px 20px;gap:17px}.player-hero .avatar{height:104px;width:90px}.player-hero h1{font-size:clamp(25px,3vw,43px)}
+.profile-meta{padding:8px 12px;margin-bottom:10px}.profile-meta div{padding:5px 12px}.profile-tabs{margin-top:9px;margin-bottom:13px}
+.chart-title{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;gap:3px 6px}.chart-title h3{margin:0!important;grid-column:1;grid-row:1}.chart-title span{grid-column:1;grid-row:2}.chart-title .chart-expand{grid-column:2;grid-row:1/3;margin:0;align-self:start;white-space:nowrap}
+.chart-text,.chart-league{font-size:12px!important}.chart-label{font-size:12px!important}.competition-tick .chart-text{font-size:12px!important}
+.compare-matrix{min-width:calc(115px + var(--compare-count,1)*145px);width:100%}.compare-matrix table{table-layout:fixed}.compare-matrix table th:first-child,.compare-matrix table td:first-child{width:clamp(115px,22%,260px)}
+.compare-matrix th,.compare-matrix td{white-space:normal;overflow-wrap:anywhere;padding:9px}.comp-head{gap:3px}.comp-head .avatar{width:50px;height:54px}.comp-head .league-badge{font-size:10px}.comp-head small{font-size:11px}
+.market-banner{align-items:flex-start}.market-banner>div{min-width:0}
+@media(max-width:760px){.option-list{grid-template-columns:1fr}.market-tools .generic-picker{height:44px;font-size:12px}.player-hero{grid-template-columns:70px minmax(0,1fr);padding:12px;gap:10px}.player-hero .avatar{width:70px;height:80px}.player-hero h1{font-size:26px}.profile-meta{padding:7px}.profile-meta div{padding:5px 7px}.profile-tabs{margin-top:8px}.latest-value b{font-size:20px}.latest-value h3{font-size:14px}.chart-title h3{font-size:16px!important}.chart-title .chart-expand{font-size:11px}.chart-scroll svg{min-width:500px}.chart-text,.chart-league,.competition-tick .chart-text{font-size:13px!important}.compare-matrix table th:first-child,.compare-matrix table td:first-child{width:115px;min-width:115px;max-width:115px}.compare-matrix th,.compare-matrix td{font-size:12px}.market-banner{flex-direction:column;gap:6px;padding:11px 13px}.market-banner p{font-size:12px}.comp-head button{font-size:12px}}
+
+/* V9 — unequal-height semantic columns, fixed first-column affordance. */
+.profile-primary,.profile-secondary{display:flex;flex-direction:column;gap:11px;min-width:0}
+.profile-primary{grid-column:span 5}.profile-secondary{grid-column:span 7}
+.profile-primary>.panel,.profile-secondary>.panel{padding:15px;min-width:0}
+.profile-primary .profile-pos{display:grid;grid-template-columns: minmax(130px, .95fr) minmax(100px,1fr);gap:4px 12px;align-items:center}
+.profile-primary .profile-pos h3{grid-column:1/-1;margin-bottom:5px}
+.profile-primary .profile-pos .league-legend{grid-column:2;margin:0;grid-row:2}
+.profile-primary .profile-pos .profile-pitch{grid-column:1;grid-row:2/7;height:155px;width:100%;max-width:none}
+.profile-primary .profile-pos p{grid-column:2;margin:0}
+.profile-secondary .finance-profile-group{display:flex}
+.profile-secondary>.panel .metric-row{padding:8px 0}
+.market-table table{border-collapse:separate;border-spacing:0}
+.market-table thead th,.history-table thead th{position:sticky;top:0;z-index:1;background:#1b313b}
+.market-table thead th:first-child,.market-table tbody td:first-child{position:sticky;left:0;background:#1b2c35;z-index:2;box-shadow:1px 0 0 #3c535f}
+.market-table thead th:first-child{z-index:3}
+.market-table tbody tr:hover td{background:#213742}
+.market-table tbody tr:focus-within td{background:#223b46}
+.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px}
+.filter-grid label{min-width:0;max-width:100%}.filter-grid input{width:100%;min-width:0}
+@media(max-width:1100px){.profile-primary,.profile-secondary{grid-column:1/-1}}
+@media(max-width:760px){.profile-primary>.panel,.profile-secondary>.panel{padding:12px}.profile-primary .profile-pos .profile-pitch{height:145px}.profile-primary .profile-pos{grid-template-columns:minmax(130px,.95fr) minmax(80px,1fr)}.market-table thead th:first-child,.market-table tbody td:first-child{max-width:160px;min-width:145px;white-space:normal}}
+@media(max-width:400px){.filter-grid{grid-template-columns:1fr!important;gap:8px}.filter-grid label{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:6px}.filter-grid input{height:42px}#filterDialog{max-width:calc(100vw - 18px);padding:13px;overflow-x:hidden}.head .text-button{padding:5px 4px;white-space:normal}.market-tools{min-width:0;grid-template-columns:repeat(2,minmax(0,1fr))}.market-tools .search-box{min-width:0}.market-tools .search-box input{min-width:0;width:100%}.compare-tray{gap:6px}.compare-tray-eyebrow{font-size:10px}.compare-open{padding:8px}.profile-tabs button{padding:8px 7px}}
+@media(max-width:340px){main{padding-left:9px!important;padding-right:9px!important}.topbar{padding-left:8px!important;padding-right:8px!important}.topnav button{font-size:10px;padding:6px 3px}.candidate-metrics b{font-size:12px}.finance-strip{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr)}.finance-strip b{font-size:12px}.finance-strip .positive b{font-size:13px}.pitch-wrap{padding:6px}.slot-core,.slot.filled .slot-core{width:33px;height:33px}.slot-name{font-size:8px}}
+.profile-primary .season-summary{align-self:stretch!important}
+.role-category{display:inline-block;font-size:10px;letter-spacing:.06em;font-weight:800;min-width:33px;margin-right:7px;padding:3px 5px;border-radius:4px;background:#314e5b;color:#e0f0f4;text-align:center}
+.selection-option.selected .role-category{background:#345f2e;color:#f3ffea}
+@media(max-width:760px){.market-tools{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.market-tools .search-box{grid-column:1/-1}.market-tools #marketFilter{grid-column:1/-1;width:100%;height:42px}.market-tools #marketKeeperMode:not(.hidden){grid-column:1/-1}.market-tools .generic-picker{font-size:12px;min-width:0}.market-tools .generic-picker span{overflow-wrap:anywhere;min-width:0}.club-toolbar{grid-template-columns:1fr!important}}
+@media(max-width:360px){.head{flex-wrap:wrap}.head .text-button,.head .secondary{margin-left:auto}.head .crumb{font-size:10px}.head h1{font-size:27px}}
+.profile-primary>.panel,.profile-secondary>.panel{width:100%;box-sizing:border-box}
+@media(max-width:380px){.candidate-top{grid-template-columns:42px minmax(0,1fr);align-items:start;gap:7px}.candidate-top .avatar{width:42px;height:50px}.candidate-right{grid-column:1/-1;display:flex!important;align-items:center;justify-content:space-between;gap:7px;text-align:left;border-top:1px solid #304955;padding-top:7px}.candidate-right .candidate-actions{display:flex;gap:6px}.candidate-person h3 button{white-space:normal;text-align:left}.candidate-right .fit-badge{display:flex;align-items:baseline;gap:6px;font-size:18px}.candidate-right .fit-badge small{font-size:9px}.candidate-context{margin-top:6px}.keeper-card .candidate-right{justify-content:flex-end}}
