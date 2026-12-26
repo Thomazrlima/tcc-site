@@ -9,6 +9,6 @@ assert.equal(priceFitFrontier([{...a,latestBudget:{value:500}},b])[0].frontier,t
 const base=new URL('../dist/latam-data/',import.meta.url), idx=JSON.parse(fs.readFileSync(new URL('index.json',base)));
 let total=0;
 for(const c of idx.coverage){if(!c.file)continue;const rows=JSON.parse(fs.readFileSync(new URL(c.file,base)));assert.equal(rows.length,c.rows);assert(rows.every(r=>(r[3]>0||(r[3]===0&&r[11]>0))&&r[4]>=r[5]&&(r[6]===null||r[6]>=0)&&(r[7]===null||r[7]>=0)));total+=rows.length;}
-assert.equal(total,27761);assert.equal(idx.coverage.filter(c=>c.rows).length,32);
+assert.equal(total,32725);assert.equal(idx.coverage.filter(c=>c.rows).length,36);
 assert(idx.coverage.filter(c=>['BRA3','BRA4'].includes(c.league)).every(c=>c.observed/c.fixtures>.95));
-console.log('Pareto: dominance, tie, exclusion, estimate invariance, current budget. LATAM: 27,761 rows, 32 league-year slices.');
+console.log('Pareto: dominance, tie, exclusion, estimate invariance, current budget. LATAM: 32,725 rows, 36 league-year slices.');
