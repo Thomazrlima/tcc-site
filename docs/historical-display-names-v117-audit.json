@@ -1,0 +1,296 @@
+{
+  "method": "Nome de exibição por ID Transfermarkt previamente verificado; sem vínculo por nome; conflitos de DOB excluídos. Fonte e nome original permanecem. Não altera nota, estatísticas, preço ou posição.",
+  "identities": 841,
+  "recortesChanged": 2054,
+  "byLeague": {
+    "BOL1": 15,
+    "COL1": 268,
+    "MEX1": 342,
+    "URU1": 70,
+    "ECU1": 92,
+    "BRA4": 544,
+    "BRA3": 723
+  },
+  "skippedDobConflicts": 26,
+  "conflictExamples": [
+    {
+      "id": "131110",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1992-02-07",
+        "1992-02-08"
+      ]
+    },
+    {
+      "id": "365942",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1997-05-24",
+        "1997-05-25"
+      ]
+    },
+    {
+      "id": "981057",
+      "reason": "DOB conflitante",
+      "dates": [
+        "2003-09-21",
+        "2003-09-22"
+      ]
+    },
+    {
+      "id": "741102",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1998-02-17",
+        "1998-02-18"
+      ]
+    },
+    {
+      "id": "130197",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1991-01-07",
+        "1991-01-08"
+      ]
+    },
+    {
+      "id": "179276",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1991-02-14",
+        "1991-02-15"
+      ]
+    },
+    {
+      "id": "294889",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1996-01-02",
+        "1996-01-03"
+      ]
+    },
+    {
+      "id": "382085",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1995-12-26",
+        "1995-12-27"
+      ]
+    },
+    {
+      "id": "1240648",
+      "reason": "DOB conflitante",
+      "dates": [
+        "2004-03-07",
+        "2004-03-08"
+      ]
+    },
+    {
+      "id": "365827",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1997-09-04",
+        "1997-09-05"
+      ]
+    },
+    {
+      "id": "1445320",
+      "reason": "DOB conflitante",
+      "dates": [
+        "2005-10-28",
+        "2005-10-29"
+      ]
+    },
+    {
+      "id": "692611",
+      "reason": "DOB conflitante",
+      "dates": [
+        "2000-04-08",
+        "2000-04-09"
+      ]
+    },
+    {
+      "id": "800806",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1999-06-26",
+        "1999-06-27"
+      ]
+    },
+    {
+      "id": "263052",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1993-05-22",
+        "1993-05-23"
+      ]
+    },
+    {
+      "id": "111082",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1990-01-01",
+        "1990-02-11"
+      ]
+    },
+    {
+      "id": "375867",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1996-09-12",
+        "1996-09-13"
+      ]
+    },
+    {
+      "id": "357126",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1996-04-09",
+        "1996-04-10"
+      ]
+    },
+    {
+      "id": "928644",
+      "reason": "DOB conflitante",
+      "dates": [
+        "2004-02-05",
+        "2004-02-06"
+      ]
+    },
+    {
+      "id": "601648",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1999-09-24",
+        "1999-09-25"
+      ]
+    },
+    {
+      "id": "403747",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1992-04-17",
+        "1992-04-18"
+      ]
+    },
+    {
+      "id": "801653",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1998-05-23",
+        "1998-05-24"
+      ]
+    },
+    {
+      "id": "855643",
+      "reason": "DOB conflitante",
+      "dates": [
+        "2001-09-02",
+        "2001-09-03"
+      ]
+    },
+    {
+      "id": "421332",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1997-03-28",
+        "1997-03-29"
+      ]
+    },
+    {
+      "id": "288786",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1994-08-28",
+        "1994-08-29"
+      ]
+    },
+    {
+      "id": "273203",
+      "reason": "DOB conflitante",
+      "dates": [
+        "1993-04-22",
+        "1993-04-23"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "103147",
+      "before": "Welligton Welligton de Lima Gomes",
+      "after": "Wellington"
+    },
+    {
+      "id": "103147",
+      "before": "Welligton Welligton de Lima Gomes",
+      "after": "Wellington"
+    },
+    {
+      "id": "333198",
+      "before": "Donato Ant ... Donato Antonio Silva Neto",
+      "after": "Donato"
+    },
+    {
+      "id": "333198",
+      "before": "Donato Ant ... Donato Antonio Silva Neto",
+      "after": "Donato"
+    },
+    {
+      "id": "333198",
+      "before": "Donato Donato Antonio Silva Neto",
+      "after": "Donato"
+    },
+    {
+      "id": "355149",
+      "before": "Muller Mateus Muller de Sou ...",
+      "after": "Mateus Müller"
+    },
+    {
+      "id": "355149",
+      "before": "Mateus Muller Mateus Muller de Sou ...",
+      "after": "Mateus Müller"
+    },
+    {
+      "id": "355149",
+      "before": "Muller Mateus Muller de Sou ...",
+      "after": "Mateus Müller"
+    },
+    {
+      "id": "355149",
+      "before": "Muller Mateus Muller de Sou ...",
+      "after": "Mateus Müller"
+    },
+    {
+      "id": "550475",
+      "before": "Joao Marcos Joao Marcos Marques  ...",
+      "after": "João Marcos"
+    },
+    {
+      "id": "550475",
+      "before": "Joao Marcos Joao Marcos Marques  ...",
+      "after": "João Marcos"
+    },
+    {
+      "id": "550475",
+      "before": "Joao Marcos Joao Marcos Marques  ...",
+      "after": "João Marcos"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "biographies.json",
+      "source": "TCC biografias; ID Transfermarkt",
+      "sha256": "6be72085ac39d25f2a1fd609179b8d33f7ae5acb0708701ca6cda4c061769f08"
+    },
+    {
+      "name": "players.csv.gz",
+      "source": "dcaribou: perfil Transfermarkt julho/2026",
+      "sha256": "d22e407981d5b51a79bf8ff59835729f3526f7dc3495a6d8ed2f852ed2e86403"
+    },
+    {
+      "name": "player_profiles.csv",
+      "source": "salimt: perfil Transfermarkt outubro/2025",
+      "sha256": "7ef9afbacf97577d099f21a0ef0ea0d46381bd4806a119f095b9562762a20096"
+    }
+  ]
+}

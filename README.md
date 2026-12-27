@@ -2,7 +2,7 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V116)
+## Versão operacional atual (V117)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
@@ -12,7 +12,7 @@ Aplicação de triagem, não ferramenta de negociação nem recomendação defin
 - **Comparar:** compare atletas, mantendo fonte e temporada explícitas.
 - **Dados:** consulte escopo e informações de auditabilidade.
 
-V116 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.798 atletas vinculados de 2.882 atletas únicos na coorte técnica (62,4%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.427 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
+V117 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.798 atletas vinculados de 2.882 atletas únicos na coorte técnica (62,4%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.427 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
 
 Para executar a cópia do site, sirva o diretório `dist` por HTTP (por exemplo, `python -m http.server 8080 --directory dist`). A integração usa `dist/fotmob-ranking-v108.mjs` e `dist/fotmob-ranking-index-v115.json`; o código está separado dos conjuntos acadêmicos privados. Confira [QA responsivo](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/qa-responsive-v108.html) e [registro V108](docs/QA-V108.md), [universo V115](docs/full-universe-v115.json) e [auditoria de sensibilidade](docs/SENSIBILIDADE-V110.md).
 
@@ -28,7 +28,7 @@ As sete ligas que antes estavam apenas na consulta auxiliar passam a integrar a 
 4. Execute `node --test scripts/test_rank.mjs` e `python -m http.server 8080 --directory dist`.
 5. Abra http://localhost:8080. Para o diagnóstico exploratório de ranking, execute `python scripts/audit_rank.py PASTA_ENTRADA/base.csv auditoria_ranking.json`.
 
-Não há dependências externas em tempo de execução. A classificação por função é limitada à produção ofensiva e continuidade disponíveis; não mede drible, pressão, xG, xA, qualidade defensiva, custo efetivo ou disponibilidade. O ranking principal não usa previsão de mercado. O manifesto documenta a cobertura e a versão dos dados. Não redistribua bases sem verificar as regras de uso das fontes.
+Não há dependências externas em tempo de execução. **A linha de base histórica 2025**, não o score técnico atual, utiliza produção ofensiva e continuidade; não mede drible, pressão, xG, xA, qualidade defensiva, custo efetivo ou disponibilidade. O ranking principal não usa previsão de mercado. O manifesto documenta a cobertura e a versão dos dados. Não redistribua bases sem verificar as regras de uso das fontes.
 
 A cópia derivada, para reprodução desta versão sem baixar novamente os insumos, está em `dist/data.json.gz` no repositório privado. Descompacte para `dist/data.json` antes de executar o servidor local. Verifique as condições de acesso e redistribuição antes de compartilhar.
 
@@ -59,3 +59,7 @@ A proposta 04 foi aprovada pelo autor em 26/12/2026. A assinatura vetorial, o s�
 
 ## Organização dos dados de publicação
 As 28 cópias de índices e perfis de V109–V112 já substituídas foram retiradas da árvore ativa; os commits anteriores preservam as versões e o manifesto de hashes. A base experimental V108 usada na reprodução, o fallback V114 e os dados atuais permanecem disponíveis. Não houve remoção de fonte primária.
+
+### V117 — biblioteca histórica de clubes e identidade
+
+516 recortes clube-temporada de Série C/D (16.291 observações CBF, não censo oficial), consultáveis em Clubes, 2020–2025. Escopo descritivo, sem score, formação presumida ou alteração da prancheta. 841 IDs com nome canônico corrigido em 2.054 observações; preservação de nome fonte. 511 recortes AUF reconcilidados por allowlist de evidência anterior, ambas datas de nascimento preservadas; 3 recortes CBF sem identidade confirmada degradados a ID fonte. Loader histórico tolera falha de uma liga sem tratar como zero registros. V115 continua sendo o índice score vigente. Testes e manifesto em docs/.

@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "restored": 511,
+  "ids": 153,
+  "sourceFiles": 6,
+  "corruptedPointerRejections": 3577,
+  "sameSourceMetadataPreserved": true,
+  "sourceDOBsSeparate": true,
+  "profileRefMerge": true
+}

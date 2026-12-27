@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "rosterObservations": 16291,
+  "clubYears": 516,
+  "sourceFiles": 12,
+  "prices": 770,
+  "macros": 1103,
+  "linkedToTcc": 603,
+  "quarantineDowngraded": 3,
+  "pointerIntegrity": true,
+  "noFutureMarket": true,
+  "lazyFiles": [
+    "./historical-cbf-clubs-v117.json",
+    "./historical-overlays/list/BRA3-2025.json.gz"
+  ],
+  "test": {
+    "club": "Brusque / SC",
+    "year": 2025,
+    "playerRows": 38,
+    "price": 10,
+    "macro": 2,
+    "observedMatches": 25,
+    "expectedMatches": 25
+  }
+}

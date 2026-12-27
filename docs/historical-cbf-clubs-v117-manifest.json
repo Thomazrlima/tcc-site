@@ -1,0 +1,256 @@
+{
+  "method": "CBF historical exact source club label + UF; exact crosswalk if 2026 CBF catalog has one source label. Do not infer TM, player role, formation, missing assistance or complete roster. All roster rows point to matching V116 observation and raw source; neither modified nor duplicated.",
+  "counts": [
+    {
+      "league": "BRA3",
+      "season": 2020,
+      "clubs": 20,
+      "rows": 693,
+      "uniqueSourceAthletes": 689,
+      "mappedToCurrentExact": 13,
+      "sourceLocalClubs": 7,
+      "price": 26,
+      "macro": 41,
+      "photoURL": 83,
+      "verifiedPlayerIds": 102,
+      "minutes": 693
+    },
+    {
+      "league": "BRA4",
+      "season": 2020,
+      "clubs": 68,
+      "rows": 2036,
+      "uniqueSourceAthletes": 2036,
+      "mappedToCurrentExact": 22,
+      "sourceLocalClubs": 46,
+      "price": 36,
+      "macro": 155,
+      "photoURL": 71,
+      "verifiedPlayerIds": 126,
+      "minutes": 2036
+    },
+    {
+      "league": "BRA3",
+      "season": 2021,
+      "clubs": 20,
+      "rows": 678,
+      "uniqueSourceAthletes": 675,
+      "mappedToCurrentExact": 13,
+      "sourceLocalClubs": 7,
+      "price": 58,
+      "macro": 45,
+      "photoURL": 94,
+      "verifiedPlayerIds": 118,
+      "minutes": 678
+    },
+    {
+      "league": "BRA4",
+      "season": 2021,
+      "clubs": 69,
+      "rows": 2081,
+      "uniqueSourceAthletes": 2057,
+      "mappedToCurrentExact": 28,
+      "sourceLocalClubs": 41,
+      "price": 27,
+      "macro": 146,
+      "photoURL": 60,
+      "verifiedPlayerIds": 118,
+      "minutes": 2081
+    },
+    {
+      "league": "BRA3",
+      "season": 2022,
+      "clubs": 20,
+      "rows": 694,
+      "uniqueSourceAthletes": 688,
+      "mappedToCurrentExact": 14,
+      "sourceLocalClubs": 6,
+      "price": 60,
+      "macro": 45,
+      "photoURL": 88,
+      "verifiedPlayerIds": 114,
+      "minutes": 694
+    },
+    {
+      "league": "BRA4",
+      "season": 2022,
+      "clubs": 64,
+      "rows": 2042,
+      "uniqueSourceAthletes": 2042,
+      "mappedToCurrentExact": 30,
+      "sourceLocalClubs": 34,
+      "price": 43,
+      "macro": 138,
+      "photoURL": 62,
+      "verifiedPlayerIds": 157,
+      "minutes": 2042
+    },
+    {
+      "league": "BRA3",
+      "season": 2023,
+      "clubs": 20,
+      "rows": 686,
+      "uniqueSourceAthletes": 682,
+      "mappedToCurrentExact": 14,
+      "sourceLocalClubs": 6,
+      "price": 96,
+      "macro": 45,
+      "photoURL": 110,
+      "verifiedPlayerIds": 164,
+      "minutes": 686
+    },
+    {
+      "league": "BRA4",
+      "season": 2023,
+      "clubs": 66,
+      "rows": 1931,
+      "uniqueSourceAthletes": 1891,
+      "mappedToCurrentExact": 35,
+      "sourceLocalClubs": 31,
+      "price": 57,
+      "macro": 128,
+      "photoURL": 63,
+      "verifiedPlayerIds": 163,
+      "minutes": 1931
+    },
+    {
+      "league": "BRA3",
+      "season": 2024,
+      "clubs": 20,
+      "rows": 686,
+      "uniqueSourceAthletes": 677,
+      "mappedToCurrentExact": 14,
+      "sourceLocalClubs": 6,
+      "price": 99,
+      "macro": 49,
+      "photoURL": 97,
+      "verifiedPlayerIds": 158,
+      "minutes": 686
+    },
+    {
+      "league": "BRA4",
+      "season": 2024,
+      "clubs": 65,
+      "rows": 2017,
+      "uniqueSourceAthletes": 1994,
+      "mappedToCurrentExact": 38,
+      "sourceLocalClubs": 27,
+      "price": 53,
+      "macro": 133,
+      "photoURL": 47,
+      "verifiedPlayerIds": 167,
+      "minutes": 2017
+    },
+    {
+      "league": "BRA3",
+      "season": 2025,
+      "clubs": 20,
+      "rows": 710,
+      "uniqueSourceAthletes": 706,
+      "mappedToCurrentExact": 15,
+      "sourceLocalClubs": 5,
+      "price": 142,
+      "macro": 47,
+      "photoURL": 139,
+      "verifiedPlayerIds": 211,
+      "minutes": 710
+    },
+    {
+      "league": "BRA4",
+      "season": 2025,
+      "clubs": 64,
+      "rows": 2037,
+      "uniqueSourceAthletes": 1985,
+      "mappedToCurrentExact": 48,
+      "sourceLocalClubs": 16,
+      "price": 73,
+      "macro": 131,
+      "photoURL": 66,
+      "verifiedPlayerIds": 207,
+      "minutes": 2037
+    }
+  ],
+  "totalRosterRows": 16291,
+  "totalClubYears": 516,
+  "uniqueClubLabels": 228,
+  "exactCurrentClubYears": 284,
+  "uniqueExactCurrentClubs": 88,
+  "newSourceLocalClubs": 140,
+  "sources": {
+    "BRA3-2020": {
+      "rawFile": "latam-data/BRA3-2020.json",
+      "rawSHA256": "1ca7b251aa91b05243774c4720f9ab47931b537dc8f53e277b5bfdbdd38536c7",
+      "overlayFile": "historical-overlays/list/BRA3-2020.json.gz",
+      "overlaySHA256": "74bee843fe9f1fbb948407f76f2e6acbcdd2d37f3fad02bc83d3b2f6e94245cb"
+    },
+    "BRA4-2020": {
+      "rawFile": "latam-data/BRA4-2020.json",
+      "rawSHA256": "6756d8fb970aab15dbb48ee9094a6db94195643a896161ddd1ceba2146a301d9",
+      "overlayFile": "historical-overlays/list/BRA4-2020.json.gz",
+      "overlaySHA256": "82e7a45ce94c7dd4c2cede5e8d42f18326f484a989976699efc41c6f07a4ea6b"
+    },
+    "BRA3-2021": {
+      "rawFile": "latam-data/BRA3-2021.json",
+      "rawSHA256": "fdd995e51488cf1c972d2f389ab69fab0f0df3b89dfdb3a44d2600d3c0312d75",
+      "overlayFile": "historical-overlays/list/BRA3-2021.json.gz",
+      "overlaySHA256": "7dd2982c6ef1eee52dac7ac23839feaf8acf3bd398ad8427263e7a36c84c1083"
+    },
+    "BRA4-2021": {
+      "rawFile": "latam-data/BRA4-2021.json",
+      "rawSHA256": "aa2baeed9ea77b38552377ceb84043872229060aec5cf0a4e710c16a497d8f27",
+      "overlayFile": "historical-overlays/list/BRA4-2021.json.gz",
+      "overlaySHA256": "9a597ebb2fe59b505c81a5ffcfd05eb0e2203778cc295bbdb501f9fdbeb31cc6"
+    },
+    "BRA3-2022": {
+      "rawFile": "latam-data/BRA3-2022.json",
+      "rawSHA256": "32b921bf61a8dc0d2fbb7b2956ec2eeacffdd931d64ceffc49f216099bbd6d17",
+      "overlayFile": "historical-overlays/list/BRA3-2022.json.gz",
+      "overlaySHA256": "348607e569993d5884ee2ddcc5ff58d076c6b40a0ca2943c884d539556c518ee"
+    },
+    "BRA4-2022": {
+      "rawFile": "latam-data/BRA4-2022.json",
+      "rawSHA256": "fa1f360785426cbefbe282c97d723ec2ec5dcbe5f3c48a8b88799d2eba11710f",
+      "overlayFile": "historical-overlays/list/BRA4-2022.json.gz",
+      "overlaySHA256": "41471c1df6c75d0977b92dd8a7765524e210bbf4e600d45e79370ed7be07ec18"
+    },
+    "BRA3-2023": {
+      "rawFile": "latam-data/BRA3-2023.json",
+      "rawSHA256": "baa01388b4926ff271eb9bef5a4583e73d4df33921d32fda2ac8fb61c15d0ca7",
+      "overlayFile": "historical-overlays/list/BRA3-2023.json.gz",
+      "overlaySHA256": "5156ffbb051f164927112e4b5150882c13ec2038119cc0014afaee9076831edd"
+    },
+    "BRA4-2023": {
+      "rawFile": "latam-data/BRA4-2023.json",
+      "rawSHA256": "18007aea9a27170ae9d90063a90388a0704173e7dcc5a774c160f7d6c77e213b",
+      "overlayFile": "historical-overlays/list/BRA4-2023.json.gz",
+      "overlaySHA256": "76ad6ead97728ed9fe4135b3387ea4d201678107b79c22f31b7d90acaf5d3ab9"
+    },
+    "BRA3-2024": {
+      "rawFile": "latam-data/BRA3-2024.json",
+      "rawSHA256": "4559b9fa359d9110daa33919ee96c2e54680593b3b0c11968489d00f06bcfc44",
+      "overlayFile": "historical-overlays/list/BRA3-2024.json.gz",
+      "overlaySHA256": "59914ce70fe6dbc7d28014cc464c77970d98a5a4858289a8b18fe56c3e3969da"
+    },
+    "BRA4-2024": {
+      "rawFile": "latam-data/BRA4-2024.json",
+      "rawSHA256": "b29d5ff832a732b40c497975b9dd6fc4d25651fea319ac654b156f59a2693a79",
+      "overlayFile": "historical-overlays/list/BRA4-2024.json.gz",
+      "overlaySHA256": "fb803a6797086342250d5a8428438bdcb7e85d8b9ced846e94465d88313de77b"
+    },
+    "BRA3-2025": {
+      "rawFile": "latam-data/BRA3-2025.json",
+      "rawSHA256": "39ab01c566bf76f6c374c5bc8774510781af8f1874868e5eb8ae1d817de0b8eb",
+      "overlayFile": "historical-overlays/list/BRA3-2025.json.gz",
+      "overlaySHA256": "108b30964e3cbf763f44f3054a590d446ff7b9e0d820e5d9544db15963699652"
+    },
+    "BRA4-2025": {
+      "rawFile": "latam-data/BRA4-2025.json",
+      "rawSHA256": "a518a5596fb720ea5701efaec0252a47275c52607e4b28976a800f88b1eec08e",
+      "overlayFile": "historical-overlays/list/BRA4-2025.json.gz",
+      "overlaySHA256": "aacfd3a5acf3a88792e7c2bf70ceeadbecebd9599889b7c25a04a8e908adbc65"
+    }
+  },
+  "catalogSHA256": "d1773eca391ad4681f1aeeafce896980b1d1b4766e3672da0550ec8f6abfaa39",
+  "currentCatalogSHA256": "83b15d0e8588a6bf749ba6122839fa83fec5e0a9cea0f49af6d47ec5f64a0d8f",
+  "crestCrosswalkSHA256": "8003aeb49c1d0b2749ddb0e7f91c0dcc8fb6f18c6ac6049b0f10c7461cc0ca8e"
+}

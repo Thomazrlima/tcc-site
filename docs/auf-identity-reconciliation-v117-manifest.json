@@ -1,0 +1,28 @@
+{
+  "observations": 511,
+  "uniqueTmIds": 153,
+  "dobDeltaDistributionDays": {
+    "+1": 511
+  },
+  "evidence": {
+    "AUF one-day DOB difference corroborated by persistent ESPN and unique TM identity": 314,
+    "Exact AUF/TM name and DOB in pinned registry": 3,
+    "AUF/ESPN name and club/season, one-day DOB discrepancy independently confirmed by TM": 194
+  },
+  "originalAuditSHA256": "d7ab98d95883d330a27355b2fd31d023ab4503b2ac69f1cc37d69441c732df6c",
+  "tmSourcesSHA256": {
+    "player_profiles.csv": "7ef9afbacf97577d099f21a0ef0ea0d46381bd4806a119f095b9562762a20096",
+    "players.csv.gz": "d22e407981d5b51a79bf8ff59835729f3526f7dc3495a6d8ed2f852ed2e86403"
+  },
+  "artifactSHA256": "9074c2e48624c91b6ffbaafea2a6f51ec808fd573ad36bddb5522867d46ae55d",
+  "sourceFiles": {
+    "URU1-2020.json.gz": "495562e305fbb7f9c0a880710e18844da61da8726a39c711082f73eb332f2034",
+    "URU1-2021.json.gz": "c3ede5dc5929f204d09c4ebbeb67bb48da6d2da6471584647ec4877f9bd9007e",
+    "URU1-2022.json.gz": "1a2c61599698c668e276a8f9567917468b0e6b6293bbc1186da321cbb2c60fa1",
+    "URU1-2023.json.gz": "618b35da007a4f27ab15e5a3d3f700c1bb68322c0052c6d340e640e72f6ef102",
+    "URU1-2024.json.gz": "24a293aa611738b99eeb6bd3ce3e178dc45c8cdcd5ca5941838a8a1ed749b08e",
+    "URU1-2025.json.gz": "856fe94a013538d63b1a7bf9b92e9d92e41c2d8b6ab9915e40628919026cd582"
+  },
+  "allPointersVerified": true,
+  "method": "Exact match to V68 audit by actual source year, club, TM ID, raw DOB and name; exact original source row pointer and performance verified. All prior independent evidence strings preserved. No new inference from DOB offset. Preserve AUF DOB plus distinct TM source DOB; do not overwrite. References extend lazy profile index only after validated allowlist."
+}
