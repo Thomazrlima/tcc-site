@@ -2,7 +2,7 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V134)
+## Versão operacional atual (V135)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
@@ -14,6 +14,8 @@ Aplicação de triagem, não ferramenta de negociação nem recomendação defin
 - Fontes: FotMob, ESPN, CBF e Transfermarkt. Nenhum dado ausente é inventado. Projeção até junho de 2027 condicionada à qualidade da referência disponível.
 
 O código é público; bases derivadas extensas e arquivos detalhados permanecem no acervo acadêmico/artefato publicado. Veja [V133](docs/v133/README.md) e [V134](docs/v134/README.md).
+
+- V135: ordenação por lucro projetado, painel Dados atualizado no runtime, cores de score consistentes e compactação histórica sem perda. Veja [V135](docs/v135/README.md).
 
 ## Histórico de releases
 
