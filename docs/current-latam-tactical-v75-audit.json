@@ -1,0 +1,25 @@
+{
+  "method": "Identified current ESR Core observations, only regular phase(s) matching official ESPN games/minutes/goals/assists and unique persistent TM id with source club. No previous source value carried into 2026; current registration role is not observed match position. Exclude ambiguous cross-league identity. No weights for unsupported leagues.",
+  "counts": {
+    "ARG": {
+      "attempted": 253,
+      "accepted": 253,
+      "priced": 251
+    },
+    "CLPD": {
+      "attempted": 44,
+      "accepted": 43,
+      "priced": 40,
+      "simultaneous_Brazil_identity": 1
+    },
+    "PER1": {
+      "attempted": 43,
+      "accepted": 43,
+      "priced": 43
+    }
+  },
+  "rows": 335,
+  "priced": 330,
+  "excluded_duplicate_ids": 4,
+  "source_sha256": "7a991fd4b46f0175347295ce439a946456c7caa13b27b4458774b2ff334f1236"
+}

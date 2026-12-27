@@ -26,10 +26,10 @@ function espnScope(r,verified){
  return s&&s.games===r.games&&s.goals===r.goals&&s.assists===r.assists?s:null;
 }
 export function buildTacticalIndex(rows,verified,calibration){
- const by=new Map(),all=new Map(),cal=calibrationIndex(rows.map(coherentDisplayRecord),calibration);
+ const by=new Map(),macroPeers=new Map(),cal=calibrationIndex(rows.map(coherentDisplayRecord),calibration);
  for(const original of rows){
   const r=coherentDisplayRecord(original),role=roleGroup(r.role);
-  if(!role||!r.valid||r.minutes<900||r.clubIds?.length!==1)continue;
+  if(!r.macro||!r.valid||r.minutes<900||r.clubIds?.length!==1)continue;
   const s=espnScope(original,verified),raw={};
   for(const m of metrics)raw[m]=currentMicro(original,m,verified);
   // Ratio evidence must have exposure; reject tiny denominators and malformed ratios.
@@ -41,18 +41,15 @@ export function buildTacticalIndex(rows,verified,calibration){
   for(const k of ['conversion','shotAccuracy','passCompletion','duelSuccess','crossAccuracy','savePct'])if(fin(raw[k])&&(raw[k]<0||raw[k]>100))raw[k]=null;
   const c=cal.get(key(r));
   raw.goals=c?.points?.[1]??null;raw.assists=c?.points?.[0]??null;
-  const g=r.league+'|'+role;
-  if(!by.has(g))by.set(g,[]);const item={r,raw,role};by.get(g).push(item);all.set(key(r),item);
+  const g=r.league+'|'+role,m=r.league+'|'+r.macro,item={r,raw,role};if(!macroPeers.has(m))macroPeers.set(m,[]);macroPeers.get(m).push(item);if(role){if(!by.has(g))by.set(g,[]);by.get(g).push(item);}
  }
+ const eligibleFields=items=>{const out={};for(const m of metrics){const a=items.map(x=>x.raw[m]).filter(fin);if(a.length>=15&&Math.max(...a)>Math.min(...a))out[m]=a;}return out;};
+ const macroFields=new Map([...macroPeers].map(([k,v])=>[k,eligibleFields(v)]));
  const index=new Map();
  for(const [g,items] of by){
-  const available={};for(const m of metrics){
-   const a=items.map(x=>x.raw[m]).filter(fin);
-   // An entire field that is constant zero is not evidence of discrimination.
-   if(a.length>=15&&Math.max(...a)>Math.min(...a))available[m]=a;
-  }
+  const available=eligibleFields(items);
   for(const x of items){
-   const scores={};for(const m of metrics)if(fin(x.raw[m])&&available[m])scores[m]={p:percentile(available[m],x.raw[m]),value:x.raw[m],peers:available[m].length,basis:'local_role'};
+   const scores={};for(const m of metrics){const pool=available[m]||macroFields.get(x.r.league+'|'+x.r.macro)?.[m];if(fin(x.raw[m])&&pool)scores[m]={p:percentile(pool,x.raw[m]),value:x.raw[m],peers:pool.length,basis:available[m]?'local_role':'local_macro'};}
    for(const m of ['goals','assists'])if(fin(x.raw[m]))scores[m]={p:x.raw[m],value:cal.get(key(x.r))?.[m==='goals'?'g':'a'],basis:'league_adjusted',peers:cal.get(key(x.r))?.peerCount};
    index.set(key(x.r),{role:x.role,scores});
   }
@@ -81,9 +78,9 @@ export function tacticalFit(r,team,index,perturb=1,incumbent=null){
  const coverage=rows.reduce((a,x)=>a+(fin(x.p)?x.weight:0),0),lower=rows.reduce((a,x)=>a+(fin(x.p)?x.weight*x.p:0),0),upper=Math.min(100,lower+100*(1-coverage));
  const essential={keeper:['savePct','passCompletion'],forward:['conversion','goals'],wide:['shotAssists','progressiveCarries'],midfield:['passes','passCompletion','shotAssists'],defensive:['duelSuccess','recoveries'],fullback:['duelSuccess','passes']}[item.role];
  const sufficient=coverage>=.7&&essential.every(k=>fin(item.scores[k]?.p));
- return {rows,coverage,lower,upper,sufficient,role:item.role,clubId:team.clubId,season:2026,incumbent:matched?{id:incumbent.id,role:incumbent.role}:null};
+ return {rows,coverage,lower,upper,sufficient,role:item.role,clubId:team.clubId,season:2026,incumbent:matched?{id:incumbent.id,role:incumbent.role,roleEvidence:incumbent.roleEvidence}:null};
 }
 export function rankTacticalCandidates(candidates,team,index,incumbent=null){
  const benchmark=incumbent?tacticalFit(incumbent,team,index,1,incumbent):null;
- return candidates.map(r=>({...r,tacticalRequested:true,tacticalFit:tacticalFit(r,team,index,1,incumbent),tacticalBenchmark:benchmark?.sufficient?{id:incumbent.id,name:incumbent.name,lower:benchmark.lower,upper:benchmark.upper}:null})).sort((a,b)=>Number(!!b.tacticalFit?.sufficient)-Number(!!a.tacticalFit?.sufficient)||((b.tacticalFit?.sufficient?b.tacticalFit.lower:-1)-(a.tacticalFit?.sufficient?a.tacticalFit.lower:-1))||b.minutes-a.minutes||String(a.id).localeCompare(String(b.id)));
+ return candidates.map(r=>({...r,tacticalRequested:true,tacticalFit:tacticalFit(r,team,index,1,incumbent),tacticalBenchmark:benchmark?.sufficient?{id:incumbent.id,name:incumbent.name,roleEvidence:incumbent.roleEvidence,lower:benchmark.lower,upper:benchmark.upper}:null})).sort((a,b)=>Number(!!b.tacticalFit?.sufficient)-Number(!!a.tacticalFit?.sufficient)||((b.tacticalFit?.sufficient?b.tacticalFit.lower:-1)-(a.tacticalFit?.sufficient?a.tacticalFit.lower:-1))||b.minutes-a.minutes||String(a.id).localeCompare(String(b.id)));
 }

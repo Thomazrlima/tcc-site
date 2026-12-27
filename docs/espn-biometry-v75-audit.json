@@ -1,0 +1,107 @@
+{
+  "method": "Current-season ESPN roster biometry, exact persistent ID and DOB, explicitly displayed inches/pounds converted. Existing dated historical measurements remain untouched; no name-only joins, conflicts omitted.",
+  "counts": {
+    "BRA1": {
+      "teams_attempted": 20,
+      "teams_valid": 20,
+      "roster_rows": 823,
+      "linked": 235,
+      "heightCm": 177,
+      "weightKg": 163,
+      "citizenship": 235
+    },
+    "BRA2": {
+      "teams_attempted": 20,
+      "teams_valid": 20,
+      "roster_rows": 801,
+      "linked": 279,
+      "heightCm": 179,
+      "weightKg": 168,
+      "citizenship": 279
+    },
+    "ARG": {
+      "teams_attempted": 30,
+      "teams_valid": 30,
+      "roster_rows": 1031,
+      "linked": 690,
+      "heightCm": 647,
+      "weightKg": 607,
+      "citizenship": 690
+    },
+    "CLPD": {
+      "teams_attempted": 16,
+      "teams_valid": 16,
+      "roster_rows": 618,
+      "linked": 378,
+      "heightCm": 324,
+      "weightKg": 302,
+      "citizenship": 378
+    },
+    "PER1": {
+      "teams_attempted": 18,
+      "teams_valid": 18,
+      "roster_rows": 519,
+      "linked": 302,
+      "heightCm": 274,
+      "weightKg": 255,
+      "citizenship": 302
+    },
+    "MEX1": {
+      "teams_attempted": 18,
+      "teams_valid": 18,
+      "roster_rows": 588,
+      "linked": 462,
+      "heightCm": 402,
+      "weightKg": 376,
+      "citizenship": 462
+    },
+    "COL1": {
+      "teams_attempted": 20,
+      "teams_valid": 20,
+      "roster_rows": 506,
+      "linked": 333,
+      "heightCm": 247,
+      "weightKg": 234,
+      "citizenship": 333
+    },
+    "ECU1": {
+      "teams_attempted": 16,
+      "teams_valid": 16,
+      "roster_rows": 531,
+      "linked": 339,
+      "heightCm": 236,
+      "weightKg": 224,
+      "citizenship": 339,
+      "dob_conflict": 2
+    },
+    "BOL1": {
+      "teams_attempted": 16,
+      "teams_valid": 16,
+      "roster_rows": 692,
+      "linked": 248,
+      "heightCm": 210,
+      "weightKg": 205,
+      "citizenship": 248,
+      "dob_conflict": 1
+    },
+    "URU1": {
+      "teams_attempted": 16,
+      "teams_valid": 16,
+      "roster_rows": 483,
+      "linked": 224,
+      "heightCm": 209,
+      "weightKg": 206,
+      "citizenship": 224,
+      "dob_conflict": 1
+    }
+  },
+  "uniqueMatched": 3465,
+  "fields": {
+    "height": 2881,
+    "weight": 2716,
+    "nationality": 3465,
+    "dateOfBirth": 3465
+  },
+  "conflicts": {},
+  "source_sha256": "717fb20ba0267d8d3a7d3ac2ecdfc393e9815358585ffa8368e0fc6dea0ce7d1"
+}

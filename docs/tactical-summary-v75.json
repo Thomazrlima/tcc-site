@@ -1,0 +1,1077 @@
+{
+  "method": "Exploratory continuous axis-based tactical MCDM. Common external pool, calibrated Brazil A/B, Argentina, Peru, Chile; same budgets and ages; 900 min, verified ESPN own denominator, local role peer percentiles n>=15; league-adjusted production where supported; fixed unit base plus observed club need and verified incumbent weakness when available; incomplete metrics bounds, essential metrics, >=70% evidence. No claim of predictive superiority. Local exact-role percentiles first; if fewer than 15 nonconstant observations, explicitly labelled same-league macroposition fallback, also n>=15. Candidates remain exact-role filtered.",
+  "latam": {
+    "method": "Identified current ESR Core observations, only regular phase(s) matching official ESPN games/minutes/goals/assists and unique persistent TM id with source club. No previous source value carried into 2026; current registration role is not observed match position. Exclude ambiguous cross-league identity. No weights for unsupported leagues.",
+    "counts": {
+      "ARG": {
+        "attempted": 253,
+        "accepted": 253,
+        "priced": 251
+      },
+      "CLPD": {
+        "attempted": 44,
+        "accepted": 43,
+        "priced": 40,
+        "simultaneous_Brazil_identity": 1
+      },
+      "PER1": {
+        "attempted": 43,
+        "accepted": 43,
+        "priced": 43
+      }
+    },
+    "rows": 335,
+    "priced": 330,
+    "excluded_duplicate_ids": 4,
+    "source_sha256": "7a991fd4b46f0175347295ce439a946456c7caa13b27b4458774b2ff334f1236"
+  },
+  "biometry": {
+    "method": "Current-season ESPN roster biometry, exact persistent ID and DOB, explicitly displayed inches/pounds converted. Existing dated historical measurements remain untouched; no name-only joins, conflicts omitted.",
+    "counts": {
+      "BRA1": {
+        "teams_attempted": 20,
+        "teams_valid": 20,
+        "roster_rows": 823,
+        "linked": 235,
+        "heightCm": 177,
+        "weightKg": 163,
+        "citizenship": 235
+      },
+      "BRA2": {
+        "teams_attempted": 20,
+        "teams_valid": 20,
+        "roster_rows": 801,
+        "linked": 279,
+        "heightCm": 179,
+        "weightKg": 168,
+        "citizenship": 279
+      },
+      "ARG": {
+        "teams_attempted": 30,
+        "teams_valid": 30,
+        "roster_rows": 1031,
+        "linked": 690,
+        "heightCm": 647,
+        "weightKg": 607,
+        "citizenship": 690
+      },
+      "CLPD": {
+        "teams_attempted": 16,
+        "teams_valid": 16,
+        "roster_rows": 618,
+        "linked": 378,
+        "heightCm": 324,
+        "weightKg": 302,
+        "citizenship": 378
+      },
+      "PER1": {
+        "teams_attempted": 18,
+        "teams_valid": 18,
+        "roster_rows": 519,
+        "linked": 302,
+        "heightCm": 274,
+        "weightKg": 255,
+        "citizenship": 302
+      },
+      "MEX1": {
+        "teams_attempted": 18,
+        "teams_valid": 18,
+        "roster_rows": 588,
+        "linked": 462,
+        "heightCm": 402,
+        "weightKg": 376,
+        "citizenship": 462
+      },
+      "COL1": {
+        "teams_attempted": 20,
+        "teams_valid": 20,
+        "roster_rows": 506,
+        "linked": 333,
+        "heightCm": 247,
+        "weightKg": 234,
+        "citizenship": 333
+      },
+      "ECU1": {
+        "teams_attempted": 16,
+        "teams_valid": 16,
+        "roster_rows": 531,
+        "linked": 339,
+        "heightCm": 236,
+        "weightKg": 224,
+        "citizenship": 339,
+        "dob_conflict": 2
+      },
+      "BOL1": {
+        "teams_attempted": 16,
+        "teams_valid": 16,
+        "roster_rows": 692,
+        "linked": 248,
+        "heightCm": 210,
+        "weightKg": 205,
+        "citizenship": 248,
+        "dob_conflict": 1
+      },
+      "URU1": {
+        "teams_attempted": 16,
+        "teams_valid": 16,
+        "roster_rows": 483,
+        "linked": 224,
+        "heightCm": 209,
+        "weightKg": 206,
+        "citizenship": 224,
+        "dob_conflict": 1
+      }
+    },
+    "uniqueMatched": 3465,
+    "fields": {
+      "height": 2881,
+      "weight": 2716,
+      "nationality": 3465,
+      "dateOfBirth": 3465
+    },
+    "conflicts": {},
+    "source_sha256": "717fb20ba0267d8d3a7d3ac2ecdfc393e9815358585ffa8368e0fc6dea0ce7d1"
+  },
+  "scenarios": 36,
+  "differentOrder": 18,
+  "sameOrder": 16,
+  "insufficient": 2,
+  "results": [
+    {
+      "role": "Centre-Forward",
+      "budget": 300000,
+      "pool": 3,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 2,
+        "614": 2,
+        "8718": 2
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Centre-Forward",
+      "budget": 1000000,
+      "pool": 14,
+      "overlap": 0.6666666666666666,
+      "sameOrder": false,
+      "eligible": {
+        "189": 13,
+        "614": 13,
+        "8718": 13
+      },
+      "sensitivity": {
+        "189": [
+          0.42857142857142855,
+          1
+        ],
+        "614": [
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "8718": [
+          0.6666666666666666,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Centre-Forward",
+      "budget": 3000000,
+      "pool": 26,
+      "overlap": 0.6666666666666666,
+      "sameOrder": false,
+      "eligible": {
+        "189": 23,
+        "614": 23,
+        "8718": 23
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          0.6666666666666666
+        ],
+        "614": [
+          1,
+          0.6666666666666666
+        ],
+        "8718": [
+          0.6666666666666666,
+          0.6666666666666666
+        ]
+      }
+    },
+    {
+      "role": "Centre-Forward",
+      "budget": 10000000,
+      "pool": 34,
+      "overlap": 0.6666666666666666,
+      "sameOrder": false,
+      "eligible": {
+        "189": 31,
+        "614": 31,
+        "8718": 31
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Left Winger",
+      "budget": 300000,
+      "pool": 3,
+      "overlap": 1,
+      "sameOrder": null,
+      "eligible": {
+        "189": 1,
+        "614": 1,
+        "8718": 1
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Left Winger",
+      "budget": 1000000,
+      "pool": 16,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 6,
+        "614": 6,
+        "8718": 6
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Left Winger",
+      "budget": 3000000,
+      "pool": 23,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 11,
+        "614": 11,
+        "8718": 11
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Left Winger",
+      "budget": 10000000,
+      "pool": 35,
+      "overlap": 1,
+      "sameOrder": false,
+      "eligible": {
+        "189": 21,
+        "614": 21,
+        "8718": 21
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          0.6666666666666666,
+          1
+        ],
+        "8718": [
+          0.6666666666666666,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Right Winger",
+      "budget": 300000,
+      "pool": 3,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 2,
+        "614": 2,
+        "8718": 2
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Right Winger",
+      "budget": 1000000,
+      "pool": 16,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 7,
+        "614": 7,
+        "8718": 7
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Right Winger",
+      "budget": 3000000,
+      "pool": 25,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 13,
+        "614": 13,
+        "8718": 13
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Right Winger",
+      "budget": 10000000,
+      "pool": 38,
+      "overlap": 1,
+      "sameOrder": false,
+      "eligible": {
+        "189": 19,
+        "614": 19,
+        "8718": 19
+      },
+      "sensitivity": {
+        "189": [
+          0.6666666666666666,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          0.6666666666666666,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Central Midfield",
+      "budget": 300000,
+      "pool": 2,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 2,
+        "614": 2,
+        "8718": 2
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Central Midfield",
+      "budget": 1000000,
+      "pool": 18,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 5,
+        "614": 5,
+        "8718": 5
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Central Midfield",
+      "budget": 3000000,
+      "pool": 30,
+      "overlap": 1,
+      "sameOrder": false,
+      "eligible": {
+        "189": 11,
+        "614": 11,
+        "8718": 11
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          0.6666666666666666
+        ],
+        "614": [
+          1,
+          0.6666666666666666
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Central Midfield",
+      "budget": 10000000,
+      "pool": 42,
+      "overlap": 0.6666666666666666,
+      "sameOrder": false,
+      "eligible": {
+        "189": 21,
+        "614": 21,
+        "8718": 21
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          0.6666666666666666
+        ],
+        "614": [
+          1,
+          0.6666666666666666
+        ],
+        "8718": [
+          0.6666666666666666,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Defensive Midfield",
+      "budget": 300000,
+      "pool": 8,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 2,
+        "614": 2,
+        "8718": 2
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Defensive Midfield",
+      "budget": 1000000,
+      "pool": 28,
+      "overlap": 1,
+      "sameOrder": false,
+      "eligible": {
+        "189": 6,
+        "614": 6,
+        "8718": 6
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Defensive Midfield",
+      "budget": 3000000,
+      "pool": 40,
+      "overlap": 0.6666666666666666,
+      "sameOrder": false,
+      "eligible": {
+        "189": 11,
+        "614": 11,
+        "8718": 11
+      },
+      "sensitivity": {
+        "189": [
+          0.6666666666666666,
+          1
+        ],
+        "614": [
+          1,
+          0.6666666666666666
+        ],
+        "8718": [
+          0.6666666666666666,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Defensive Midfield",
+      "budget": 10000000,
+      "pool": 55,
+      "overlap": 1,
+      "sameOrder": false,
+      "eligible": {
+        "189": 22,
+        "614": 22,
+        "8718": 22
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Centre-Back",
+      "budget": 300000,
+      "pool": 11,
+      "overlap": 1,
+      "sameOrder": false,
+      "eligible": {
+        "189": 4,
+        "614": 4,
+        "8718": 4
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Centre-Back",
+      "budget": 1000000,
+      "pool": 38,
+      "overlap": 0.6666666666666666,
+      "sameOrder": false,
+      "eligible": {
+        "189": 8,
+        "614": 8,
+        "8718": 8
+      },
+      "sensitivity": {
+        "189": [
+          0.6666666666666666,
+          1
+        ],
+        "614": [
+          0.6666666666666666,
+          1
+        ],
+        "8718": [
+          1,
+          0.6666666666666666
+        ]
+      }
+    },
+    {
+      "role": "Centre-Back",
+      "budget": 3000000,
+      "pool": 61,
+      "overlap": 0.6666666666666666,
+      "sameOrder": false,
+      "eligible": {
+        "189": 18,
+        "614": 18,
+        "8718": 18
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          0.6666666666666666
+        ],
+        "614": [
+          1,
+          0.6666666666666666
+        ],
+        "8718": [
+          0.6666666666666666,
+          0.6666666666666666
+        ]
+      }
+    },
+    {
+      "role": "Centre-Back",
+      "budget": 10000000,
+      "pool": 82,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 32,
+        "614": 32,
+        "8718": 32
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          0.6666666666666666
+        ]
+      }
+    },
+    {
+      "role": "Left-Back",
+      "budget": 300000,
+      "pool": 5,
+      "overlap": 1,
+      "sameOrder": null,
+      "eligible": {
+        "189": 1,
+        "614": 1,
+        "8718": 1
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Left-Back",
+      "budget": 1000000,
+      "pool": 19,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 7,
+        "614": 7,
+        "8718": 7
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Left-Back",
+      "budget": 3000000,
+      "pool": 36,
+      "overlap": 1,
+      "sameOrder": false,
+      "eligible": {
+        "189": 14,
+        "614": 14,
+        "8718": 14
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Left-Back",
+      "budget": 10000000,
+      "pool": 42,
+      "overlap": 0.6666666666666666,
+      "sameOrder": false,
+      "eligible": {
+        "189": 18,
+        "614": 18,
+        "8718": 18
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "8718": [
+          0.6666666666666666,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Right-Back",
+      "budget": 300000,
+      "pool": 8,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 2,
+        "614": 2,
+        "8718": 2
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Right-Back",
+      "budget": 1000000,
+      "pool": 22,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 8,
+        "614": 8,
+        "8718": 8
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Right-Back",
+      "budget": 3000000,
+      "pool": 40,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 14,
+        "614": 14,
+        "8718": 14
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Right-Back",
+      "budget": 10000000,
+      "pool": 52,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 21,
+        "614": 21,
+        "8718": 21
+      },
+      "sensitivity": {
+        "189": [
+          0.6666666666666666,
+          1
+        ],
+        "614": [
+          0.6666666666666666,
+          1
+        ],
+        "8718": [
+          0.6666666666666666,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Goalkeeper",
+      "budget": 300000,
+      "pool": 4,
+      "overlap": 1,
+      "sameOrder": true,
+      "eligible": {
+        "189": 3,
+        "614": 3,
+        "8718": 3
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Goalkeeper",
+      "budget": 1000000,
+      "pool": 13,
+      "overlap": 1,
+      "sameOrder": false,
+      "eligible": {
+        "189": 8,
+        "614": 8,
+        "8718": 8
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          1
+        ],
+        "614": [
+          1,
+          1
+        ],
+        "8718": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Goalkeeper",
+      "budget": 3000000,
+      "pool": 19,
+      "overlap": 0.6666666666666666,
+      "sameOrder": false,
+      "eligible": {
+        "189": 13,
+        "614": 13,
+        "8718": 13
+      },
+      "sensitivity": {
+        "189": [
+          1,
+          0.6666666666666666
+        ],
+        "614": [
+          1,
+          0.6666666666666666
+        ],
+        "8718": [
+          0.6666666666666666,
+          1
+        ]
+      }
+    },
+    {
+      "role": "Goalkeeper",
+      "budget": 10000000,
+      "pool": 25,
+      "overlap": 0.6666666666666666,
+      "sameOrder": false,
+      "eligible": {
+        "189": 17,
+        "614": 17,
+        "8718": 17
+      },
+      "sensitivity": {
+        "189": [
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "614": [
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "8718": [
+          0.6666666666666666,
+          0.6666666666666666
+        ]
+      }
+    }
+  ]
+}
