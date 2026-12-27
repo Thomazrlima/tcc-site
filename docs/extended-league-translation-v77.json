@@ -1,0 +1,323 @@
+{
+  "method": "Same persistent ID, single club-season, same macro, ≥450 minutes each year. Historical match-level views require >=90% club fixture coverage; no unknown data imputation. Adjacent-season log smoothed rate change, age/role, league incidence; Ridge alpha=10; train through 2025, 2026 observed test. Player-cluster bootstrap. Strict test uses validated current cohort, expanded observed-scope sensitivity includes partial league phases and is not annual comparability. Exploratory association not causal league strength.",
+  "rows": 14253,
+  "uniquePlayerYear": 13799,
+  "pairs": 6411,
+  "metrics": {
+    "goals": {
+      "train_pairs": 5382,
+      "train_movers": 631,
+      "test_pairs": 971,
+      "factors": {
+        "BRA1": {
+          "factor": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "movers": 433,
+          "connected": true
+        },
+        "ARG": {
+          "factor": 0.9693461727262066,
+          "ci95": [
+            0.8395384803568954,
+            1.1151870948991323
+          ],
+          "movers": 191,
+          "connected": true
+        },
+        "BRA2": {
+          "factor": 0.9548052836074169,
+          "ci95": [
+            0.8797378673103007,
+            1.0427937922861952
+          ],
+          "movers": 394,
+          "connected": true
+        },
+        "CLPD": {
+          "factor": 0.86251319086631,
+          "ci95": [
+            0.7522358318375681,
+            1.018106300205106
+          ],
+          "movers": 119,
+          "connected": true
+        },
+        "COL1": {
+          "factor": 0.9473839848025952,
+          "ci95": [
+            0.8032032011523854,
+            1.1147118468607842
+          ],
+          "movers": 22,
+          "connected": true
+        },
+        "ECU1": {
+          "factor": 0.8894768398904415,
+          "ci95": [
+            0.759538351078809,
+            1.055459650722599
+          ],
+          "movers": 24,
+          "connected": true
+        },
+        "MEX1": {
+          "factor": 1.0895603338346693,
+          "ci95": [
+            0.8567580811035456,
+            1.4058909141256422
+          ],
+          "movers": 28,
+          "connected": true
+        },
+        "PER1": {
+          "factor": 0.7749118535770014,
+          "ci95": [
+            0.6218371159173656,
+            1.0050778688078632
+          ],
+          "movers": 51,
+          "connected": true
+        },
+        "URU1": {
+          "factor": null,
+          "ci95": null,
+          "movers": 0,
+          "connected": false
+        }
+      },
+      "test": {
+        "all_observed_scope_sensitivity": {
+          "n": 971,
+          "mae": {
+            "previous": 0.0670578229979422,
+            "without_league": 0.05762341718340258,
+            "with_league": 0.05769735786708045
+          },
+          "spearman": {
+            "previous": 0.6528344436869548,
+            "without_league": 0.7159957085238414,
+            "with_league": 0.7167351616593035
+          }
+        },
+        "league_moves_observed_scope_sensitivity": {
+          "n": 163,
+          "mae": {
+            "previous": 0.07234837011385307,
+            "without_league": 0.05060431942102198,
+            "with_league": 0.05109631453089381
+          },
+          "spearman": {
+            "previous": 0.6554016655041623,
+            "without_league": 0.7309314401937476,
+            "with_league": 0.7326078884510726
+          },
+          "movers_by_league": {
+            "ARG": 55,
+            "COL1": 23,
+            "CLPD": 18,
+            "BRA1": 84,
+            "BRA2": 72,
+            "MEX1": 23,
+            "URU1": 15,
+            "PER1": 11,
+            "ECU1": 25
+          }
+        },
+        "strict_current_cohort": {
+          "n": 621,
+          "mae": {
+            "previous": 0.06794047950903204,
+            "without_league": 0.056729439743671194,
+            "with_league": 0.05679708910894485
+          },
+          "spearman": {
+            "previous": 0.6574413745304676,
+            "without_league": 0.7205588843108676,
+            "with_league": 0.719995819985228
+          }
+        },
+        "strict_current_league_moves": {
+          "n": 107,
+          "mae": {
+            "previous": 0.06604333560225802,
+            "without_league": 0.044833255682578635,
+            "with_league": 0.0453236203884782
+          },
+          "spearman": {
+            "previous": 0.588468103971533,
+            "without_league": 0.6844275945845335,
+            "with_league": 0.6771782362507103
+          },
+          "movers_by_league": {
+            "ARG": 35,
+            "CLPD": 11,
+            "BRA1": 80,
+            "BRA2": 68,
+            "PER1": 5,
+            "COL1": 4,
+            "ECU1": 5,
+            "MEX1": 6
+          }
+        }
+      }
+    },
+    "assists": {
+      "train_pairs": 5299,
+      "train_movers": 611,
+      "test_pairs": 744,
+      "factors": {
+        "BRA1": {
+          "factor": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "movers": 432,
+          "connected": true
+        },
+        "ARG": {
+          "factor": 0.9934474767172972,
+          "ci95": [
+            0.8750551803865434,
+            1.1499763048460954
+          ],
+          "movers": 179,
+          "connected": true
+        },
+        "BRA2": {
+          "factor": 0.8950320894676079,
+          "ci95": [
+            0.8177413872847207,
+            0.9730148293885411
+          ],
+          "movers": 395,
+          "connected": true
+        },
+        "CLPD": {
+          "factor": 0.898579770107429,
+          "ci95": [
+            0.7589643892218092,
+            1.0539222177897067
+          ],
+          "movers": 119,
+          "connected": true
+        },
+        "COL1": {
+          "factor": 0.9058099252149652,
+          "ci95": [
+            0.7617927870530306,
+            1.1041657100552542
+          ],
+          "movers": 25,
+          "connected": true
+        },
+        "ECU1": {
+          "factor": null,
+          "ci95": null,
+          "movers": 0,
+          "connected": false
+        },
+        "MEX1": {
+          "factor": 1.0029666240704245,
+          "ci95": [
+            0.794209011265921,
+            1.3088334965792625
+          ],
+          "movers": 27,
+          "connected": true
+        },
+        "PER1": {
+          "factor": 0.6981999483218989,
+          "ci95": [
+            0.5713852792260755,
+            0.8770016417540485
+          ],
+          "movers": 45,
+          "connected": true
+        },
+        "URU1": {
+          "factor": null,
+          "ci95": null,
+          "movers": 0,
+          "connected": false
+        }
+      },
+      "test": {
+        "all_observed_scope_sensitivity": {
+          "n": 744,
+          "mae": {
+            "previous": 0.05730397865816338,
+            "without_league": 0.04933237491557245,
+            "with_league": 0.049376152043143655
+          },
+          "spearman": {
+            "previous": 0.49305556395303424,
+            "without_league": 0.5700780890899707,
+            "with_league": 0.5703945740465876
+          }
+        },
+        "league_moves_observed_scope_sensitivity": {
+          "n": 115,
+          "mae": {
+            "previous": 0.05263696551541853,
+            "without_league": 0.04780036626942189,
+            "with_league": 0.048055698783014085
+          },
+          "spearman": {
+            "previous": 0.5497593308608855,
+            "without_league": 0.619805886530419,
+            "with_league": 0.6325258423419869
+          },
+          "movers_by_league": {
+            "ARG": 43,
+            "COL1": 19,
+            "CLPD": 16,
+            "BRA1": 57,
+            "BRA2": 48,
+            "MEX1": 21,
+            "PER1": 10,
+            "ECU1": 16
+          }
+        },
+        "strict_current_cohort": {
+          "n": 508,
+          "mae": {
+            "previous": 0.057658075861458845,
+            "without_league": 0.0504961117239292,
+            "with_league": 0.05048873008127161
+          },
+          "spearman": {
+            "previous": 0.48015269668356486,
+            "without_league": 0.5620858067978772,
+            "with_league": 0.5627764916081365
+          }
+        },
+        "strict_current_league_moves": {
+          "n": 75,
+          "mae": {
+            "previous": 0.05050064986983568,
+            "without_league": 0.0463119259129364,
+            "with_league": 0.04617666195034278
+          },
+          "spearman": {
+            "previous": 0.5327169274537695,
+            "without_league": 0.6007681365576102,
+            "with_league": 0.6182645803698434
+          },
+          "movers_by_league": {
+            "ARG": 28,
+            "CLPD": 11,
+            "BRA1": 53,
+            "BRA2": 45,
+            "PER1": 4,
+            "COL1": 4,
+            "MEX1": 5
+          }
+        }
+      }
+    }
+  }
+}

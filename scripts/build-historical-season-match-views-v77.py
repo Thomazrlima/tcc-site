@@ -5,10 +5,11 @@ from pathlib import Path
 D=Path('dist');L=D/'latam-data';P=Path('docs')
 def read(p):return json.loads(Path(p).read_text())
 Y=int(sys.argv[1]) if len(sys.argv)>1 else 2025
+selected=set(sys.argv[2:])
 m=read(f'/tmp/halftime-historical-v77-audit-{Y}.json');summary={}
 for x in m['summary']:
  n=x['audit'].get('valid',0);c=x['clubs'];total=x['fixturesExpected']
- if n>=20 and x.get('scheduleCensusComplete') and n/total>=.5:summary[x['league'],x['year']]=x
+ if (not selected or x['league'] in selected) and n>=20 and x.get('scheduleCensusComplete') and x['fixturesRead']==total and n/total>=.5:summary[x['league'],x['year']]=x
 if not summary:raise ValueError('no sufficient observed match set for V77')
 by=collections.defaultdict(set);birth={};evidence=collections.defaultdict(set)
 for x in read(P/'espn-latam-market-2026.json')['matches']:
@@ -27,7 +28,10 @@ for a in m['rows']:
 reg={}
 for (l,y,t),c in known.items():
  for a in c.get('players',[]):
-  k=l,y,t,str(a['id']);reg[k]=a;groups.setdefault(k,[])
+  k=l,y,t,str(a['id']);reg[k]=a
+  # A Mexican provider season spans two calendar years. Extra roster-only names
+  # cannot be assumed to have belonged to the requested calendar-year squad.
+  if l!='MEX1':groups.setdefault(k,[])
 wanted={(next(iter(by[e])),y)for l,y,t,e in groups if len(by[e])==1};prices={}
 def add(i,date,v,source):
  try:k=i,int(date[:4]);v=float(v)
@@ -68,7 +72,7 @@ for (l,y,t,e),a in groups.items():
 idx=read(L/'index.json');hidx=read(D/'historical-roster-index.json');files={};report=[]
 for (l,y),rs in rows.items():
  s=summary[l,y];f=f'{l}-{y}-espn-partidas.json';(L/f).write_text(json.dumps(rs,ensure_ascii=False,separators=(',',':'))+'\n')
- metaRow={'league':l,'year':y,'source':'ESPN','file':f,'rows':len(rs),'players':len({r[0]for r in rs}),'minutesObserved':sum(r[3]is not None for r in rs),'gamesObserved':sum(r[4]is not None for r in rs),'marketObserved':sum(r[13]is not None for r in rs),'min900':sum((r[3]or 0)>=900 for r in rs),'scope':f'ESPN · {s["audit"]["valid"]}/{s["fixturesExpected"]} partidas verificadas; minutos do recorte por clube, não total anual','rankingValidated':False}
+ metaRow={'league':l,'year':y,'source':'ESPN','file':f,'rows':len(rs),'players':len({r[0]for r in rs}),'minutesObserved':sum(r[3]is not None for r in rs),'gamesObserved':sum(r[4]is not None for r in rs),'marketObserved':sum(r[13]is not None for r in rs),'min900':sum((r[3]or 0)>=900 for r in rs),'scope':f'ESPN · {s["audit"]["valid"]}/{s["fixturesExpected"]} partidas verificadas no ano civil; minutos observados, sem extrapolação','rankingValidated':False}
  for c in idx['coverage']:
   if c['league']==l and c['year']==y:
    oldPrimary={k:v for k,v in c.items()if k not in ['secondaryCoverage','secondaryFile','archivedViews','legacyCoverage']};oldSecondary=c.get('secondaryCoverage')
@@ -78,6 +82,7 @@ for (l,y),rs in rows.items():
     if oldSecondary and oldSecondary.get('file')!=f:archived.append(oldSecondary)
     if oldPrimary.get('file')!=f:c.update(**metaRow,secondaryCoverage=oldPrimary,secondaryFile=oldPrimary.get('file'),archivedViews=archived,legacyCoverage=c.get('legacyCoverage')or oldPrimary)
     else:c.update(**metaRow,archivedViews=archived)
+    for key in ('rawFile','identityQuarantined'):c.pop(key,None)
    else:
     if oldSecondary and oldSecondary.get('file')!=f:archived.append(oldSecondary)
     c.update(secondaryCoverage=metaRow,secondaryFile=f,archivedViews=archived)

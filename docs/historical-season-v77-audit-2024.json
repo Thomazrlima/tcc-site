@@ -1,0 +1,430 @@
+{
+  "summary": [
+    {
+      "schedules_read": 16,
+      "schedules_valid": 16,
+      "fixturesExpected": 319,
+      "fixturesRead": 319,
+      "audit": {
+        "missing roster summary": 319
+      },
+      "clubs": [
+        {
+          "teamId": "10311",
+          "expected": 40,
+          "valid": 0
+        },
+        {
+          "teamId": "21379",
+          "expected": 44,
+          "valid": 0
+        },
+        {
+          "teamId": "6046",
+          "expected": 40,
+          "valid": 0
+        },
+        {
+          "teamId": "2682",
+          "expected": 38,
+          "valid": 0
+        },
+        {
+          "teamId": "22174",
+          "expected": 40,
+          "valid": 0
+        },
+        {
+          "teamId": "20889",
+          "expected": 42,
+          "valid": 0
+        },
+        {
+          "teamId": "22137",
+          "expected": 45,
+          "valid": 0
+        },
+        {
+          "teamId": "6047",
+          "expected": 38,
+          "valid": 0
+        },
+        {
+          "teamId": "18984",
+          "expected": 38,
+          "valid": 0
+        },
+        {
+          "teamId": "2681",
+          "expected": 41,
+          "valid": 0
+        },
+        {
+          "teamId": "20890",
+          "expected": 38,
+          "valid": 0
+        },
+        {
+          "teamId": "6054",
+          "expected": 38,
+          "valid": 0
+        },
+        {
+          "teamId": "9497",
+          "expected": 38,
+          "valid": 0
+        },
+        {
+          "teamId": "19425",
+          "expected": 38,
+          "valid": 0
+        },
+        {
+          "teamId": "20655",
+          "expected": 38,
+          "valid": 0
+        },
+        {
+          "teamId": "2687",
+          "expected": 42,
+          "valid": 0
+        }
+      ],
+      "year": 2024,
+      "league": "BOL1",
+      "schedules_expected": 16,
+      "scheduleCensusComplete": true,
+      "validPct": 0.0
+    },
+    {
+      "schedules_read": 20,
+      "schedules_valid": 20,
+      "fixturesExpected": 432,
+      "fixturesRead": 432,
+      "audit": {
+        "valid": 416,
+        "goals_reconciled": 413,
+        "assists_complete": 416,
+        "invalid starting eleven": 8,
+        "substitution order/roster conflict": 5,
+        "substitution flags disagree": 2,
+        "appearances disagree": 1
+      },
+      "clubs": [
+        {
+          "teamId": "5488",
+          "expected": 52,
+          "valid": 50
+        },
+        {
+          "teamId": "10309",
+          "expected": 38,
+          "valid": 37
+        },
+        {
+          "teamId": "9761",
+          "expected": 38,
+          "valid": 36
+        },
+        {
+          "teamId": "2672",
+          "expected": 38,
+          "valid": 38
+        },
+        {
+          "teamId": "5486",
+          "expected": 44,
+          "valid": 42
+        },
+        {
+          "teamId": "2690",
+          "expected": 38,
+          "valid": 37
+        },
+        {
+          "teamId": "5480",
+          "expected": 38,
+          "valid": 37
+        },
+        {
+          "teamId": "4928",
+          "expected": 38,
+          "valid": 38
+        },
+        {
+          "teamId": "4815",
+          "expected": 50,
+          "valid": 50
+        },
+        {
+          "teamId": "5484",
+          "expected": 50,
+          "valid": 50
+        },
+        {
+          "teamId": "5481",
+          "expected": 38,
+          "valid": 35
+        },
+        {
+          "teamId": "8109",
+          "expected": 44,
+          "valid": 44
+        },
+        {
+          "teamId": "5264",
+          "expected": 46,
+          "valid": 45
+        },
+        {
+          "teamId": "2919",
+          "expected": 50,
+          "valid": 47
+        },
+        {
+          "teamId": "5489",
+          "expected": 52,
+          "valid": 48
+        },
+        {
+          "teamId": "9762",
+          "expected": 38,
+          "valid": 38
+        },
+        {
+          "teamId": "5485",
+          "expected": 44,
+          "valid": 43
+        },
+        {
+          "teamId": "6137",
+          "expected": 46,
+          "valid": 46
+        },
+        {
+          "teamId": "7445",
+          "expected": 44,
+          "valid": 33
+        },
+        {
+          "teamId": "9773",
+          "expected": 38,
+          "valid": 38
+        }
+      ],
+      "year": 2024,
+      "league": "COL1",
+      "schedules_expected": 20,
+      "scheduleCensusComplete": true,
+      "validPct": 96.3
+    },
+    {
+      "schedules_read": 16,
+      "schedules_valid": 16,
+      "fixturesExpected": 240,
+      "fixturesRead": 240,
+      "audit": {
+        "valid": 239,
+        "goals_reconciled": 238,
+        "substitution flags disagree": 1
+      },
+      "clubs": [
+        {
+          "teamId": "1011",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "21392",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "6017",
+          "expected": 30,
+          "valid": 29
+        },
+        {
+          "teamId": "17176",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "20695",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "2686",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "882",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "18439",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "4816",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "9283",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "4812",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "21843",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "2668",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "9292",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "7422",
+          "expected": 30,
+          "valid": 29
+        },
+        {
+          "teamId": "17086",
+          "expected": 30,
+          "valid": 30
+        }
+      ],
+      "year": 2024,
+      "league": "ECU1",
+      "schedules_expected": 16,
+      "scheduleCensusComplete": true,
+      "validPct": 99.58
+    },
+    {
+      "schedules_read": 36,
+      "schedules_valid": 36,
+      "fixturesExpected": 340,
+      "fixturesRead": 340,
+      "audit": {
+        "valid": 339,
+        "goals_reconciled": 339,
+        "assists_complete": 339,
+        "appearances disagree": 1
+      },
+      "clubs": [
+        {
+          "teamId": "232",
+          "expected": 38,
+          "valid": 38
+        },
+        {
+          "teamId": "10125",
+          "expected": 38,
+          "valid": 38
+        },
+        {
+          "teamId": "231",
+          "expected": 34,
+          "valid": 34
+        },
+        {
+          "teamId": "17851",
+          "expected": 34,
+          "valid": 34
+        },
+        {
+          "teamId": "229",
+          "expected": 36,
+          "valid": 36
+        },
+        {
+          "teamId": "20702",
+          "expected": 34,
+          "valid": 33
+        },
+        {
+          "teamId": "225",
+          "expected": 34,
+          "valid": 34
+        },
+        {
+          "teamId": "233",
+          "expected": 39,
+          "valid": 39
+        },
+        {
+          "teamId": "228",
+          "expected": 34,
+          "valid": 33
+        },
+        {
+          "teamId": "220",
+          "expected": 44,
+          "valid": 44
+        },
+        {
+          "teamId": "223",
+          "expected": 38,
+          "valid": 38
+        },
+        {
+          "teamId": "15720",
+          "expected": 38,
+          "valid": 38
+        },
+        {
+          "teamId": "222",
+          "expected": 35,
+          "valid": 35
+        },
+        {
+          "teamId": "234",
+          "expected": 38,
+          "valid": 38
+        },
+        {
+          "teamId": "218",
+          "expected": 44,
+          "valid": 44
+        },
+        {
+          "teamId": "219",
+          "expected": 39,
+          "valid": 39
+        },
+        {
+          "teamId": "216",
+          "expected": 36,
+          "valid": 36
+        },
+        {
+          "teamId": "227",
+          "expected": 47,
+          "valid": 47
+        }
+      ],
+      "year": 2024,
+      "league": "MEX1",
+      "schedules_expected": 36,
+      "scheduleCensusComplete": true,
+      "validPct": 99.71
+    }
+  ],
+  "method": "Calendar year, verified ESPN season schedule and match-level substitutes/discipline; minutes clipped to regulation. Goals validated against scoreboard, assists retained only where observed. Never extrapolate missing events or equate partial scope with full season."
+}

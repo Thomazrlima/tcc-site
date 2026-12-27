@@ -1,0 +1,352 @@
+{
+  "method": "Derived public views quarantine zero source identifiers and unlinked API ID collisions appearing at >4 clubs in ≥3 different leagues in the same year; do not reconstruct a player from placeholder names. The original league files remain byte-identical and roster source versions in Git history. Ordinary transfer cases retained.",
+  "collisions": [
+    {
+      "id": "af:43331",
+      "year": 2020,
+      "clubs": 53,
+      "leagues": 5,
+      "names": [
+        "Vicente Belmar"
+      ]
+    },
+    {
+      "id": "af:43331",
+      "year": 2021,
+      "clubs": 52,
+      "leagues": 5,
+      "names": [
+        "Vicente Belmar"
+      ]
+    },
+    {
+      "id": "af:43331",
+      "year": 2022,
+      "clubs": 63,
+      "leagues": 5,
+      "names": [
+        "Vicente Belmar"
+      ]
+    },
+    {
+      "id": "af:43331",
+      "year": 2023,
+      "clubs": 55,
+      "leagues": 5,
+      "names": [
+        "Vicente Belmar"
+      ]
+    },
+    {
+      "id": "af:43331",
+      "year": 2024,
+      "clubs": 42,
+      "leagues": 5,
+      "names": [
+        "Vicente Belmar"
+      ]
+    },
+    {
+      "id": "af:43331",
+      "year": 2025,
+      "clubs": 62,
+      "leagues": 5,
+      "names": [
+        "Vicente Belmar"
+      ]
+    }
+  ],
+  "rosterRowsQuarantined": 327,
+  "rosterFilesChanged": 122,
+  "rosterByLeagueYear": [
+    {
+      "league": "ARG",
+      "year": 2020,
+      "rows": 15
+    },
+    {
+      "league": "ARG",
+      "year": 2021,
+      "rows": 16
+    },
+    {
+      "league": "ARG",
+      "year": 2022,
+      "rows": 22
+    },
+    {
+      "league": "ARG",
+      "year": 2023,
+      "rows": 17
+    },
+    {
+      "league": "ARG",
+      "year": 2024,
+      "rows": 10
+    },
+    {
+      "league": "ARG",
+      "year": 2025,
+      "rows": 16
+    },
+    {
+      "league": "BRA1",
+      "year": 2020,
+      "rows": 13
+    },
+    {
+      "league": "BRA1",
+      "year": 2021,
+      "rows": 7
+    },
+    {
+      "league": "BRA1",
+      "year": 2022,
+      "rows": 15
+    },
+    {
+      "league": "BRA1",
+      "year": 2023,
+      "rows": 10
+    },
+    {
+      "league": "BRA1",
+      "year": 2024,
+      "rows": 5
+    },
+    {
+      "league": "BRA1",
+      "year": 2025,
+      "rows": 13
+    },
+    {
+      "league": "BRA2",
+      "year": 2020,
+      "rows": 15
+    },
+    {
+      "league": "BRA2",
+      "year": 2021,
+      "rows": 13
+    },
+    {
+      "league": "BRA2",
+      "year": 2022,
+      "rows": 12
+    },
+    {
+      "league": "BRA2",
+      "year": 2023,
+      "rows": 12
+    },
+    {
+      "league": "BRA2",
+      "year": 2024,
+      "rows": 15
+    },
+    {
+      "league": "BRA2",
+      "year": 2025,
+      "rows": 19
+    },
+    {
+      "league": "CLPD",
+      "year": 2020,
+      "rows": 6
+    },
+    {
+      "league": "CLPD",
+      "year": 2021,
+      "rows": 10
+    },
+    {
+      "league": "CLPD",
+      "year": 2022,
+      "rows": 4
+    },
+    {
+      "league": "CLPD",
+      "year": 2023,
+      "rows": 4
+    },
+    {
+      "league": "CLPD",
+      "year": 2024,
+      "rows": 5
+    },
+    {
+      "league": "CLPD",
+      "year": 2025,
+      "rows": 9
+    },
+    {
+      "league": "PER1",
+      "year": 2020,
+      "rows": 4
+    },
+    {
+      "league": "PER1",
+      "year": 2021,
+      "rows": 6
+    },
+    {
+      "league": "PER1",
+      "year": 2022,
+      "rows": 10
+    },
+    {
+      "league": "PER1",
+      "year": 2023,
+      "rows": 12
+    },
+    {
+      "league": "PER1",
+      "year": 2024,
+      "rows": 7
+    },
+    {
+      "league": "PER1",
+      "year": 2025,
+      "rows": 5
+    }
+  ],
+  "legacyRowsQuarantined": 103,
+  "legacyViews": [
+    {
+      "league": "BOL1",
+      "year": 2023,
+      "view": "primary",
+      "rawFile": "BOL1-2023.json",
+      "cleanFile": "BOL1-2023-identity-clean.json",
+      "quarantined": 4
+    },
+    {
+      "league": "BOL1",
+      "year": 2024,
+      "view": "primary",
+      "rawFile": "BOL1-2024.json",
+      "cleanFile": "BOL1-2024-identity-clean.json",
+      "quarantined": 6
+    },
+    {
+      "league": "BOL1",
+      "year": 2025,
+      "view": "primary",
+      "rawFile": "BOL1-2025.json",
+      "cleanFile": "BOL1-2025-identity-clean.json",
+      "quarantined": 3
+    },
+    {
+      "league": "COL1",
+      "year": 2021,
+      "view": "primary",
+      "rawFile": "COL1-2021.json",
+      "cleanFile": "COL1-2021-identity-clean.json",
+      "quarantined": 13
+    },
+    {
+      "league": "COL1",
+      "year": 2022,
+      "view": "primary",
+      "rawFile": "COL1-2022.json",
+      "cleanFile": "COL1-2022-identity-clean.json",
+      "quarantined": 9
+    },
+    {
+      "league": "COL1",
+      "year": 2023,
+      "view": "primary",
+      "rawFile": "COL1-2023.json",
+      "cleanFile": "COL1-2023-identity-clean.json",
+      "quarantined": 16
+    },
+    {
+      "league": "COL1",
+      "year": 2024,
+      "view": "primary",
+      "rawFile": "COL1-2024.json",
+      "cleanFile": "COL1-2024-identity-clean.json",
+      "quarantined": 10
+    },
+    {
+      "league": "COL1",
+      "year": 2025,
+      "view": "primary",
+      "rawFile": "COL1-2025.json",
+      "cleanFile": "COL1-2025-identity-clean.json",
+      "quarantined": 13
+    },
+    {
+      "league": "ECU1",
+      "year": 2023,
+      "view": "primary",
+      "rawFile": "ECU1-2023.json",
+      "cleanFile": "ECU1-2023-identity-clean.json",
+      "quarantined": 3
+    },
+    {
+      "league": "ECU1",
+      "year": 2024,
+      "view": "primary",
+      "rawFile": "ECU1-2024.json",
+      "cleanFile": "ECU1-2024-identity-clean.json",
+      "quarantined": 3
+    },
+    {
+      "league": "ECU1",
+      "year": 2025,
+      "view": "secondary",
+      "rawFile": "ECU1-2025.json",
+      "cleanFile": "ECU1-2025-identity-clean.json",
+      "quarantined": 3
+    },
+    {
+      "league": "MEX1",
+      "year": 2020,
+      "view": "primary",
+      "rawFile": "MEX1-2020.json",
+      "cleanFile": "MEX1-2020-identity-clean.json",
+      "quarantined": 1
+    },
+    {
+      "league": "MEX1",
+      "year": 2021,
+      "view": "primary",
+      "rawFile": "MEX1-2021.json",
+      "cleanFile": "MEX1-2021-identity-clean.json",
+      "quarantined": 4
+    },
+    {
+      "league": "MEX1",
+      "year": 2022,
+      "view": "primary",
+      "rawFile": "MEX1-2022.json",
+      "cleanFile": "MEX1-2022-identity-clean.json",
+      "quarantined": 6
+    },
+    {
+      "league": "MEX1",
+      "year": 2023,
+      "view": "primary",
+      "rawFile": "MEX1-2023.json",
+      "cleanFile": "MEX1-2023-identity-clean.json",
+      "quarantined": 5
+    },
+    {
+      "league": "MEX1",
+      "year": 2024,
+      "view": "secondary",
+      "rawFile": "MEX1-2024.json",
+      "cleanFile": "MEX1-2024-identity-clean.json",
+      "quarantined": 2
+    },
+    {
+      "league": "MEX1",
+      "year": 2025,
+      "view": "secondary",
+      "rawFile": "MEX1-2025.json",
+      "cleanFile": "MEX1-2025-identity-clean.json",
+      "quarantined": 2
+    }
+  ]
+}

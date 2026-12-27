@@ -10,7 +10,13 @@ def read(p):
 src=(R/'scripts/audit-espn-historical-match-minutes.py').read_text()
 ns={'collections':collections,'json':json,'re':__import__('re')}
 exec('def minute(e):'+src.split('def minute(e):',1)[1].split('rows=[];audit=',1)[0],ns)
-reconstruct=ns['reconstruct'];schedules=list(read(P/f'halftime-historical-v77-schedule-{Y}.jsonl'));events={(a['league'],a['id']):a for a in read(P/f'halftime-historical-v77-matches-{Y}.jsonl')}
+reconstruct=ns['reconstruct'];scheduleBy={}
+for a in read(P/f'halftime-historical-v77-schedule-{Y}.jsonl'):
+ k=a['league'],a['providerSeason'],a['teamId']
+ if k not in scheduleBy or 'events' in a or 'events' not in scheduleBy[k]:scheduleBy[k]=a
+schedules=list(scheduleBy.values());events={(a['league'],a['id']):a for a in read(P/f'halftime-historical-v77-matches-{Y}.jsonl')}
+for extra in P.glob(f'halftime-historical-v77-matches-{Y}-*-extra.jsonl'):
+ for a in read(extra):events.setdefault((a['league'],a['id']),a)
 expected={};teamCount=collections.defaultdict(collections.Counter)
 for a in schedules:
  c=teamCount[a['league']];c['schedules_read']+=1;c['schedules_valid']+='events' in a
