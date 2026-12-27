@@ -1,0 +1,462 @@
+[
+  {
+    "url": "https://media.api-sports.io/football/players/180917.png",
+    "name": "Thiago Couto",
+    "sha256": "105565e0f2c7d3f4749967706b47eda9f3437c1392822242389298199f5bf0d3",
+    "local": "./assets/verified/sport/a15811d4f00eb5c23fb4.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/432959-1652357514.png",
+    "name": "Perotti",
+    "sha256": "c412a32aa365f8e59c0d874a7705b70406c56b53e75f742b87e9995664aac067",
+    "local": "./assets/verified/sport/41ccbd7426dde6a640fc.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/695232-1706875247.jpg",
+    "name": "Chrystian Barletta",
+    "sha256": "00f4ffad5cbb775e419bf96ee10e3869d5b2fb27a0c3bc813bf4b07279a57dc2",
+    "local": "./assets/verified/sport/f7d6f4523f2743eb60c2.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://images.fotmob.com/image_resources/playerimages/1233136.png",
+    "name": "Biel Fonseca",
+    "sha256": "e72640e124101df247e127d92b2ad07fd520c91141c642bfb6e3b52d0ef2ba9b",
+    "local": "./assets/verified/sport/bb4363a79495966b217e.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://live.staticflickr.com/65535/55173541354_0209aa8977_c.jpg",
+    "name": "Augusto Pucci",
+    "sha256": "e85c26bee74038df211e9a0135941f75f3631ceb7db1f233e9d09aeb0b562f12",
+    "local": "./assets/verified/sport/4cab8ca16cbdb8ccaa4b.webp",
+    "width": 200,
+    "height": 133
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/476339-1589359905.jpg",
+    "name": "Marcelo Benevenuto",
+    "sha256": "610255343185ead39978610e6f04f818a83a9643c40451bc2400ece44af1a87a",
+    "local": "./assets/verified/sport/25857ff0bf0d040778b4.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/670968-1745453067.jpg",
+    "name": "Zé Gabriel",
+    "sha256": "275f9d7215fe2067d6a9514dc3de3c069436954a9d264bec983356e538cc099c",
+    "local": "./assets/verified/sport/d236a0e90f931b16d505.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://images.fotmob.com/image_resources/playerimages/1277901.png",
+    "name": "Marcelo Ajul",
+    "sha256": "21c81ee8932df4914f52e06c225dc23b49229eb64728f7de24f7da8669fc58ff",
+    "local": "./assets/verified/sport/b4ce610364934d259d8d.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/635807-1710240411.jpg",
+    "name": "Marlon",
+    "sha256": "57c878cedbeb2940d200cf12266f844c1101e825501896244688dcb84bf65088",
+    "local": "./assets/verified/sport/cba5f61b9e2d20882dd4.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/257740-1612464258.png",
+    "name": "Carlos de Pena",
+    "sha256": "b3cf52a0083af4b1b7e79c2479adeeb4a0ee3849efde9e6eb96e91551166135c",
+    "local": "./assets/verified/sport/848605ccf250f56ecd1c.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/798167-1682388129.jpg",
+    "name": "Felipinho",
+    "sha256": "93126d6b0f5daee6de95bd43401c4449691dccbcd70763591bec10f697558d4a",
+    "local": "./assets/verified/sport/5f04416ed9d30ff35d68.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/392809-1547646591.jpg",
+    "name": "Clayson",
+    "sha256": "f51ec87b413dd99c424c4ddf92d022245e3966d0f89ee8c1cbd279cacf126533",
+    "local": "./assets/verified/sport/69b153747a459f2edf93.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/800732-1685126232.jpg",
+    "name": "Diego Hernández",
+    "sha256": "cb5b5e7d7f0780261538fe230e1fcbb5bb3048ea2833de179dc8b6b9dd3c112a",
+    "local": "./assets/verified/sport/2a1ceeda77a0e84250e5.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://media.api-sports.io/football/players/312087.png",
+    "name": "Edson Lucas",
+    "sha256": "9d2929dd8dce97551056480fe6a7515b070d2875c8feffa4219fc747c5225891",
+    "local": "./assets/verified/sport/16de6b2d3da1df4e476a.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/346935-1543834042.jpg",
+    "name": "Yago Felipe",
+    "sha256": "9df4deabd19a081e9ef950236c3e95be404a3e44f7857e12aa55dbd8695c72b9",
+    "local": "./assets/verified/sport/2ad670ee2917f14958f5.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/252900-1661906007.jpg",
+    "name": "Willian Oliveira",
+    "sha256": "f912e61ca97ae40365d94bb7db0fe70dd636299e13871fb822c1f09161019419",
+    "local": "./assets/verified/sport/38a26154d957d0439502.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/697845-1662654759.jpg",
+    "name": "Claudinho",
+    "sha256": "47305bcb03abb26a09409d793f4bfe2511a538f5cb800ecfaf0bd2d78e067d45",
+    "local": "./assets/verified/sport/7eb1c4f5f74811ed54c9.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/866884-1680057139.jpg",
+    "name": "Pedro Victor Martins",
+    "sha256": "6e4de75fee79e6faeccbcb34421017c87d295a466cdadf1abfe442a7f7541c30",
+    "local": "./assets/verified/sport/b0539d3aa3275fada44f.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/1365897-1750839059.jpg?lm=1",
+    "name": "Zé Lucas",
+    "sha256": "2a3af89f4cfe55afa8e21904200d6bb7b08a40ca29a238822158ba26c3473a88",
+    "local": "./assets/verified/sport/e8d56b4d70ed99734815.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/323850-1698671340.jpg",
+    "name": "Zé Marcos",
+    "sha256": "9336dd92faf4773831fab487863502e8ef344f3ef502b7dab4a7d2a498b4d449",
+    "local": "./assets/verified/sport/a6b5fab619475a66d865.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/366450-1662314214.jpg",
+    "name": "Iury Castilho",
+    "sha256": "0b728ba9fac27b94c2dbe3329e81f80427f2d876ffdde6e4daf560823efee4f5",
+    "local": "./assets/verified/sport/20f467ccc5d335d19164.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/965630-1686620788.jpg",
+    "name": "Habraão",
+    "sha256": "1a8bb9b851365c0c7b04539dda561c195ce23a632e7312a664da1075c2770c6e",
+    "local": "./assets/verified/sport/073be628207793b5ab7c.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/177845-1515772267.jpg",
+    "name": "Madson",
+    "sha256": "2a422f16e53e39cf9ab11cc42f0737cfb4979d06f860a79daf7361f7d2b6a950",
+    "local": "./assets/verified/sport/a1a0291af89a3977de38.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/737821-1726689084.jpg",
+    "name": "Patrick de Paula",
+    "sha256": "c503db7482c89e14bf824b9af19d9e09e65361d902de3f818ff1f93490cee142",
+    "local": "./assets/verified/sport/df61b8a625a675b3df71.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/520467-1580200073.jpg",
+    "name": "Juan Alano",
+    "sha256": "514a8448254a0a20e809aa130fcabb8536234ee6443894e86dc8ae08820d3ad4",
+    "local": "./assets/verified/sport/d803a16af1003aae0589.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/639751-1687916350.jpg",
+    "name": "Neto Pessoa",
+    "sha256": "86056f49e57ce108c1ebcc3e40509d75f87e07249a212bb178c890d85ab6899e",
+    "local": "./assets/verified/sport/c81c4601c993d39246af.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://media.api-sports.io/football/players/404539.png",
+    "name": "Kayky Almeida",
+    "sha256": "c7f2875061817eea91c255bdbbc28e60772f2fa024197cc1660405c1d24cce54",
+    "local": "./assets/verified/sport/e18b0f33b97c9e391845.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.sofascore.com/api/v1/player/937743/image",
+    "name": "Dudu Teodora",
+    "sha256": "e75d789ab037de95b842b1615546e5130d486833fa281a8a9d1452e0dd6685cc",
+    "local": "./assets/verified/sport/6a909f5b023e8b177ce0.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.sofascore.com/api/v1/player/1018606/image",
+    "name": "Rai Lopes",
+    "sha256": "c2261d3f310091ddd3e8fb660b1a541d4a234fa537c1fcb97e3fa0ae8a623610",
+    "local": "./assets/verified/sport/d8267f515e0da85cf58f.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/350342-1743853966.jpg",
+    "name": "Fernando Sobral",
+    "sha256": "645b12fb6d7959c1da44bbfebec4b26159ac2ec2741708dcfa71a0b6eff9b873",
+    "local": "./assets/verified/sport/9e0030fac4112c37638e.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/1087725-1698494281.jpg",
+    "name": "Fábio Matheus",
+    "sha256": "89525ffb435f28a1817fbf86550241616758ca7285b81105ca64d59b91747c7e",
+    "local": "./assets/verified/sport/fc3359f6e5d7dcf2d738.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/305428-1580407394.jpg",
+    "name": "Zé Roberto",
+    "sha256": "b604151187a39e307172baa0e1ef6edad566a5ebe143552594610f940997a489",
+    "local": "./assets/verified/sport/42e15e7aeafa1ef67009.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://media.api-sports.io/football/players/311785.png",
+    "name": "Kervin",
+    "sha256": "b8827ac75ef5694933871d853d12e101cee3e29182f4a19f8d17b04671eb93e3",
+    "local": "./assets/verified/sport/d101c918b30048907181.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://media.api-sports.io/football/players/207921.png",
+    "name": "Gustavo Maia",
+    "sha256": "13a49d6cb5f09be3c31c52ece08f42962604b7c4c73fff5a4081c2762de51424",
+    "local": "./assets/verified/sport/2ccc8e5cc53b00ccc1f5.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.sofascore.com/api/v1/player/2033880/image",
+    "name": "Patrick",
+    "sha256": "3fb44105a75cfc8c1fa459af9ec7a48a1a2a835359b12a5a58e8d2aee395e1ec",
+    "local": "./assets/verified/sport/3125866e0836dcac2de7.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.sofascore.com/api/v1/player/2454219/image",
+    "name": "Arthur Maron",
+    "sha256": "c5328d125f14a9305cb13d2dd2d1a35971371c069b808f86effe8755d1ea1997",
+    "local": "./assets/verified/sport/f417de1b166195e8d7c3.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/876343-1678127719.jpg",
+    "name": "Max",
+    "sha256": "4f80a62b0053be9fb91e56e43d17782e1498ad84ff70ff0d4f5aed4d3e2591c7",
+    "local": "./assets/verified/sport/8d4fc021e20781f3b7d5.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://media.api-sports.io/football/players/9525.png",
+    "name": "Ramon",
+    "sha256": "53a15ea16415cb14e2741ddfe4b2a421258d6c539fa26f55fa139f46cab1fd40",
+    "local": "./assets/verified/sport/40381fcf7e2603c33bcf.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.sofascore.com/api/v1/player/1873287/image",
+    "name": "Dedé",
+    "sha256": "668f2a88f297d0effbd677fa8ef679a4216f69056db2e363cec356657bb7eaa3",
+    "local": "./assets/verified/sport/4c90396ec0b8acc1ac5c.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.sofascore.com/api/v1/player/1919858/image",
+    "name": "Micael",
+    "sha256": "29f623092e12b1bb36297fd9d3bf36f333ccafbece5aed7a1b4d5d296f6d64da",
+    "local": "./assets/verified/sport/2376560f7c38a20b6e87.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://www.diariodepernambuco.com.br/_midias/jpg/2026/01/15/55042357060_9e1f782157_k-831127.jpg",
+    "name": "Lipão",
+    "sha256": "07c4aad14a735e79a39d544db7710ad6cd1b41066f7540aac81dae3b7faf2f08",
+    "local": "./assets/verified/sport/59133b97f4f3c7444791.webp",
+    "width": 200,
+    "height": 133
+  },
+  {
+    "url": "https://media.api-sports.io/football/players/504971.png",
+    "name": "Adriel",
+    "sha256": "e90cc4e45e8d76a31c762ad63c417055f307b9288f31dc5714ca4d5c11e485f1",
+    "local": "./assets/verified/sport/213a9dcb79162aa98091.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.sofascore.com/api/v1/player/1019685/image",
+    "name": "Adriano",
+    "sha256": "74f90e898e50d462a446bb9de06020127d17e57d3ec3004d74c6fb59c8ceece8",
+    "local": "./assets/verified/sport/10796568f107c9831ffe.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://media.api-sports.io/football/players/10479.png",
+    "name": "Brenno",
+    "sha256": "5a5cf4d293a8e68b78f0909e96fa313dc0f6db4a127f167083bddad08d6c5420",
+    "local": "./assets/verified/sport/688bde68655fe9a0e929.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.sofascore.com/api/v1/player/1831122/image",
+    "name": "Caio Moura",
+    "sha256": "d18a9083d551dd8a2da7bef5838319e5cf1d330c4bc6035ddec69ba46fb06215",
+    "local": "./assets/verified/sport/7f1eae82902e09fd5066.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/734169-1660572885.jpg",
+    "name": "Halls",
+    "sha256": "0b060c9ae4a2dbdb05cba7ca2d48af1328c2d5515544a3eecc5d4e7db10da673",
+    "local": "./assets/verified/sport/3f82ddb2adea5e64271a.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.sofascore.com/api/v1/player/1106492/image",
+    "name": "Baraka",
+    "sha256": "3072e6d7aa790c7fce66a18dc857bc2943bf865f8a30e40509ca747b974035ec",
+    "local": "./assets/verified/sport/5cfaa362ddf0e2a28526.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://media.api-sports.io/football/players/465169.png",
+    "name": "Murilo Rhikman",
+    "sha256": "161261312cec316f6f27d32c96207ec18d982482525b351907120043627956cf",
+    "local": "./assets/verified/sport/4166a45e1e51b3deb2ad.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.sofascore.com/api/v1/player/1844212/image",
+    "name": "Rafinha",
+    "sha256": "7f61f4aebf5eda367114ce9034d5bc38170c756b2644998d5b14c81c830ce929",
+    "local": "./assets/verified/sport/6c1a2ac2d3d7dd7b7ec7.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://media.api-sports.io/football/players/504960.png",
+    "name": "Davi",
+    "sha256": "25efdf29eed0e1e672dad36ef6cdd14965e34069d1624b7517d20b2936bc38bf",
+    "local": "./assets/verified/sport/d3f8e04f7333b1e918e8.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://media.api-sports.io/football/players/454293.png",
+    "name": "Felype Gabriel",
+    "sha256": "bd72d71614e7bf96763fca1309fd9d64038b0a1b55ff56b59c6db340692815c2",
+    "local": "./assets/verified/sport/9b6b298e8891de2e32b3.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/612340-1625158436.jpg",
+    "name": "Gustavo Coutinho",
+    "sha256": "642c4dd4692480561ad8dc55c1adac6bc151b7949e7370c50758bb2040af85f2",
+    "local": "./assets/verified/sport/1592c0ba625bd8128739.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://img.a.transfermarkt.technology/portrait/header/617687-1662692371.jpg",
+    "name": "Matheus Alexandre",
+    "sha256": "3405ef3b2b87c1f6c2f7cd91ee82d461148d3b82155ea8b8e596cf0d854b4036",
+    "local": "./assets/verified/sport/33c07f9d365ae9957ed2.webp",
+    "width": 169,
+    "height": 220
+  },
+  {
+    "url": "https://media.api-sports.io/football/players/362740.png",
+    "name": "Rodrigo Atencio",
+    "sha256": "d3131b187f634fc41e51b893a529f0816c97cafbc466d74a11bee43d9fa4631d",
+    "local": "./assets/verified/sport/e063ee114c2e0605442c.webp",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "name": "Erick",
+    "url": "https://img.sofascore.com/api/v1/player/1873743/image",
+    "sha256": "db4d93063a4c4992b376e05882a320fdbbcf042b0a46d5ba6fccb1a224f88821",
+    "local": "./assets/verified/sport/5478a5865de4da8a4ba8.webp",
+    "identitySource": "https://www.sofascore.com/pt/football/player/erick-breno-souza-silva/1873743"
+  },
+  {
+    "name": "Luciano",
+    "url": "https://img.sofascore.com/api/v1/player/1152446/image",
+    "sha256": "c657de1e6c8e45ac767fe5ac6c33654ecc5204bb42e9c69dc97773e6388419b4",
+    "local": "./assets/verified/sport/1a4dba905add61688fe1.webp",
+    "identitySource": "https://www.sofascore.com/pt/football/player/luciano/1152446"
+  },
+  {
+    "name": "Ítalo",
+    "url": "https://img.sofascore.com/api/v1/player/2113584/image",
+    "sha256": "2b5fc0719aa98d432498cc8ae7c1f44a868a2c957fd7089919a774cc24c7a33f",
+    "local": "./assets/verified/sport/b7a58c91baa51c679d38.webp",
+    "identitySource": "https://www.sofascore.com/pt/football/player/italo-lucas-do-nascimento-pereira/2113584"
+  },
+  {
+    "name": "Jefinho",
+    "url": "https://img.sofascore.com/api/v1/player/2029933/image",
+    "sha256": "d48809037a51925624bda4d0c087e46779d331d26028bbe933e6c89b1f81d0cb",
+    "local": "./assets/verified/sport/6381d1890c20eca4547b.webp",
+    "identitySource": "https://www.sofascore.com/pt/football/player/jefinho/2029933"
+  }
+]
