@@ -1,0 +1,239 @@
+{
+  "summary": [
+    {
+      "schedules_read": 20,
+      "schedules_valid": 20,
+      "fixturesExpected": 452,
+      "fixturesRead": 452,
+      "audit": {
+        "valid": 439,
+        "goals_reconciled": 437,
+        "assists_complete": 439,
+        "missing roster summary": 1,
+        "substitution order/roster conflict": 5,
+        "invalid starting eleven": 5,
+        "substitution flags disagree": 1,
+        "appearances disagree": 1
+      },
+      "clubs": [
+        {
+          "teamId": "10309",
+          "expected": 40,
+          "valid": 39
+        },
+        {
+          "teamId": "4815",
+          "expected": 52,
+          "valid": 49
+        },
+        {
+          "teamId": "2690",
+          "expected": 54,
+          "valid": 53
+        },
+        {
+          "teamId": "5488",
+          "expected": 46,
+          "valid": 45
+        },
+        {
+          "teamId": "8109",
+          "expected": 46,
+          "valid": 45
+        },
+        {
+          "teamId": "7445",
+          "expected": 46,
+          "valid": 45
+        },
+        {
+          "teamId": "2919",
+          "expected": 40,
+          "valid": 39
+        },
+        {
+          "teamId": "9762",
+          "expected": 46,
+          "valid": 45
+        },
+        {
+          "teamId": "6137",
+          "expected": 46,
+          "valid": 45
+        },
+        {
+          "teamId": "17374",
+          "expected": 40,
+          "valid": 39
+        },
+        {
+          "teamId": "5264",
+          "expected": 48,
+          "valid": 47
+        },
+        {
+          "teamId": "5485",
+          "expected": 46,
+          "valid": 46
+        },
+        {
+          "teamId": "5481",
+          "expected": 46,
+          "valid": 46
+        },
+        {
+          "teamId": "2672",
+          "expected": 40,
+          "valid": 39
+        },
+        {
+          "teamId": "5484",
+          "expected": 52,
+          "valid": 51
+        },
+        {
+          "teamId": "5486",
+          "expected": 48,
+          "valid": 45
+        },
+        {
+          "teamId": "5489",
+          "expected": 48,
+          "valid": 46
+        },
+        {
+          "teamId": "9761",
+          "expected": 40,
+          "valid": 40
+        },
+        {
+          "teamId": "9773",
+          "expected": 40,
+          "valid": 36
+        },
+        {
+          "teamId": "9767",
+          "expected": 40,
+          "valid": 38
+        }
+      ],
+      "year": 2022,
+      "league": "COL1",
+      "schedules_expected": 20,
+      "scheduleCensusComplete": true,
+      "validPct": 97.12
+    },
+    {
+      "schedules_read": 36,
+      "schedules_valid": 36,
+      "fixturesExpected": 342,
+      "fixturesRead": 342,
+      "audit": {
+        "valid": 333,
+        "goals_reconciled": 333,
+        "assists_complete": 333,
+        "substitution flags disagree": 1,
+        "invalid starting eleven": 3,
+        "substitution order/roster conflict": 5
+      },
+      "clubs": [
+        {
+          "teamId": "228",
+          "expected": 35,
+          "valid": 32
+        },
+        {
+          "teamId": "10125",
+          "expected": 34,
+          "valid": 33
+        },
+        {
+          "teamId": "229",
+          "expected": 36,
+          "valid": 35
+        },
+        {
+          "teamId": "234",
+          "expected": 46,
+          "valid": 45
+        },
+        {
+          "teamId": "219",
+          "expected": 38,
+          "valid": 35
+        },
+        {
+          "teamId": "15720",
+          "expected": 37,
+          "valid": 36
+        },
+        {
+          "teamId": "220",
+          "expected": 39,
+          "valid": 39
+        },
+        {
+          "teamId": "225",
+          "expected": 36,
+          "valid": 35
+        },
+        {
+          "teamId": "222",
+          "expected": 34,
+          "valid": 33
+        },
+        {
+          "teamId": "218",
+          "expected": 40,
+          "valid": 37
+        },
+        {
+          "teamId": "231",
+          "expected": 40,
+          "valid": 39
+        },
+        {
+          "teamId": "223",
+          "expected": 41,
+          "valid": 41
+        },
+        {
+          "teamId": "20702",
+          "expected": 35,
+          "valid": 35
+        },
+        {
+          "teamId": "216",
+          "expected": 40,
+          "valid": 39
+        },
+        {
+          "teamId": "227",
+          "expected": 42,
+          "valid": 42
+        },
+        {
+          "teamId": "232",
+          "expected": 41,
+          "valid": 41
+        },
+        {
+          "teamId": "17851",
+          "expected": 35,
+          "valid": 35
+        },
+        {
+          "teamId": "233",
+          "expected": 35,
+          "valid": 34
+        }
+      ],
+      "year": 2022,
+      "league": "MEX1",
+      "schedules_expected": 36,
+      "scheduleCensusComplete": true,
+      "validPct": 97.37
+    }
+  ],
+  "method": "Calendar year, verified ESPN season schedule and match-level substitutes/discipline; minutes clipped to regulation. Goals validated against scoreboard, assists retained only where observed. Never extrapolate missing events or equate partial scope with full season."
+}
