@@ -1,0 +1,774 @@
+{
+  "method": "Single-provider Transfermarkt salimt October 2025 snapshot; 2020–2023 development, 2024 held-out; calendar year and Apertura/Clausura, no cup/playoff; dedup by player/season/competition/club, preserve nulls; ≥450 min, one league per player-year; adjacent-season same-ID changes in smoothed goals/assists per 90 with age, position snapshot and initial rate. Inverse league incidence coefficient normalized to Brazil A; ridge regularization, player-cluster bootstrap. Exploratory, non-random coverage biased to known players; not causal league-strength rating.",
+  "codes": {
+    "BRA1": "BRA1",
+    "BRA2": "BRA2",
+    "BRA3": "BRA3",
+    "BRA4": "BRA4",
+    "AR1N": "ARG",
+    "MEXA": "MEX1",
+    "MEX1": "MEX1",
+    "URU1": "URU1",
+    "URUC": "URU1",
+    "URUI": "URU1",
+    "COLP": "COL1",
+    "COL1": "COL1",
+    "CLPD": "CLPD",
+    "TDeA": "PER1",
+    "TDeC": "PER1",
+    "BO1A": "BOL1",
+    "B1AP": "BOL1",
+    "BO1C": "BOL1",
+    "EL1A": "ECU1",
+    "EL1S": "ECU1"
+  },
+  "source_sha256": {
+    "performances": "21eda6556654478fe986de8972d3b94aea6551ebcd74d5eb153b65edb53d132b",
+    "profiles": "7ef9afbacf97577d099f21a0ef0ea0d46381bd4806a119f095b9562762a20096"
+  },
+  "raw_conflicts": {},
+  "rows_by_league_year": [
+    {
+      "league": "ARG",
+      "year": 2020,
+      "rows": 76
+    },
+    {
+      "league": "ARG",
+      "year": 2021,
+      "rows": 105
+    },
+    {
+      "league": "ARG",
+      "year": 2022,
+      "rows": 115
+    },
+    {
+      "league": "ARG",
+      "year": 2023,
+      "rows": 103
+    },
+    {
+      "league": "ARG",
+      "year": 2024,
+      "rows": 90
+    },
+    {
+      "league": "BOL1",
+      "year": 2020,
+      "rows": 6
+    },
+    {
+      "league": "BOL1",
+      "year": 2021,
+      "rows": 8
+    },
+    {
+      "league": "BOL1",
+      "year": 2022,
+      "rows": 13
+    },
+    {
+      "league": "BOL1",
+      "year": 2023,
+      "rows": 18
+    },
+    {
+      "league": "BOL1",
+      "year": 2024,
+      "rows": 7
+    },
+    {
+      "league": "BRA1",
+      "year": 2020,
+      "rows": 164
+    },
+    {
+      "league": "BRA1",
+      "year": 2021,
+      "rows": 160
+    },
+    {
+      "league": "BRA1",
+      "year": 2022,
+      "rows": 167
+    },
+    {
+      "league": "BRA1",
+      "year": 2023,
+      "rows": 177
+    },
+    {
+      "league": "BRA1",
+      "year": 2024,
+      "rows": 173
+    },
+    {
+      "league": "BRA2",
+      "year": 2020,
+      "rows": 162
+    },
+    {
+      "league": "BRA2",
+      "year": 2021,
+      "rows": 145
+    },
+    {
+      "league": "BRA2",
+      "year": 2022,
+      "rows": 170
+    },
+    {
+      "league": "BRA2",
+      "year": 2023,
+      "rows": 172
+    },
+    {
+      "league": "BRA2",
+      "year": 2024,
+      "rows": 172
+    },
+    {
+      "league": "BRA3",
+      "year": 2020,
+      "rows": 64
+    },
+    {
+      "league": "BRA3",
+      "year": 2021,
+      "rows": 79
+    },
+    {
+      "league": "BRA3",
+      "year": 2022,
+      "rows": 79
+    },
+    {
+      "league": "BRA3",
+      "year": 2023,
+      "rows": 84
+    },
+    {
+      "league": "BRA3",
+      "year": 2024,
+      "rows": 87
+    },
+    {
+      "league": "BRA4",
+      "year": 2020,
+      "rows": 70
+    },
+    {
+      "league": "BRA4",
+      "year": 2021,
+      "rows": 77
+    },
+    {
+      "league": "BRA4",
+      "year": 2022,
+      "rows": 68
+    },
+    {
+      "league": "BRA4",
+      "year": 2023,
+      "rows": 79
+    },
+    {
+      "league": "BRA4",
+      "year": 2024,
+      "rows": 75
+    },
+    {
+      "league": "CLPD",
+      "year": 2020,
+      "rows": 19
+    },
+    {
+      "league": "CLPD",
+      "year": 2021,
+      "rows": 32
+    },
+    {
+      "league": "CLPD",
+      "year": 2022,
+      "rows": 18
+    },
+    {
+      "league": "CLPD",
+      "year": 2023,
+      "rows": 19
+    },
+    {
+      "league": "CLPD",
+      "year": 2024,
+      "rows": 20
+    },
+    {
+      "league": "COL1",
+      "year": 2020,
+      "rows": 13
+    },
+    {
+      "league": "COL1",
+      "year": 2021,
+      "rows": 27
+    },
+    {
+      "league": "COL1",
+      "year": 2022,
+      "rows": 27
+    },
+    {
+      "league": "COL1",
+      "year": 2023,
+      "rows": 27
+    },
+    {
+      "league": "COL1",
+      "year": 2024,
+      "rows": 28
+    },
+    {
+      "league": "ECU1",
+      "year": 2020,
+      "rows": 16
+    },
+    {
+      "league": "ECU1",
+      "year": 2021,
+      "rows": 12
+    },
+    {
+      "league": "ECU1",
+      "year": 2022,
+      "rows": 14
+    },
+    {
+      "league": "ECU1",
+      "year": 2023,
+      "rows": 25
+    },
+    {
+      "league": "ECU1",
+      "year": 2024,
+      "rows": 12
+    },
+    {
+      "league": "MEX1",
+      "year": 2020,
+      "rows": 61
+    },
+    {
+      "league": "MEX1",
+      "year": 2021,
+      "rows": 67
+    },
+    {
+      "league": "MEX1",
+      "year": 2022,
+      "rows": 89
+    },
+    {
+      "league": "MEX1",
+      "year": 2023,
+      "rows": 82
+    },
+    {
+      "league": "MEX1",
+      "year": 2024,
+      "rows": 71
+    },
+    {
+      "league": "PER1",
+      "year": 2020,
+      "rows": 5
+    },
+    {
+      "league": "PER1",
+      "year": 2021,
+      "rows": 6
+    },
+    {
+      "league": "PER1",
+      "year": 2022,
+      "rows": 11
+    },
+    {
+      "league": "PER1",
+      "year": 2023,
+      "rows": 17
+    },
+    {
+      "league": "PER1",
+      "year": 2024,
+      "rows": 13
+    },
+    {
+      "league": "URU1",
+      "year": 2020,
+      "rows": 12
+    },
+    {
+      "league": "URU1",
+      "year": 2021,
+      "rows": 23
+    },
+    {
+      "league": "URU1",
+      "year": 2022,
+      "rows": 25
+    },
+    {
+      "league": "URU1",
+      "year": 2023,
+      "rows": 16
+    },
+    {
+      "league": "URU1",
+      "year": 2024,
+      "rows": 13
+    }
+  ],
+  "rows": 3785,
+  "pairs": 934,
+  "metrics": {
+    "goals": {
+      "train_pairs": 672,
+      "test_pairs": 262,
+      "factors": {
+        "BRA1": {
+          "factor": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "moves": 73,
+          "unique_movers": 67
+        },
+        "ARG": {
+          "factor": 1.0490966942660662,
+          "ci95": [
+            0.9165933067116131,
+            1.186130004656213
+          ],
+          "moves": 25,
+          "unique_movers": 25
+        },
+        "BOL1": {
+          "factor": 0.9728655772841703,
+          "ci95": [
+            0.8000538719215965,
+            1.2295022546807708
+          ],
+          "moves": 4,
+          "unique_movers": 4
+        },
+        "BRA2": {
+          "factor": 0.9274004150043361,
+          "ci95": [
+            0.8199373284376594,
+            1.0369564617307057
+          ],
+          "moves": 121,
+          "unique_movers": 110
+        },
+        "BRA3": {
+          "factor": 0.9752516368544132,
+          "ci95": [
+            0.8694364332391786,
+            1.0888724066266333
+          ],
+          "moves": 71,
+          "unique_movers": 64
+        },
+        "BRA4": {
+          "factor": 0.9501374695760636,
+          "ci95": [
+            0.8366763131017304,
+            1.0860221269864758
+          ],
+          "moves": 25,
+          "unique_movers": 25
+        },
+        "CLPD": {
+          "factor": 0.9332044878448859,
+          "ci95": [
+            0.8500733155809862,
+            1.0159792427277718
+          ],
+          "moves": 4,
+          "unique_movers": 4
+        },
+        "COL1": {
+          "factor": 1.0598843427200397,
+          "ci95": [
+            0.9294144214895641,
+            1.2130681678916284
+          ],
+          "moves": 8,
+          "unique_movers": 8
+        },
+        "ECU1": {
+          "factor": 0.9022253197137071,
+          "ci95": [
+            0.7692769770194245,
+            1.0632835104661458
+          ],
+          "moves": 7,
+          "unique_movers": 7
+        },
+        "MEX1": {
+          "factor": 0.966938683376756,
+          "ci95": [
+            0.7893171834676366,
+            1.1290719496587656
+          ],
+          "moves": 14,
+          "unique_movers": 13
+        },
+        "PER1": {
+          "factor": 0.8905268916288605,
+          "ci95": [
+            0.8039706170202906,
+            1.0
+          ],
+          "moves": 3,
+          "unique_movers": 3
+        },
+        "URU1": {
+          "factor": 0.817738366850835,
+          "ci95": [
+            0.6840060087624867,
+            0.9745876665391301
+          ],
+          "moves": 9,
+          "unique_movers": 8
+        }
+      },
+      "test_all": {
+        "n": 262,
+        "mae_previous": 0.14602371327516667,
+        "mae_no_league": 0.11028887386477666,
+        "mae_league": 0.11074267646565204,
+        "movers": 73
+      },
+      "test_moves": {
+        "n": 73,
+        "mae_previous": 0.12668719454270386,
+        "mae_no_league": 0.09124327729562684,
+        "mae_league": 0.09295436988624253,
+        "movers": 73
+      },
+      "test_moves_by_league": {
+        "ARG": {
+          "n": 11,
+          "mae_previous": 0.11871716853868913,
+          "mae_no_league": 0.06372788374932228,
+          "mae_league": 0.06718235861963308,
+          "movers": 11
+        },
+        "BOL1": {
+          "n": 1,
+          "mae_previous": 0.1506798376717901,
+          "mae_no_league": 0.08424893044034981,
+          "mae_league": 0.10448094258250507,
+          "movers": 1
+        },
+        "BRA1": {
+          "n": 31,
+          "mae_previous": 0.14421609166284713,
+          "mae_no_league": 0.11779103063975066,
+          "mae_league": 0.11839942420024412,
+          "movers": 31
+        },
+        "BRA2": {
+          "n": 45,
+          "mae_previous": 0.10929115695436625,
+          "mae_no_league": 0.08209424569216754,
+          "mae_league": 0.08349344324479889,
+          "movers": 45
+        },
+        "BRA3": {
+          "n": 22,
+          "mae_previous": 0.0984386563926462,
+          "mae_no_league": 0.06780831891054738,
+          "mae_league": 0.06794768718986133,
+          "movers": 22
+        },
+        "BRA4": {
+          "n": 10,
+          "mae_previous": 0.05876538001105626,
+          "mae_no_league": 0.04413077563246357,
+          "mae_league": 0.04533902665195373,
+          "movers": 10
+        },
+        "CLPD": {
+          "n": 6,
+          "mae_previous": 0.16069684376836482,
+          "mae_no_league": 0.10313765334700402,
+          "mae_league": 0.1076330509610579,
+          "movers": 6
+        },
+        "COL1": {
+          "n": 1,
+          "mae_previous": 0.3056155616977174,
+          "mae_no_league": 0.27375761625008993,
+          "mae_league": 0.3189032759426826,
+          "movers": 1
+        },
+        "ECU1": {
+          "n": 6,
+          "mae_previous": 0.1499511409779212,
+          "mae_no_league": 0.12084810730101288,
+          "mae_league": 0.12207422624636337,
+          "movers": 6
+        },
+        "MEX1": {
+          "n": 9,
+          "mae_previous": 0.14483910263517466,
+          "mae_no_league": 0.06757629483516261,
+          "mae_league": 0.06661178075045528,
+          "movers": 9
+        },
+        "PER1": {
+          "n": 2,
+          "mae_previous": 0.1544894398168487,
+          "mae_no_league": 0.026992171302815254,
+          "mae_league": 0.04242806690878556,
+          "movers": 2
+        },
+        "URU1": {
+          "n": 2,
+          "mae_previous": 0.5578111464340854,
+          "mae_no_league": 0.4887829394409251,
+          "mae_league": 0.485257767657029,
+          "movers": 2
+        }
+      },
+      "train_prior": {
+        "Attack": 0.3329545148977544,
+        "Midfield": 0.1699810775108001,
+        "Defender": 0.10615445440168687
+      }
+    },
+    "assists": {
+      "train_pairs": 672,
+      "test_pairs": 262,
+      "factors": {
+        "BRA1": {
+          "factor": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "moves": 73,
+          "unique_movers": 67
+        },
+        "ARG": {
+          "factor": 1.2090875042834812,
+          "ci95": [
+            0.9651383044066818,
+            1.4786423013263457
+          ],
+          "moves": 25,
+          "unique_movers": 25
+        },
+        "BOL1": {
+          "factor": 0.8959690007993423,
+          "ci95": [
+            0.7717050900455782,
+            1.0147386629368065
+          ],
+          "moves": 4,
+          "unique_movers": 4
+        },
+        "BRA2": {
+          "factor": 0.8225093977551136,
+          "ci95": [
+            0.7062395968415821,
+            0.9631260004841563
+          ],
+          "moves": 121,
+          "unique_movers": 110
+        },
+        "BRA3": {
+          "factor": 1.0522710947393232,
+          "ci95": [
+            0.8798923953176826,
+            1.2238642623299691
+          ],
+          "moves": 71,
+          "unique_movers": 64
+        },
+        "BRA4": {
+          "factor": 1.2757691014559815,
+          "ci95": [
+            1.0957997097102432,
+            1.45739170428298
+          ],
+          "moves": 25,
+          "unique_movers": 25
+        },
+        "CLPD": {
+          "factor": 1.0029641183512443,
+          "ci95": [
+            0.836641084354375,
+            1.2316691946658882
+          ],
+          "moves": 4,
+          "unique_movers": 4
+        },
+        "COL1": {
+          "factor": 0.9902955229929566,
+          "ci95": [
+            0.7930207968459132,
+            1.2188555283842495
+          ],
+          "moves": 8,
+          "unique_movers": 8
+        },
+        "ECU1": {
+          "factor": 1.102943774734233,
+          "ci95": [
+            0.8914193305997219,
+            1.3620010490675447
+          ],
+          "moves": 7,
+          "unique_movers": 7
+        },
+        "MEX1": {
+          "factor": 1.2358886216564853,
+          "ci95": [
+            1.019495592530612,
+            1.482499345497051
+          ],
+          "moves": 14,
+          "unique_movers": 13
+        },
+        "PER1": {
+          "factor": 0.9558701289452748,
+          "ci95": [
+            0.7395511576283165,
+            1.287076847409552
+          ],
+          "moves": 3,
+          "unique_movers": 3
+        },
+        "URU1": {
+          "factor": 0.7712108630499837,
+          "ci95": [
+            0.6506967742965344,
+            0.9257802813714876
+          ],
+          "moves": 9,
+          "unique_movers": 8
+        }
+      },
+      "test_all": {
+        "n": 262,
+        "mae_previous": 0.11552779937660594,
+        "mae_no_league": 0.09039486291251496,
+        "mae_league": 0.08868207616656335,
+        "movers": 73
+      },
+      "test_moves": {
+        "n": 73,
+        "mae_previous": 0.11104341529209237,
+        "mae_no_league": 0.0784049592787609,
+        "mae_league": 0.07274288964821785,
+        "movers": 73
+      },
+      "test_moves_by_league": {
+        "ARG": {
+          "n": 11,
+          "mae_previous": 0.11228492737812366,
+          "mae_no_league": 0.07563993801874629,
+          "mae_league": 0.08119025609945645,
+          "movers": 11
+        },
+        "BOL1": {
+          "n": 1,
+          "mae_previous": 0.1381585543566078,
+          "mae_no_league": 0.06821096225392548,
+          "mae_league": 0.028712816878024322,
+          "movers": 1
+        },
+        "BRA1": {
+          "n": 31,
+          "mae_previous": 0.15577110224053947,
+          "mae_no_league": 0.1112477640461574,
+          "mae_league": 0.1044759421901384,
+          "movers": 31
+        },
+        "BRA2": {
+          "n": 45,
+          "mae_previous": 0.11021809510586268,
+          "mae_no_league": 0.07700544452317405,
+          "mae_league": 0.06780729896209964,
+          "movers": 45
+        },
+        "BRA3": {
+          "n": 22,
+          "mae_previous": 0.04537176908604215,
+          "mae_no_league": 0.04442467366344054,
+          "mae_league": 0.03440570190378495,
+          "movers": 22
+        },
+        "BRA4": {
+          "n": 10,
+          "mae_previous": 0.030576353359666963,
+          "mae_no_league": 0.02487227975428193,
+          "mae_league": 0.01302159454554426,
+          "movers": 10
+        },
+        "CLPD": {
+          "n": 6,
+          "mae_previous": 0.11359311047023168,
+          "mae_no_league": 0.08137857352456783,
+          "mae_league": 0.08958148024427075,
+          "movers": 6
+        },
+        "COL1": {
+          "n": 1,
+          "mae_previous": 0.21336470558398946,
+          "mae_no_league": 0.1286467069740256,
+          "mae_league": 0.15530957892102892,
+          "movers": 1
+        },
+        "ECU1": {
+          "n": 6,
+          "mae_previous": 0.11162918407573684,
+          "mae_no_league": 0.07124621467665537,
+          "mae_league": 0.0658018443090661,
+          "movers": 6
+        },
+        "MEX1": {
+          "n": 9,
+          "mae_previous": 0.13521852506247717,
+          "mae_no_league": 0.0626185033557421,
+          "mae_league": 0.06405770615887195,
+          "movers": 9
+        },
+        "PER1": {
+          "n": 2,
+          "mae_previous": 0.0631277493392973,
+          "mae_no_league": 0.031286864255210496,
+          "mae_league": 0.0557110518879035,
+          "movers": 2
+        },
+        "URU1": {
+          "n": 2,
+          "mae_previous": 0.4192321386593445,
+          "mae_no_league": 0.3681733861166355,
+          "mae_league": 0.3729406103467858,
+          "movers": 2
+        }
+      },
+      "train_prior": {
+        "Attack": 0.21844567446428798,
+        "Midfield": 0.13158270555892748,
+        "Defender": 0.054032683183974695
+      }
+    }
+  }
+}

@@ -83,3 +83,8 @@ A proposta 04 foi aprovada pelo autor em 26/12/2026. A assinatura vetorial, o s�
 46 avaliações recuperadas com identidade corroborada (334/680 atletas ativos com avaliação em 2025–26). O cartão mantém as estatísticas e exibe dois valores em um único bloco; data, variação e intervalo ficam na ajuda. 49 testes automatizados passaram; o caso Junior Marabel foi conferido em produção desktop. A meta de 95% para todos os atletas ativos da Série A permanece aberta.
 
 [Relatório V96](docs/RESULTADOS_MERCADO_V96.md).
+
+
+### V99 — calibração das 12 competições
+
+[Metodologia, matriz de fatores, intervalos, validação e sensibilidade da Argentina](docs/RESULTADOS_V99_LIGAS.md). Coeficientes de assistência argentinos: 1,158 na amostra original, 0,999 na amostra ampliada. A mudança é exploratória, não uma medida causal de força. A cobertura financeira também ganhou dez avaliações verificadas. [Painel público de calibração](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/calibracao-v99.html).
