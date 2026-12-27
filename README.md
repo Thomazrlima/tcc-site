@@ -126,3 +126,11 @@ Lucas Marques (Londrina) e Rodriguinho (Fortaleza) recuperaram as notas técnica
 ### V125 — Douglas Teixeira e Vágner
 
 Recuperados dois vínculos adicionais por ID persistente, clube e nascimento: Douglas Teixeira (Avaí, score 46,08; lateral esquerdo) e Vágner (Operário, 20,99; goleiro). Douglas Silva do Athletic mantém o score 59,77, sem fusão de homônimos. Os quatro novos vínculos desde V123 reutilizam notas calculadas pelo V105. Referências: [Douglas](https://www.fotmob.com/players/1347940/douglas) e [Vágner](https://www.fotmob.com/pt-BR/players/128083/vagner). A [auditoria de faixas](docs/score-v125/band-audit.json) identificou potencial adicional de 547 recortes atleta-fase entre 600 e 899 minutos e 192 entre 450 e 599, antes de validar identidade e disponibilidade contextual. Não são novas notas publicadas.
+
+### V126 — régua técnica de 600 minutos
+
+A consulta passa a sugerir 600 minutos por padrão, com 79 novos recortes verificados (BRA1 14, BRA2 18, ARG 31, COL1 5, MEX1 11). Cada nota preliminar usa dados FotMob 600–899, percentis calculados com pares >=900 e o mesmo modelo de função/contexto, sem redistribuir métricas ausentes. Todas as 1.802 notas anteriores permanecem inalteradas, total de 1.881 chaves esportivas. A fonte pode ter exposição de fase diferente da temporada exibida. A indicação de nota preliminar e o modal explicam a incerteza. Foram 547 recortes tecnicamente candidatos, 141 elegíveis para revisão de vínculo, 79 aprovados, 34 chaves preexistentes/ambíguas não sobrescritas e 28 sem confirmação de perfil. O teste temporal exploratório foi misto; a faixa de 450–599 não foi promovida. Ver [auditoria e teste](docs/score-v126/).
+
+### V127 — nota direta
+
+A versão ativa mantém a lógica e o limiar de V126 sem selo separado no cartão. A amostra de 600–899 continua anotada no dado e descrita no botão de ajuda (?), sem uma segunda nota. A V126 ficou salva sem publicação; V127 é a versão com a interface solicitada.
