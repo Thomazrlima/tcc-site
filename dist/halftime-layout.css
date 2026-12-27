@@ -254,3 +254,17 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
 .club-row .avatar.portrait-upper,.player-hero .avatar.portrait-upper{object-position:50% 8%}
 .club-row .avatar.portrait-action{object-fit:cover;object-position:50% 20%}
 #board .slot.filled img.portrait-action{object-position:50% 8%!important;transform:scale(2);transform-origin:50% 25%}
+
+/* Club header: compact competition identity, then season. Scoped to avoid resizing league marks elsewhere. */
+.club-head .club-season-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:5px;color:var(--muted);font-size:13px;line-height:1.35}
+.club-head .club-season-meta .league-badge{gap:6px;font-size:13px;font-weight:600;line-height:1.35;color:inherit}
+.club-head .club-season-meta .league-logo{width:20px;height:20px;flex:0 0 20px;padding:1px;border-radius:3px}
+.club-head .club-season-separator{font-size:13px;opacity:.7}
+.club-head .club-season-year{font:inherit;font-variant-numeric:tabular-nums;white-space:nowrap}
+.club-head>div{min-width:0}
+
+/* Secondary methodology stays available on demand, rather than repeated in each card. */
+.valuation-method,.roster-method{font-size:12px;color:var(--muted);margin:5px 0 10px}
+.valuation-method summary,.roster-method summary{cursor:pointer;width:fit-content;color:var(--muted);padding:3px 0}
+.valuation-method[open] p,.roster-method[open] p{margin-top:6px;line-height:1.5}
+.diagnostic-margin{min-height:0}
