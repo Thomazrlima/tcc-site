@@ -13,6 +13,7 @@ const roleCompat={
 };
 export const macroCode=role=>({'goleiro':'G','defensor':'D','meio-campista':'M','atacante':'F'})[macroOf(role)]||null;
 export const recognizedFormation=raw=>{const m=String(raw||'').match(/^\d+(?:-\d+){2,3}/)?.[0];return formations[m]?m:null};
+export function observedAssignmentMode(observed,formation,fine=false){return observed?.verifiedPositions?(recognizedFormation(observed.formation)===formation?'observed':'fine'):fine?'fine':'macro'}
 export const macroName=m=>({G:'Goleiro',D:'Defesa',M:'Meio-campo',F:'Ataque'})[m]||'Posição não informada';
 function macroPriority(slot,p){
  if(!p.positionMacro)return 0;

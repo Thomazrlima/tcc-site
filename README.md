@@ -1,6 +1,10 @@
 # Halftime — scouting e análise de mercado
 
-**[Acessar a aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site)** · versão de produção 83 (protocolo V88).
+**[Acessar a aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site)** · versão de produção 85 (protocolo V90).
+### Atualização V90
+
+- [Caso Sport: ponta esquerda até €300 mil, correção de formação e continuidade ausente (V89–90)](docs/RESULTADOS_V89.md). Resultados exploratórios, sem transformar ausência de dado em zero.
+
 ### Atualização V88 / pesquisa V85–V86
 
 - [Cobertura das 12 ligas por ano](docs/RESULTADOS_V82.md), [matriz de auditoria](docs/data-coverage-matrix-v77.csv) e [consulta histórica](docs/RESULTADOS_V83.md): 41 testes aprovados; preços do ano selecionado; pesquisa por jogador em 2020–2024 sem score fictício.
