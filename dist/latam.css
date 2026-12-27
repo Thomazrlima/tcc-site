@@ -11,7 +11,7 @@
 .latam-photo{position:relative;overflow:hidden;flex:0 0 48px;width:48px;height:48px;background:#303844;border-radius:5px;display:grid;place-items:center;color:#aeb8c8;font-size:17px}
 .latam-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;background:#303844}
 .latam-photo.missing img{display:none}
-@media(min-width:761px){.metrics{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(min-width:761px){.metrics{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}}
 
 /* Narrow data views: wrap rather than clip or overflow. */
 @media(max-width:760px){main,.scope,.explore,.scope-head,.metrics,.metric,.coeffs,.coeffs>div,.athlete,.athlete-name,.athlete-text,.athlete-stat,.tools,.chips{min-width:0;max-width:100%}.scope-head{flex-wrap:wrap;gap:7px}.scope-head>div{min-width:0;max-width:100%}.metrics,.coeffs{grid-template-columns:repeat(2,minmax(0,1fr))!important}.metric strong,.coeffs strong{font-size:clamp(18px,5vw,24px);overflow-wrap:anywhere}.metric :is(small,span),.coeffs :is(span,small),.athlete-text,.athlete-stat{overflow-wrap:anywhere}.athlete-stat b{font-size:clamp(14px,4vw,17px);overflow-wrap:anywhere}.chips button{min-width:0;max-width:100%;white-space:normal}.back{max-width:50%;white-space:normal;text-align:center}}

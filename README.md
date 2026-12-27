@@ -1,7 +1,7 @@
 # Halftime — scouting e análise de mercado
 
-**[Acessar a aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site)** · versão de produção 81 (protocolo V84).
-### Atualização V84 / pesquisa V85–V86
+**[Acessar a aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site)** · versão de produção 83 (protocolo V88).
+### Atualização V88 / pesquisa V85–V86
 
 - [Cobertura das 12 ligas por ano](docs/RESULTADOS_V82.md), [matriz de auditoria](docs/data-coverage-matrix-v77.csv) e [consulta histórica](docs/RESULTADOS_V83.md): 41 testes aprovados; preços do ano selecionado; pesquisa por jogador em 2020–2024 sem score fictício.
 - [Testes de encaixe em 82 clubes e de projeção monetária](docs/RESULTADOS_V85.md); [proposta de maior influência do contexto](docs/RESULTADOS_V86.md). Não se promoveu um novo peso empírico nem estimativa de preço porque os testes não sustentam a alegação de superioridade.
@@ -56,3 +56,11 @@ A proposta 04 foi aprovada pelo autor em 26/12/2026. A assinatura vetorial, o s�
 ## V65 — Dados e rastreabilidade
 
 [Acessar Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site). A versão utiliza CBF, ESPN e Transfermarkt com prioridade de fonte por métrica, ano e escopo. A nota exploratória não representa preço real nem previsão financeira validada. A estimativa financeira fica indisponível até validação. Consulte [auditoria V65](docs/QA-V65.md) para cobertura e testes; os dados de reprodução e fontes detalhadas permanecem versionados no repositório acadêmico privado. Os registros históricos anteriores são preservados para reprodução, não como fonte ativa.
+
+## Interface em produção — verificação desktop
+
+| Campo tático · Sport | Comparação com referência | Consulta histórica · Colômbia |
+|---|---|---|
+| ![Campo tático](docs/prints/v88-campo-sport.jpg) | ![Comparação com titular](docs/prints/v88-comparacao-titular.jpg) | ![Consulta por competição](docs/prints/v88-cobertura-colombia.jpg) |
+
+[Relatório de QA V87–88](docs/RESULTADOS_V87.md). Capturas do site público, 2026 e recorte colombiano de 2024; não são mockups. Mobile não validado em viewport real nesta rodada.
