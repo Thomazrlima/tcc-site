@@ -1,0 +1,233 @@
+{
+  "sourceCommit": "f843c814c550808ae50cdb01c39680f90a01513a",
+  "method": "Regulation minutes clipped to the two 45-minute halves; match-level roster CBF IDs; source raw duplicate, clock and squad checks. Zero-minute appearances not inferred.",
+  "audit": {
+    "A": {
+      "games": 380,
+      "squads": 380,
+      "counts": {
+        "valid": 375,
+        "athlete not listed": 5
+      },
+      "rejected": [
+        {
+          "id": "235",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "271",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "344",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "360",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "373",
+          "error": "athlete not listed"
+        }
+      ],
+      "sources": {
+        "games": {
+          "url": "https://raw.githubusercontent.com/BrazilianFootball/Data/f843c814c550808ae50cdb01c39680f90a01513a/results/processed/Serie_A_2025_games.json",
+          "sha256": "8ba0002f92f51ac0f93f4244da6732ffab967f6b6b4a8a646ec00bb012b0e741"
+        },
+        "squads": {
+          "url": "https://raw.githubusercontent.com/BrazilianFootball/Data/f843c814c550808ae50cdb01c39680f90a01513a/results/processed/Serie_A_2025_squads.json",
+          "sha256": "d8a05b13b84636b90b58399fc39866b3968b2e2e74eaf1fc7f9e0d7bd0cbff2d"
+        }
+      }
+    },
+    "B": {
+      "games": 380,
+      "squads": 380,
+      "counts": {
+        "valid": 370,
+        "athlete not listed": 10
+      },
+      "rejected": [
+        {
+          "id": "120",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "123",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "140",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "141",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "175",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "190",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "193",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "249",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "288",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "305",
+          "error": "athlete not listed"
+        }
+      ],
+      "sources": {
+        "games": {
+          "url": "https://raw.githubusercontent.com/BrazilianFootball/Data/f843c814c550808ae50cdb01c39680f90a01513a/results/processed/Serie_B_2025_games.json",
+          "sha256": "5ae120604cc9f7502eb17d0af2613e79c7ed568814407fa29d54d67d56ea7c93"
+        },
+        "squads": {
+          "url": "https://raw.githubusercontent.com/BrazilianFootball/Data/f843c814c550808ae50cdb01c39680f90a01513a/results/processed/Serie_B_2025_squads.json",
+          "sha256": "c076a616766ef2a1c15e552719c9dbc50f119857c5890c8f8a94003f5cc89186"
+        }
+      }
+    },
+    "C": {
+      "games": 216,
+      "squads": 216,
+      "counts": {
+        "valid": 205,
+        "athlete not listed": 9,
+        "invalid pitch count": 2
+      },
+      "rejected": [
+        {
+          "id": "076",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "096",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "107",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "130",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "134",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "146",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "158",
+          "error": "invalid pitch count"
+        },
+        {
+          "id": "166",
+          "error": "invalid pitch count"
+        },
+        {
+          "id": "172",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "178",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "186",
+          "error": "athlete not listed"
+        }
+      ],
+      "sources": {
+        "games": {
+          "url": "https://raw.githubusercontent.com/BrazilianFootball/Data/f843c814c550808ae50cdb01c39680f90a01513a/results/processed/Serie_C_2025_games.json",
+          "sha256": "ac967b9ef194e6c915a56834ea611358e807a419a36fd6d3a0ea5d5a03cd8c04"
+        },
+        "squads": {
+          "url": "https://raw.githubusercontent.com/BrazilianFootball/Data/f843c814c550808ae50cdb01c39680f90a01513a/results/processed/Serie_C_2025_squads.json",
+          "sha256": "d954ad67be7723501e5688923b36d504ec9538363eefc0da3f56cee5aed8fbe7"
+        }
+      }
+    },
+    "D": {
+      "games": 509,
+      "squads": 509,
+      "counts": {
+        "valid": 499,
+        "starter count": 1,
+        "athlete not listed": 8,
+        "invalid pitch count": 1
+      },
+      "rejected": [
+        {
+          "id": "013",
+          "error": "starter count"
+        },
+        {
+          "id": "316",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "338",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "412",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "434",
+          "error": "invalid pitch count"
+        },
+        {
+          "id": "442",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "480",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "495",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "500",
+          "error": "athlete not listed"
+        },
+        {
+          "id": "504",
+          "error": "athlete not listed"
+        }
+      ],
+      "sources": {
+        "games": {
+          "url": "https://raw.githubusercontent.com/BrazilianFootball/Data/f843c814c550808ae50cdb01c39680f90a01513a/results/processed/Serie_D_2025_games.json",
+          "sha256": "67f0af8d203572278df3c1e9c1ffb4c2a363925de4b4e31ef59103dd89fa654f"
+        },
+        "squads": {
+          "url": "https://raw.githubusercontent.com/BrazilianFootball/Data/f843c814c550808ae50cdb01c39680f90a01513a/results/processed/Serie_D_2025_squads.json",
+          "sha256": "b0247285bba5e25d5feac88be3b8897b6d4231c4511a4b3aa66d5142216eb6db"
+        }
+      }
+    }
+  }
+}
