@@ -35,6 +35,10 @@ A base original do TCC abrange Brasil A/B, Argentina, Chile e Peru (2020–2025)
 
 O índice exibido em produção ainda é a versão exploratória documentada (posição, produção, ajuste em métricas calibradas e estilo de jogo, conforme recorte e cobertura). Preço não constitui a nota esportiva e valor estimado não significa economia garantida. A nova abordagem por domínios, força de liga e contexto de clube foi testada como baseline exploratório, mas não promovida a produção sem validação. Consulte o [plano acadêmico](https://github.com/Thomazrlima/tcc/blob/main/docs/PLANO_MIGRACAO_E_SCORE.md), [auditoria V46–V47](docs/QA-V46-V47-ESPN.md) e o [experimento de domínios](scripts/audit-score-domains.mjs).
 
+### Estado V49
+
+O seletor de competições mostra cinco ligas com ranking e sete com observações de acesso direto. Série C/D, México, Colômbia, Equador, Bolívia e Uruguai não recebem ranking artificial enquanto preço/posição/calibração não tiverem cobertura suficiente. QA no navegador: acesso direto à Série C de 2026 retornou 187 jogadores com ≥900 min. O índice ainda é exploratório; [validação temporal e casos de uso](https://github.com/Thomazrlima/tcc/blob/main/docs/VALIDACAO_TEMPORAL_E_CASOS.md) versionados no TCC.
+
 ### Estado V48
 
 - O orçamento segue automaticamente a temporada do elenco. 2025 usa valores observados de 2025; Atual usa valores registrados em 2026. O ranking não usa estimativa histórica como preço atual. Para temporadas anteriores, os elencos permanecem consultáveis sem ranking que use valor de ano incompatível.
