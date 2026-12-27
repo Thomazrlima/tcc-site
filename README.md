@@ -1,4 +1,70 @@
-# Halftime (protótipo acadêmico)
+# Halftime
+
+Inteligência de mercado no futebol latino-americano. Protótipo acadêmico desenvolvido no TCC de Ciência da Computação de Thomaz Lima, CESAR School.
+
+[**Acessar o Halftime**](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site) · [Repositório acadêmico (privado)](https://github.com/Thomazrlima/tcc) · [Manual de marca](docs/brand/README.md)
+
+O Halftime ajuda a montar uma lista de observação a partir de necessidades específicas do elenco, orçamento e desempenho dos atletas. Não é uma plataforma de negociação, não prevê preço de transferência nem substitui a avaliação de um scout.
+
+## Como usar
+
+| Função | O que permite |
+|---|---|
+| Campo tático | Selecionar clube, temporada, formação e vaga; partir de uma escalação observada quando disponível, ajustar a prancheta e buscar candidatos por posição e orçamento. |
+| Jogadores | Filtrar por posição, idade, minutagem e avaliação de mercado; consultar uma única nota adequada ao recorte e abrir sua explicação. A aba **Todas as competições** dá acesso às observações adicionais sem confundi-las com o ranking comparável. |
+| Clubes | Consultar elencos por temporada, titulares, reservas por setor e fichas individuais. Atual representa o cadastro mais recente validado; temporadas anteriores preservam o recorte histórico. |
+| Ficha | Conferir trajetória por liga, clube e temporada, jogos, minutos, gols, assistências, posição, gráficos, mercado, afastamentos e procedência. Em 2026, as observações identificadas são recuperadas mesmo quando a ficha é aberta pelo elenco atual de outro clube. |
+| Comparar | Comparar até três atletas ou um candidato com o titular do mesmo posto; examinar métricas, recortes e valores datados sem pressupor equivalência entre fontes. |
+| Dados | Consultar cobertura, indicadores, limitações, metodologia, fontes e auditorias. |
+
+## Fluxo em imagens
+
+Capturas reais da V45 no navegador (viewport móvel 390×844). A V47 preserva esse fluxo e acrescenta a correção do histórico de 2026, estatísticas ESPN e navegação unificada por competições.
+
+| Campo tático | Comparação com titular | Mercado de jogadores |
+|:---:|:---:|:---:|
+| <img src="docs/prints/01-Campo.jpg" width="230" alt="Campo tático"> | <img src="docs/prints/04-Titular.jpg" width="230" alt="Comparação com titular"> | <img src="docs/prints/05-Jogadores.jpg" width="230" alt="Jogadores"> |
+| Ficha | Clubes | Comparação geral |
+| <img src="docs/prints/07-Ficha.jpg" width="230" alt="Ficha do atleta"> | <img src="docs/prints/08-Clubes.jpg" width="230" alt="Clubes"> | <img src="docs/prints/09-Comparar.jpg" width="230" alt="Comparação"> |
+
+[Ver tela Dados](docs/prints/10-Dados.jpg).
+
+## Dados e score
+
+A base original do TCC abrange Brasil A/B, Argentina, Chile e Peru (2020–2025), e permanece congelada para reprodução. O produto inclui recortes observacionais de 2026, Brasil C/D e outras ligas latino-americanas; a disponibilidade depende de cada temporada e métrica. O plano de migração utiliza **CBF** como referência brasileira de jogos e minutos, **ESPN** como fonte esportiva complementar no Brasil e principal candidata para dados internacionais, e **Transfermarkt** para avaliações datadas e identidade complementar. Fontes históricas não serão apagadas e serão substituídas no pipeline corrente somente após validar a nova cobertura. Nenhuma ausência é convertida em zero.
+
+O índice exibido em produção ainda é a versão exploratória documentada (posição, produção, ajuste em métricas calibradas e estilo de jogo, conforme recorte e cobertura). Preço não constitui a nota esportiva e valor estimado não significa economia garantida. A nova abordagem por domínios, força de liga e contexto de clube foi testada como baseline exploratório, mas não promovida a produção sem validação. Consulte o [plano acadêmico](https://github.com/Thomazrlima/tcc/blob/main/docs/PLANO_MIGRACAO_E_SCORE.md), [auditoria V46–V47](docs/QA-V46-V47-ESPN.md) e o [experimento de domínios](scripts/audit-score-domains.mjs).
+
+### Estado V47
+
+- Históricos CBF de 1.815 registros de 40 clubes A/B de 2026, indexados por identidade.
+- 416 observações complementares reconciliadas da ESPN com jogos e gols corroborados; 256 conflitos de recorte mantidos separados.
+- Ficha do Patrick de Paula verificada: Sport Série B, 12 jogos, 761 minutos CBF, 2 gols, 0 assistências ESPN, avaliação datada de €2,5 milhões.
+- Gustavo Coutinho: histórico de 2026 recuperado pelo identificador, inclusive quando aberto no elenco atual do Sport.
+- Correções de interface móvel, nota única e seletor de temporadas, com fonte preservada.
+
+## Arquitetura e execução
+
+Aplicação estática HTML, CSS e módulos JavaScript; não requer backend na execução local. 
+- `dist/index.html`, `app.mjs`, `halftime-layout.css`: navegação, fichas, mercado, prancheta e comparação.
+- `dist/rank.mjs`, `club-fit.mjs`, `league-calibration.mjs`: índices, contexto e fatores de tradução de ligas.
+- `dist/latam.html`, `latam.mjs`: jogadores por competição, incluindo os recortes observacionais.
+- `scripts/`: transformação, testes, auditorias e reprodução.
+- `docs/`: metodologia de aplicação, referência de interface, identidade visual e controle de versões.
+
+A cópia pública contém código e documentação, não toda a base derivada protegida. O repositório privado do TCC conserva snapshots e insumos permitidos, manifestos, documentação de acesso, resultados e dados derivados da pesquisa. Restaure os mesmos arquivos no diretório `dist/` antes de executar localmente, incluindo `player-history-2026.json` e `espn-observations-2026.json` do [snapshot acadêmico V47](https://github.com/Thomazrlima/tcc/tree/main/dados/scout-sul/espn-v47). Verifique as condições de uso e não redistribua dados/fontes de terceiros sem autorização. 
+
+```bash
+python -m http.server 8080 --directory dist
+node --test scripts/test_rank.mjs scripts/test_formations.mjs
+# Com os dados privados restaurados:
+python scripts/build-player-history-index.py
+node scripts/audit-score-domains.mjs
+```
+
+Abra http://localhost:8080. O experimento novo grava os resultados em `docs/audit-score-domains-2025.json` e não altera o índice de produção.
+
+## Histórico de reprodução (V1–V7)
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
