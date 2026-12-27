@@ -324,3 +324,45 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
 #filterDialog .budget-shortcuts>span{font-size:12px;color:var(--muted)}
 #filterDialog .budget-shortcuts .budget-presets{margin-top:6px}
 @media(max-width:400px){#board .slot-current #slotHint{font-size:12px}#board .search-row #openFilter{padding:0 8px}}
+
+/* V42 — coherent candidate card, readable statistics and integrated actions. */
+#boardResults .integrated-candidate{display:block;overflow:hidden;padding:13px 12px!important;margin:0 0 10px!important;border:1px solid #373f4b;border-radius:10px}
+#boardResults .integrated-candidate .candidate-top{display:grid!important;grid-template-columns:48px minmax(0,1fr) minmax(62px,91px)!important;gap:9px;align-items:start}
+#boardResults .integrated-candidate .candidate-top:has(.candidate-right:empty){grid-template-columns:48px minmax(0,1fr)!important}
+#boardResults .integrated-candidate .candidate-top .avatar{width:48px;height:55px}
+#boardResults .integrated-candidate .candidate-person{min-width:0}
+#boardResults .integrated-candidate .candidate-person h3 button{font-size:16px;line-height:1.2;overflow-wrap:anywhere}
+#boardResults .integrated-candidate .candidate-person .club-line{font-size:12px;line-height:1.35;flex-wrap:wrap}
+#boardResults .integrated-candidate .candidate-division{font-size:10px;gap:4px;line-height:1.2;margin:3px 0}
+#boardResults .integrated-candidate .candidate-division .league-logo{width:16px;height:16px;flex-basis:16px}
+#boardResults .integrated-candidate .candidate-evidence{font-size:11px;line-height:1.3;margin:2px 0}
+#boardResults .integrated-candidate .candidate-right{display:flex!important;grid-column:auto!important;flex-direction:column!important;align-items:flex-end!important;justify-content:flex-start!important;gap:7px!important;border:0!important;padding:0!important;min-width:0;text-align:right}
+#boardResults .integrated-candidate .candidate-right:empty{display:none!important}
+#boardResults .integrated-candidate .candidate-right .score-trigger.fit-badge,#boardResults .integrated-candidate .candidate-right .club-fit-trigger{display:flex!important;flex-direction:column!important;align-items:flex-end!important;justify-content:flex-start!important;text-align:right!important;white-space:normal!important;min-width:0!important;width:100%!important;gap:2px!important;min-height:0!important;padding:1px 0!important;background:transparent!important;border:0!important}
+#boardResults .integrated-candidate .candidate-right .fit-badge>span,#boardResults .integrated-candidate .candidate-right .club-fit-trigger b{font-size:20px;line-height:1.1;font-weight:800;letter-spacing:-.035em;color:var(--ink)}
+#boardResults .integrated-candidate .candidate-right .fit-badge small,#boardResults .integrated-candidate .candidate-right .club-fit-trigger small{font-size:10px!important;line-height:1.2;letter-spacing:0!important;white-space:normal!important;color:#aebac8}
+#boardResults .integrated-candidate .candidate-metrics{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:0;margin:11px 0 9px!important;padding:10px 0!important;border-top:1px solid #343c47;border-bottom:1px solid #343c47}
+#boardResults .integrated-candidate .candidate-metrics>div{text-align:center;padding:0 3px;min-width:0}
+#boardResults .integrated-candidate .candidate-metrics small{font-size:10px!important;letter-spacing:.025em}
+#boardResults .integrated-candidate .candidate-metrics b{font-size:18px!important;line-height:1.2;color:var(--ink);font-weight:750}
+#boardResults .integrated-candidate .candidate-finance{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0!important;background:#242932;border:1px solid #39434f;border-radius:7px;padding:0;margin:0!important}
+#boardResults .integrated-candidate .candidate-finance>div{background:transparent!important;border:0!important;border-radius:0!important;padding:9px 10px!important;min-width:0;display:flex;flex-direction:column;gap:3px}
+#boardResults .integrated-candidate .candidate-finance .candidate-price+ .candidate-price{border-left:1px solid #39434f!important}
+#boardResults .integrated-candidate .candidate-finance .candidate-price small{font-size:10px!important;line-height:1.25;color:#aab9c9;letter-spacing:0!important;font-weight:650}
+#boardResults .integrated-candidate .candidate-finance .candidate-price b{font-size:16px!important;letter-spacing:-.025em;white-space:normal;overflow-wrap:anywhere}
+#boardResults .integrated-candidate .candidate-finance .value-margin{grid-column:1/-1;border-top:1px solid #39434f!important;padding:8px 10px!important}
+#boardResults .integrated-candidate .candidate-finance .value-margin .margin-label small{font-size:12px!important;font-weight:650}
+#boardResults .integrated-candidate .candidate-finance .value-margin .margin-label b{font-size:20px!important;color:#e3e8ef!important}
+#boardResults .integrated-candidate .candidate-latest{grid-column:1/-1;border-top:1px solid #39434f!important;flex-direction:row!important;align-items:baseline;flex-wrap:wrap;gap:5px 9px!important}
+#boardResults .integrated-candidate .candidate-latest small{font-size:11px;color:#aebac8}
+#boardResults .integrated-candidate .candidate-latest b{margin-left:auto;font-size:14px;font-weight:700}
+#boardResults .integrated-candidate .candidate-latest .latest-over-budget{font-size:10px;color:#ffae98}
+.candidate-action-bar{display:flex;justify-content:flex-end;align-items:stretch;gap:6px;margin-top:11px;padding-top:10px;border-top:1px solid #343c47}
+.candidate-action-bar.contextual-actions{display:grid;grid-template-columns:minmax(0,1fr) 38px}
+.candidate-action-bar.contextual-actions.can-assign{grid-template-columns:minmax(0,1fr) 38px auto}
+.candidate-action-bar button{display:flex;align-items:center;justify-content:center;gap:5px;min-height:38px;padding:7px 9px;font-size:12px;font-weight:650;color:#e7edf4;background:#292f39;border:1px solid #45505e;border-radius:6px;min-width:0}
+.candidate-action-bar button .ico{width:16px;height:16px;flex:none}
+.candidate-action-bar .candidate-incumbent{justify-content:center;white-space:normal;line-height:1.2}
+.candidate-action-bar .candidate-compare-list[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.candidate-action-bar .candidate-assign{color:#1a1820;background:var(--accent);border-color:var(--accent);font-weight:750}
+@media(max-width:400px){#boardResults .integrated-candidate{padding:11px 9px!important}#boardResults .integrated-candidate .candidate-top{grid-template-columns:42px minmax(0,1fr) minmax(57px,76px)!important;gap:6px}#boardResults .integrated-candidate .candidate-top:has(.candidate-right:empty){grid-template-columns:42px minmax(0,1fr)!important}#boardResults .integrated-candidate .candidate-top .avatar{width:42px;height:49px}#boardResults .integrated-candidate .candidate-person h3 button{font-size:15px}#boardResults .integrated-candidate .candidate-right .fit-badge>span,#boardResults .integrated-candidate .candidate-right .club-fit-trigger b{font-size:18px}#boardResults .integrated-candidate .candidate-right .fit-badge small,#boardResults .integrated-candidate .candidate-right .club-fit-trigger small{font-size:9px!important}#boardResults .integrated-candidate .candidate-metrics b{font-size:16px!important}.candidate-action-bar{gap:5px}.candidate-action-bar button{font-size:11px;padding:6px 7px}}
