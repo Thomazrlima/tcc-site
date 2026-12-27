@@ -1,0 +1,219 @@
+{
+  "method": "same production V105 role rules and profile enrichment, reference peers >=900; no duplicates in short exposures; minimum 70% and essential metrics; k fixed 1200; clustered bootstrap by athlete; no holdout claim",
+  "temporal": {
+    "ARG-A->ARG-C:600-899": {
+      "roles": 38,
+      "athletes": 24,
+      "mae": {
+        "0": 10.34866088904859,
+        "1200": 11.477873825942796
+      },
+      "deltaCI95": [
+        -1.8419935765407476,
+        3.8708722916890363
+      ]
+    },
+    "ARG-A->ARG-C:450-599": {
+      "roles": 20,
+      "athletes": 9,
+      "mae": {
+        "0": 10.320558337978303,
+        "1200": 9.067666061610268
+      },
+      "deltaCI95": [
+        -3.765780694425897,
+        1.4165548589010317
+      ]
+    },
+    "COL1-A->COL1-C:600-899": {
+      "roles": 47,
+      "athletes": 20,
+      "mae": {
+        "0": 8.54643904852465,
+        "1200": 9.944660105433215
+      },
+      "deltaCI95": [
+        -2.620311442745882,
+        4.9785578848427745
+      ]
+    },
+    "COL1-A->COL1-C:450-599": {
+      "roles": 11,
+      "athletes": 5,
+      "mae": {
+        "0": 12.849699139055167,
+        "1200": 7.040985719549861
+      },
+      "deltaCI95": [
+        -12.977876647608937,
+        -0.21995128901265357
+      ]
+    },
+    "MEX1-C->MEX1-A:600-899": {
+      "roles": 24,
+      "athletes": 11,
+      "mae": {
+        "0": 9.605654121325797,
+        "1200": 5.6938600674620625
+      },
+      "deltaCI95": [
+        -6.205567805548386,
+        -1.3844513924275603
+      ]
+    },
+    "MEX1-C->MEX1-A:450-599": {
+      "roles": 10,
+      "athletes": 3,
+      "mae": {
+        "0": 8.730293208530501,
+        "1200": 10.03326973790811
+      },
+      "deltaCI95": [
+        -1.1583730478467285,
+        19.124891335844687
+      ]
+    }
+  },
+  "coverage": {
+    "ARG-A:600-899": {
+      "athletes": 129,
+      "potential": 111,
+      "roles": 213
+    },
+    "ARG-C:600-899": {
+      "athletes": 128,
+      "potential": 107,
+      "roles": 194
+    },
+    "BOL1:600-899": {
+      "athletes": 64,
+      "potential": 11,
+      "roles": 14
+    },
+    "BRA1:600-899": {
+      "athletes": 78,
+      "potential": 18,
+      "roles": 33
+    },
+    "BRA2:600-899": {
+      "athletes": 110,
+      "potential": 25,
+      "roles": 35
+    },
+    "BRA3:600-899": {
+      "athletes": 76,
+      "potential": 0,
+      "roles": 0
+    },
+    "BRA4:600-899": {
+      "athletes": 137,
+      "potential": 0,
+      "roles": 0
+    },
+    "CLPD:600-899": {
+      "athletes": 58,
+      "potential": 22,
+      "roles": 32
+    },
+    "COL1-A:600-899": {
+      "athletes": 100,
+      "potential": 66,
+      "roles": 137
+    },
+    "COL1-C:600-899": {
+      "athletes": 82,
+      "potential": 43,
+      "roles": 91
+    },
+    "ECU1:600-899": {
+      "athletes": 54,
+      "potential": 10,
+      "roles": 12
+    },
+    "MEX1-A:600-899": {
+      "athletes": 89,
+      "potential": 66,
+      "roles": 149
+    },
+    "MEX1-C:600-899": {
+      "athletes": 68,
+      "potential": 55,
+      "roles": 101
+    },
+    "PER1:600-899": {
+      "athletes": 61,
+      "potential": 13,
+      "roles": 22
+    },
+    "ARG-A:450-599": {
+      "athletes": 91,
+      "potential": 55,
+      "roles": 100
+    },
+    "ARG-C:450-599": {
+      "athletes": 84,
+      "potential": 42,
+      "roles": 80
+    },
+    "BOL1:450-599": {
+      "athletes": 43,
+      "potential": 1,
+      "roles": 1
+    },
+    "BRA1:450-599": {
+      "athletes": 39,
+      "potential": 4,
+      "roles": 4
+    },
+    "BRA2:450-599": {
+      "athletes": 50,
+      "potential": 2,
+      "roles": 2
+    },
+    "BRA3:450-599": {
+      "athletes": 32,
+      "potential": 0,
+      "roles": 0
+    },
+    "BRA4:450-599": {
+      "athletes": 105,
+      "potential": 0,
+      "roles": 0
+    },
+    "CLPD:450-599": {
+      "athletes": 34,
+      "potential": 6,
+      "roles": 8
+    },
+    "COL1-A:450-599": {
+      "athletes": 42,
+      "potential": 20,
+      "roles": 36
+    },
+    "COL1-C:450-599": {
+      "athletes": 54,
+      "potential": 17,
+      "roles": 31
+    },
+    "ECU1:450-599": {
+      "athletes": 22,
+      "potential": 2,
+      "roles": 2
+    },
+    "MEX1-A:450-599": {
+      "athletes": 44,
+      "potential": 21,
+      "roles": 32
+    },
+    "MEX1-C:450-599": {
+      "athletes": 31,
+      "potential": 20,
+      "roles": 44
+    },
+    "PER1:450-599": {
+      "athletes": 23,
+      "potential": 2,
+      "roles": 2
+    }
+  }
+}

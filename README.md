@@ -122,3 +122,7 @@ Preserva o score V115 e o gate V119, o elenco oficial Atual do Sport e a seleç�
 ### V124 — recuperação de vínculos e cobertura financeira
 
 Lucas Marques (Londrina) e Rodriguinho (Fortaleza) recuperaram as notas técnicas já existentes no laboratório, por ID persistente, clube e data de nascimento. Nenhuma nota anterior foi recalculada. A previsão financeira experimental é ampliada para Colômbia e Uruguai (273 novas chaves, 1.791 chaves no total; não equivale ao preço real). O limiar mínimo de amostra financeira por liga passou de 60 a 50 em análise de sensibilidade retrospectiva, não validação independente. O limiar esportivo não foi alterado nesta etapa: a análise de amostras curtas ainda não justifica uma redução indiscriminada. Ver [testes e cobertura](docs/score-v124/).
+
+### V125 — Douglas Teixeira e Vágner
+
+Recuperados dois vínculos adicionais por ID persistente, clube e nascimento: Douglas Teixeira (Avaí, score 46,08; lateral esquerdo) e Vágner (Operário, 20,99; goleiro). Douglas Silva do Athletic mantém o score 59,77, sem fusão de homônimos. Os quatro novos vínculos desde V123 reutilizam notas calculadas pelo V105. Referências: [Douglas](https://www.fotmob.com/players/1347940/douglas) e [Vágner](https://www.fotmob.com/pt-BR/players/128083/vagner). A [auditoria de faixas](docs/score-v125/band-audit.json) identificou potencial adicional de 547 recortes atleta-fase entre 600 e 899 minutos e 192 entre 450 e 599, antes de validar identidade e disponibilidade contextual. Não são novas notas publicadas.
