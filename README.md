@@ -2,7 +2,7 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V112)
+## Versão operacional atual (V113)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
@@ -12,9 +12,9 @@ Aplicação de triagem, não ferramenta de negociação nem recomendação defin
 - **Comparar:** compare atletas, mantendo fonte e temporada explícitas.
 - **Dados:** consulte escopo e informações de auditabilidade.
 
-V112 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.660 atletas vinculados de 2.767 atletas únicos na coorte técnica (60,0%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.312 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
+V113 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.728 atletas vinculados de 2.824 atletas únicos na coorte técnica (61,2%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.369 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
 
-Para executar a cópia do site, sirva o diretório `dist` por HTTP (por exemplo, `python -m http.server 8080 --directory dist`). A integração usa `dist/fotmob-ranking-v108.mjs` e `dist/fotmob-ranking-index-v112.json`; o código está separado dos conjuntos acadêmicos privados. Confira [QA responsivo](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/qa-responsive-v108.html) e [registro V108](docs/QA-V108.md), [universo V112](docs/full-universe-v112.json) e [auditoria de sensibilidade](docs/SENSIBILIDADE-V110.md).
+Para executar a cópia do site, sirva o diretório `dist` por HTTP (por exemplo, `python -m http.server 8080 --directory dist`). A integração usa `dist/fotmob-ranking-v108.mjs` e `dist/fotmob-ranking-index-v113.json`; o código está separado dos conjuntos acadêmicos privados. Confira [QA responsivo](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/qa-responsive-v108.html) e [registro V108](docs/QA-V108.md), [universo V113](docs/full-universe-v113.json) e [auditoria de sensibilidade](docs/SENSIBILIDADE-V110.md).
 
 ## Reproduzir (linha de base histórica)
 

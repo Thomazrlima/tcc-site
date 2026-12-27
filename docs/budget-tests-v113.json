@@ -1,0 +1,272 @@
+[
+  {
+    "name": "Sport",
+    "role": "Centre-Forward",
+    "budget": 300000,
+    "eligible": 34,
+    "scored": 9,
+    "unique": 33,
+    "top": "Vinicius Peixoto"
+  },
+  {
+    "name": "Sport",
+    "role": "Centre-Forward",
+    "budget": 3000000,
+    "eligible": 131,
+    "scored": 68,
+    "unique": 130,
+    "top": "Alfredo Morelos"
+  },
+  {
+    "name": "Sport",
+    "role": "Left Winger",
+    "budget": 300000,
+    "eligible": 20,
+    "scored": 15,
+    "unique": 20,
+    "top": "Vinícius"
+  },
+  {
+    "name": "Sport",
+    "role": "Left Winger",
+    "budget": 3000000,
+    "eligible": 82,
+    "scored": 68,
+    "unique": 82,
+    "top": "Vinícius"
+  },
+  {
+    "name": "Sport",
+    "role": "Goalkeeper",
+    "budget": 300000,
+    "eligible": 27,
+    "scored": 16,
+    "unique": 27,
+    "top": "Luis Cárdenas"
+  },
+  {
+    "name": "Sport",
+    "role": "Goalkeeper",
+    "budget": 3000000,
+    "eligible": 72,
+    "scored": 48,
+    "unique": 72,
+    "top": "Ronaldo"
+  },
+  {
+    "name": "Sport",
+    "role": "Centre-Back",
+    "budget": 300000,
+    "eligible": 104,
+    "scored": 88,
+    "unique": 104,
+    "top": "Nicolás Monserrat"
+  },
+  {
+    "name": "Sport",
+    "role": "Centre-Back",
+    "budget": 3000000,
+    "eligible": 297,
+    "scored": 259,
+    "unique": 296,
+    "top": "César Martins"
+  },
+  {
+    "name": "Sport",
+    "role": "Central Midfield",
+    "budget": 300000,
+    "eligible": 32,
+    "scored": 27,
+    "unique": 32,
+    "top": "Alejandro Cabrera"
+  },
+  {
+    "name": "Sport",
+    "role": "Central Midfield",
+    "budget": 3000000,
+    "eligible": 118,
+    "scored": 97,
+    "unique": 118,
+    "top": "Alejandro Cabrera"
+  },
+  {
+    "name": "Flamengo",
+    "role": "Centre-Forward",
+    "budget": 300000,
+    "eligible": 34,
+    "scored": 9,
+    "unique": 33,
+    "top": "Cristian Tarragona"
+  },
+  {
+    "name": "Flamengo",
+    "role": "Centre-Forward",
+    "budget": 3000000,
+    "eligible": 132,
+    "scored": 69,
+    "unique": 131,
+    "top": "Gabriel"
+  },
+  {
+    "name": "Flamengo",
+    "role": "Left Winger",
+    "budget": 300000,
+    "eligible": 20,
+    "scored": 15,
+    "unique": 20,
+    "top": "Vinícius"
+  },
+  {
+    "name": "Flamengo",
+    "role": "Left Winger",
+    "budget": 3000000,
+    "eligible": 83,
+    "scored": 69,
+    "unique": 83,
+    "top": "Braian Martínez"
+  },
+  {
+    "name": "Flamengo",
+    "role": "Goalkeeper",
+    "budget": 300000,
+    "eligible": 27,
+    "scored": 16,
+    "unique": 27,
+    "top": "Luis Cárdenas"
+  },
+  {
+    "name": "Flamengo",
+    "role": "Goalkeeper",
+    "budget": 3000000,
+    "eligible": 73,
+    "scored": 49,
+    "unique": 73,
+    "top": "Ronaldo"
+  },
+  {
+    "name": "Flamengo",
+    "role": "Centre-Back",
+    "budget": 300000,
+    "eligible": 104,
+    "scored": 88,
+    "unique": 104,
+    "top": "Yonatthan Rak"
+  },
+  {
+    "name": "Flamengo",
+    "role": "Centre-Back",
+    "budget": 3000000,
+    "eligible": 301,
+    "scored": 262,
+    "unique": 300,
+    "top": "Luis Romo"
+  },
+  {
+    "name": "Flamengo",
+    "role": "Central Midfield",
+    "budget": 300000,
+    "eligible": 32,
+    "scored": 27,
+    "unique": 32,
+    "top": "Alejandro Cabrera"
+  },
+  {
+    "name": "Flamengo",
+    "role": "Central Midfield",
+    "budget": 3000000,
+    "eligible": 119,
+    "scored": 97,
+    "unique": 119,
+    "top": "Alejandro Cabrera"
+  },
+  {
+    "name": "Boca",
+    "role": "Centre-Forward",
+    "budget": 300000,
+    "eligible": 34,
+    "scored": 9,
+    "unique": 33,
+    "top": "Cristian Tarragona"
+  },
+  {
+    "name": "Boca",
+    "role": "Centre-Forward",
+    "budget": 3000000,
+    "eligible": 132,
+    "scored": 69,
+    "unique": 131,
+    "top": "Gabriel"
+  },
+  {
+    "name": "Boca",
+    "role": "Left Winger",
+    "budget": 300000,
+    "eligible": 20,
+    "scored": 15,
+    "unique": 20,
+    "top": "Vinícius"
+  },
+  {
+    "name": "Boca",
+    "role": "Left Winger",
+    "budget": 3000000,
+    "eligible": 83,
+    "scored": 69,
+    "unique": 83,
+    "top": "Valentin Depietri"
+  },
+  {
+    "name": "Boca",
+    "role": "Goalkeeper",
+    "budget": 300000,
+    "eligible": 27,
+    "scored": 15,
+    "unique": 27,
+    "top": "Luis Cárdenas"
+  },
+  {
+    "name": "Boca",
+    "role": "Goalkeeper",
+    "budget": 3000000,
+    "eligible": 72,
+    "scored": 47,
+    "unique": 72,
+    "top": "Ronaldo"
+  },
+  {
+    "name": "Boca",
+    "role": "Centre-Back",
+    "budget": 300000,
+    "eligible": 104,
+    "scored": 88,
+    "unique": 104,
+    "top": "Yonatthan Rak"
+  },
+  {
+    "name": "Boca",
+    "role": "Centre-Back",
+    "budget": 3000000,
+    "eligible": 301,
+    "scored": 262,
+    "unique": 300,
+    "top": "Luis Romo"
+  },
+  {
+    "name": "Boca",
+    "role": "Central Midfield",
+    "budget": 300000,
+    "eligible": 32,
+    "scored": 27,
+    "unique": 32,
+    "top": "Alejandro Cabrera"
+  },
+  {
+    "name": "Boca",
+    "role": "Central Midfield",
+    "budget": 3000000,
+    "eligible": 119,
+    "scored": 97,
+    "unique": 119,
+    "top": "Alejandro Cabrera"
+  }
+]
