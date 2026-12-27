@@ -1,0 +1,16 @@
+import fs from'node:fs';import path from'node:path';import assert from'node:assert/strict';import {pathToFileURL}from'node:url';
+const D=path.resolve(process.argv[2]),read=f=>JSON.parse(fs.readFileSync(path.join(D,f),'utf8')),imp=f=>import(pathToFileURL(D+'/'+f));
+const {resolveCandidate}=await imp('fotmob-ranking-v126.mjs'),{presentationRecord}=await imp('presentation-record-v131.mjs'),{coherentDisplayRecord}=await imp('current-observations.mjs'),{career2026}=await imp('career-series-v131.mjs');
+const idx=read('fotmob-ranking-index-v115.json'),m=read('score-identity-manifest-v129.json'),newRows=[];for(const f of m.chunks){const x=read(f);Object.assign(idx.candidates,x.candidates);newRows.push(...x.players)}
+const rows=[...['current-players-2026.json','current-latam-tactical-2026.json','fotmob-latam-candidates-v115.json'].flatMap(f=>read(f).players),...newRows];
+const z=read('technical-counts-manifest-v131.json'),art={version:z.version,sourceManifest:z.sourceManifest,patches:{}};for(const f of z.files){const x=read(f);assert.equal(x.version,z.version);for(const [k,v]of Object.entries(x.patches)){assert(!art.patches[k]);art.patches[k]=v}}
+const policy=read('annual-display-v131.json');assert.equal(Object.keys(art.patches).length,716);let direct=0,safe=0,only=0,missingBefore=0,missingAfter=0,g0=0,a0=0,g1=0,a1=0,negative=0;for(const [key,c]of Object.entries(idx.candidates)){
+ const [lg,id,club]=key.split('|');const r=rows.find(r=>r.league===lg&&String(r.id)===id&&r.clubIds?.includes(club)&&resolveCandidate(idx,r)?.player===c.player);assert(r,key);const old=structuredClone(r),before=coherentDisplayRecord(r),d=presentationRecord(r,c,art,policy);assert.deepEqual(r,old);assert.equal(d.id,r.id);assert.equal(d.value,r.value);
+ if(!Number.isFinite(before.goals)||!Number.isFinite(before.assists))missingBefore++;if(!Number.isFinite(d.goals)||!Number.isFinite(d.assists))missingAfter++;g0+=Number(Number.isFinite(before.goals));a0+=Number(Number.isFinite(before.assists));g1+=Number(Number.isFinite(d.goals));a1+=Number(Number.isFinite(d.assists));
+ if(!art.patches[key])continue;const p=art.patches[key];if(p.mode==='fillExactFotMob'){direct++;assert(d.minutes===r.minutes&&d.games===r.games);for(const f of ['goals','assists'])if(r[f]!=null)assert.equal(d[f],r[f]);else if(p[f]!=null)assert.equal(d[f],p[f]);}
+ else if(policy.classifications[key]?.mode==='annualFotMobDisplay'){safe++;assert.equal(d.displayScope,'FotMob · 2026');assert.equal(d.starts,null);for(const f of ['games','minutes','goals','assists'])assert.equal(d[f],p[f]);assert.equal(d.cbfPrimary.minutes,r.minutes);assert.equal(career2026([], [d])[0].scope,'FotMob · 2026');}
+ else{only++;for(const f of ['games','minutes','goals','assists','starts'])assert.equal(d[f],before[f]);assert(d.fotmobAlternate);}
+ const wrong={...r,clubIds:['wrong-club']};assert.deepEqual(presentationRecord(wrong,c,art,policy),coherentDisplayRecord(wrong));negative++;
+ if(r.id==='612479'&&r.league==='BRA1'){assert.equal(r.minutes,1767);assert.deepEqual([d.games,d.minutes,d.goals,d.assists],[28,1769,5,3])}
+}
+assert.deepEqual([direct,safe,only],[556,126,34]);console.log(JSON.stringify({passed:true,direct,safe,profileOnly:only,missingBefore,missingAfter,goalsBefore:g0,goalsVisible:g1,assistsBefore:a0,assistsVisible:a1,negative}));

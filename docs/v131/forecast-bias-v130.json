@@ -1,0 +1,151 @@
+{
+  "warning": "Distribution of forecasts vs their actual anchor, not realized future market evaluation and not proof of undervaluation.",
+  "all": {
+    "n": 2864,
+    "above": 682,
+    "equal": 51,
+    "below": 2131,
+    "abovePct": 23.812849162011172,
+    "medianRatio": 0.9483333333333334
+  },
+  "under300": {
+    "n": 920,
+    "above": 298,
+    "equal": 9,
+    "below": 613,
+    "abovePct": 32.391304347826086,
+    "medianRatio": 0.93
+  },
+  "byLeague": {
+    "BRA2": {
+      "n": 452,
+      "above": 114,
+      "equal": 23,
+      "below": 315,
+      "abovePct": 25.221238938053098,
+      "medianRatio": 0.955
+    },
+    "BRA1": {
+      "n": 641,
+      "above": 136,
+      "equal": 16,
+      "below": 489,
+      "abovePct": 21.21684867394696,
+      "medianRatio": 0.9532857142857143
+    },
+    "ARG": {
+      "n": 384,
+      "above": 90,
+      "equal": 0,
+      "below": 294,
+      "abovePct": 23.4375,
+      "medianRatio": 0.9533333333333334
+    },
+    "CLPD": {
+      "n": 171,
+      "above": 48,
+      "equal": 0,
+      "below": 123,
+      "abovePct": 28.07017543859649,
+      "medianRatio": 0.95
+    },
+    "PER1": {
+      "n": 165,
+      "above": 33,
+      "equal": 3,
+      "below": 129,
+      "abovePct": 20,
+      "medianRatio": 0.9261538461538461
+    },
+    "COL1": {
+      "n": 240,
+      "above": 42,
+      "equal": 4,
+      "below": 194,
+      "abovePct": 17.5,
+      "medianRatio": 0.9433333333333334
+    },
+    "ECU1": {
+      "n": 150,
+      "above": 27,
+      "equal": 1,
+      "below": 122,
+      "abovePct": 18,
+      "medianRatio": 0.932
+    },
+    "MEX1": {
+      "n": 255,
+      "above": 28,
+      "equal": 2,
+      "below": 225,
+      "abovePct": 10.980392156862745,
+      "medianRatio": 0.9346666666666666
+    },
+    "BOL1": {
+      "n": 109,
+      "above": 33,
+      "equal": 0,
+      "below": 76,
+      "abovePct": 30.275229357798164,
+      "medianRatio": 0.91
+    },
+    "BRA3": {
+      "n": 2,
+      "above": 0,
+      "equal": 0,
+      "below": 2,
+      "abovePct": 0,
+      "medianRatio": 0.94
+    },
+    "URU1": {
+      "n": 295,
+      "above": 131,
+      "equal": 2,
+      "below": 162,
+      "abovePct": 44.40677966101695,
+      "medianRatio": 0.98
+    }
+  },
+  "byMethod": {
+    "V91-H1-exploratory": {
+      "n": 713,
+      "above": 169,
+      "equal": 5,
+      "below": 539,
+      "abovePct": 23.70266479663394,
+      "medianRatio": 0.9535
+    },
+    "V122-H1-market-only-exploratory": {
+      "n": 984,
+      "above": 202,
+      "equal": 10,
+      "below": 772,
+      "abovePct": 20.528455284552845,
+      "medianRatio": 0.9382857142857143
+    },
+    "H1-2027-reduced-market-age-partial-pooling": {
+      "n": 964,
+      "above": 278,
+      "equal": 6,
+      "below": 680,
+      "abovePct": 28.83817427385892,
+      "medianRatio": 0.9528571428571428
+    },
+    "V98-H1-market-transfer-exploratory": {
+      "n": 94,
+      "above": 0,
+      "equal": 30,
+      "below": 64,
+      "abovePct": 0,
+      "medianRatio": 0.96
+    },
+    "H1-2027-held-out-BOL-regional": {
+      "n": 109,
+      "above": 33,
+      "equal": 0,
+      "below": 76,
+      "abovePct": 30.275229357798164,
+      "medianRatio": 0.91
+    }
+  }
+}

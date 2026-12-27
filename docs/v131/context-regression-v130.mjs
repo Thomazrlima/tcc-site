@@ -1,0 +1,16 @@
+import fs from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';import assert from 'node:assert/strict';
+const D=path.resolve(process.argv[2]);const read=f=>JSON.parse(fs.readFileSync(path.join(D,f),'utf8')),imp=f=>import(pathToFileURL(path.join(D,f)));
+const {rankFotmobV105,resolveCandidate}=await imp('fotmob-ranking-v126.mjs'),{filterByMarketYear}=await imp('market-period.mjs'),{marketPatchIndex,applyMarketPatch}=await imp('current-market-patch-v123.mjs'),{marketRelinkIndex,applyMarketRelink}=await imp('market-identity-v129.mjs'),{marketProfileIndex,applyVerifiedMarketProfile}=await imp('market-profile-v130.mjs');
+const index=read('fotmob-ranking-index-v115.json'),m=read('score-identity-manifest-v129.json'),newRows=[];for(const file of m.chunks){const r=read(file);Object.assign(index.candidates,r.candidates);newRows.push(...r.players)}
+const market=read('current-market-index.json').players,h=read('market-asof-history.json'),s=read('market-asof-update-v99.json');Object.assign(h.players,s.players||{});h.aliases={...(h.aliases||{}),...(s.aliases||{})};const hist={...h.players};for(const[sourceId,tmId]of Object.entries(h.aliases||{}))if(hist[tmId]&&sourceId.includes(':')&&!hist[sourceId])hist[sourceId]=hist[tmId];
+const pp=marketPatchIndex(read('current-market-patch-v123.json')),pr=marketRelinkIndex(read('market-identity-v129.json')),pm=marketProfileIndex(read('profile-finance-patches-v130.json'));
+const files=['current-players-2026.json','current-latam-tactical-2026.json','fotmob-latam-candidates-v115.json'];const rows=[...files.flatMap(f=>read(f).players),...newRows].map(r=>applyMarketPatch(r,pp,market,hist)).map(r=>applyMarketRelink(r,pr,market,hist)).map(r=>applyVerifiedMarketProfile(r,pm,market,hist));
+for(const r of rows)if(r.marketReference&&Number.isFinite(r.marketReference.value)){const p=market[r.id];if(!p||p.date<r.marketReference.date)market[r.id]=r.marketReference;}
+const clubs=[{clubId:'8718',league:'BRA2',name:'Sport'},{clubId:'614',league:'BRA1',name:'Flamengo'},{clubId:'189',league:'ARG',name:'Boca'}];
+const out=[];for(const role of ['Centre-Forward','Left Winger','Defensive Midfield','Centre-Back','Goalkeeper'])for(const budget of [300000,1000000,3000000]){
+ const pool=filterByMarketYear(rows.filter(r=>r.minutes>=600&&Number.isFinite(r.age)&&r.age>=18&&r.age<=35&&resolveCandidate(index,r)),2026,budget,market,hist);
+ const result=clubs.map(c=>{const r=rankFotmobV105(index,pool,{destination:c,mode:'club',role});const top=r.ranked.slice(0,10).map(x=>({id:x.id,name:x.name,score:x.fotmobScore.score,market:x.marketReference.value}));assert(top.every(x=>x.market<=budget));return {club:c.name,scored:r.scoredCount,top}});
+ const keys=result.map(t=>t.top.map(x=>x.id));if(result.every(r=>r.scored>=3)){assert(result.some((r,i)=>i>0&&JSON.stringify(keys[i])!==JSON.stringify(keys[0])),'identical ranking '+role+' '+budget);}
+ out.push({role,budget,pool:pool.length,result,identicalOrder:keys.every(x=>JSON.stringify(x)===JSON.stringify(keys[0]))});
+}
+console.log(JSON.stringify({method:'same source-eligible priced pool, actual role/context engine, budgets/ages same, no position or club-specific pool exclusion (isolates club effect); not proof of successful transfer',scenarios:out},null,2));

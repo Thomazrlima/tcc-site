@@ -1,0 +1,3095 @@
+{
+  "method": "same source-eligible priced pool, actual role/context engine, budgets/ages same, no position or club-specific pool exclusion (isolates club effect); not proof of successful transfer",
+  "scenarios": [
+    {
+      "role": "Centre-Forward",
+      "budget": 300000,
+      "pool": 453,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 36,
+          "top": [
+            {
+              "id": "146020",
+              "name": "Vinícius",
+              "score": 69.83529612561871,
+              "market": 200000
+            },
+            {
+              "id": "1273512",
+              "name": "Vinicius Peixoto",
+              "score": 67.32063918757467,
+              "market": 250000
+            },
+            {
+              "id": "422698",
+              "name": "Cristian Tarragona",
+              "score": 65.80401945724526,
+              "market": 200000
+            },
+            {
+              "id": "690718",
+              "name": "Bruno Sepúlveda",
+              "score": 60.2936507936508,
+              "market": 225000
+            },
+            {
+              "id": "671539",
+              "name": "Benjamín Borasi",
+              "score": 57.80677163338454,
+              "market": 250000
+            },
+            {
+              "id": "184672",
+              "name": "Guido Carrillo",
+              "score": 56.584876168916914,
+              "market": 300000
+            },
+            {
+              "id": "131840",
+              "name": "Leandro Fernández",
+              "score": 54.04672299027138,
+              "market": 300000
+            },
+            {
+              "id": "1092857",
+              "name": "Jean Carlos",
+              "score": 49.6613116572794,
+              "market": 100000
+            },
+            {
+              "id": "691861",
+              "name": "Fábio Lima",
+              "score": 49.589691073562044,
+              "market": 300000
+            },
+            {
+              "id": "233007",
+              "name": "Andrés Rentería",
+              "score": 49.183986958838844,
+              "market": 250000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 36,
+          "top": [
+            {
+              "id": "422698",
+              "name": "Cristian Tarragona",
+              "score": 62.34630829928139,
+              "market": 200000
+            },
+            {
+              "id": "184672",
+              "name": "Guido Carrillo",
+              "score": 61.50781526169942,
+              "market": 300000
+            },
+            {
+              "id": "146020",
+              "name": "Vinícius",
+              "score": 60.136663335403405,
+              "market": 200000
+            },
+            {
+              "id": "690718",
+              "name": "Bruno Sepúlveda",
+              "score": 58.96695199849702,
+              "market": 225000
+            },
+            {
+              "id": "1273512",
+              "name": "Vinicius Peixoto",
+              "score": 58.002772211176,
+              "market": 250000
+            },
+            {
+              "id": "131840",
+              "name": "Leandro Fernández",
+              "score": 54.83517683528252,
+              "market": 300000
+            },
+            {
+              "id": "671539",
+              "name": "Benjamín Borasi",
+              "score": 50.188868927402815,
+              "market": 250000
+            },
+            {
+              "id": "233007",
+              "name": "Andrés Rentería",
+              "score": 46.330482970511966,
+              "market": 250000
+            },
+            {
+              "id": "1092857",
+              "name": "Jean Carlos",
+              "score": 46.02479399224503,
+              "market": 100000
+            },
+            {
+              "id": "1007783",
+              "name": "Néider Ospina",
+              "score": 45.77238190612303,
+              "market": 300000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 36,
+          "top": [
+            {
+              "id": "422698",
+              "name": "Cristian Tarragona",
+              "score": 65.62159838391933,
+              "market": 200000
+            },
+            {
+              "id": "690718",
+              "name": "Bruno Sepúlveda",
+              "score": 62.88406958496111,
+              "market": 225000
+            },
+            {
+              "id": "146020",
+              "name": "Vinícius",
+              "score": 60.379008222851766,
+              "market": 200000
+            },
+            {
+              "id": "1273512",
+              "name": "Vinicius Peixoto",
+              "score": 59.469200124891245,
+              "market": 250000
+            },
+            {
+              "id": "184672",
+              "name": "Guido Carrillo",
+              "score": 58.975301872832944,
+              "market": 300000
+            },
+            {
+              "id": "131840",
+              "name": "Leandro Fernández",
+              "score": 54.244382116264326,
+              "market": 300000
+            },
+            {
+              "id": "671539",
+              "name": "Benjamín Borasi",
+              "score": 50.368268842804156,
+              "market": 250000
+            },
+            {
+              "id": "233007",
+              "name": "Andrés Rentería",
+              "score": 49.69868783784095,
+              "market": 250000
+            },
+            {
+              "id": "1007783",
+              "name": "Néider Ospina",
+              "score": 46.871420819788504,
+              "market": 300000
+            },
+            {
+              "id": "1092857",
+              "name": "Jean Carlos",
+              "score": 43.70513122374651,
+              "market": 100000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Centre-Forward",
+      "budget": 1000000,
+      "pool": 1178,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 120,
+          "top": [
+            {
+              "id": "480422",
+              "name": "Guillermo Paiva",
+              "score": 76.47742353469806,
+              "market": 700000
+            },
+            {
+              "id": "697056",
+              "name": "Valentin Depietri",
+              "score": 73.97183819764464,
+              "market": 500000
+            },
+            {
+              "id": "161188",
+              "name": "Robson",
+              "score": 73.93908943505718,
+              "market": 400000
+            },
+            {
+              "id": "146020",
+              "name": "Vinícius",
+              "score": 69.83529612561871,
+              "market": 200000
+            },
+            {
+              "id": "119342",
+              "name": "Edwin Cardona",
+              "score": 69.50123175230155,
+              "market": 450000
+            },
+            {
+              "id": "119228",
+              "name": "Luis Muriel",
+              "score": 68.17116785270176,
+              "market": 700000
+            },
+            {
+              "id": "1273512",
+              "name": "Vinicius Peixoto",
+              "score": 67.32063918757467,
+              "market": 250000
+            },
+            {
+              "id": "569222",
+              "name": "Luis Sandoval",
+              "score": 66.90519295275715,
+              "market": 900000
+            },
+            {
+              "id": "642689",
+              "name": "Mikael",
+              "score": 66.7223715651135,
+              "market": 800000
+            },
+            {
+              "id": "422698",
+              "name": "Cristian Tarragona",
+              "score": 65.80401945724526,
+              "market": 200000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 120,
+          "top": [
+            {
+              "id": "697056",
+              "name": "Valentin Depietri",
+              "score": 76.36725024658307,
+              "market": 500000
+            },
+            {
+              "id": "480422",
+              "name": "Guillermo Paiva",
+              "score": 74.60093163187025,
+              "market": 700000
+            },
+            {
+              "id": "119342",
+              "name": "Edwin Cardona",
+              "score": 65.18548985279143,
+              "market": 450000
+            },
+            {
+              "id": "119228",
+              "name": "Luis Muriel",
+              "score": 64.8666953747823,
+              "market": 700000
+            },
+            {
+              "id": "1031525",
+              "name": "Jefry Zapata",
+              "score": 64.85283416358419,
+              "market": 1000000
+            },
+            {
+              "id": "569222",
+              "name": "Luis Sandoval",
+              "score": 63.315738229912235,
+              "market": 900000
+            },
+            {
+              "id": "422698",
+              "name": "Cristian Tarragona",
+              "score": 62.34630829928139,
+              "market": 200000
+            },
+            {
+              "id": "161188",
+              "name": "Robson",
+              "score": 62.14732576971317,
+              "market": 400000
+            },
+            {
+              "id": "184672",
+              "name": "Guido Carrillo",
+              "score": 61.50781526169942,
+              "market": 300000
+            },
+            {
+              "id": "929438",
+              "name": "Franco Fagúndez",
+              "score": 60.45032082157931,
+              "market": 900000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 120,
+          "top": [
+            {
+              "id": "480422",
+              "name": "Guillermo Paiva",
+              "score": 76.10175932668466,
+              "market": 700000
+            },
+            {
+              "id": "697056",
+              "name": "Valentin Depietri",
+              "score": 74.57657183879262,
+              "market": 500000
+            },
+            {
+              "id": "119342",
+              "name": "Edwin Cardona",
+              "score": 68.09167513270579,
+              "market": 450000
+            },
+            {
+              "id": "119228",
+              "name": "Luis Muriel",
+              "score": 66.30311967382676,
+              "market": 700000
+            },
+            {
+              "id": "422698",
+              "name": "Cristian Tarragona",
+              "score": 65.62159838391933,
+              "market": 200000
+            },
+            {
+              "id": "1031525",
+              "name": "Jefry Zapata",
+              "score": 65.18758968992455,
+              "market": 1000000
+            },
+            {
+              "id": "569222",
+              "name": "Luis Sandoval",
+              "score": 64.75216758520318,
+              "market": 900000
+            },
+            {
+              "id": "161188",
+              "name": "Robson",
+              "score": 64.3163448138948,
+              "market": 400000
+            },
+            {
+              "id": "439629",
+              "name": "Nahuel Lautaro Bustos",
+              "score": 62.933779808094364,
+              "market": 1000000
+            },
+            {
+              "id": "690718",
+              "name": "Bruno Sepúlveda",
+              "score": 62.88406958496111,
+              "market": 225000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Centre-Forward",
+      "budget": 3000000,
+      "pool": 1544,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 190,
+          "top": [
+            {
+              "id": "338962",
+              "name": "Alfredo Morelos",
+              "score": 80.58165355235798,
+              "market": 2000000
+            },
+            {
+              "id": "244275",
+              "name": "Gabriel",
+              "score": 80.0504041955655,
+              "market": 3000000
+            },
+            {
+              "id": "480422",
+              "name": "Guillermo Paiva",
+              "score": 76.47742353469806,
+              "market": 700000
+            },
+            {
+              "id": "334586",
+              "name": "Lucas Passerini",
+              "score": 76.01779313876088,
+              "market": 1500000
+            },
+            {
+              "id": "697056",
+              "name": "Valentin Depietri",
+              "score": 73.97183819764464,
+              "market": 500000
+            },
+            {
+              "id": "161188",
+              "name": "Robson",
+              "score": 73.93908943505718,
+              "market": 400000
+            },
+            {
+              "id": "259930",
+              "name": "Gabriel Fernandez",
+              "score": 71.13572171844805,
+              "market": 1500000
+            },
+            {
+              "id": "867461",
+              "name": "Rômulo",
+              "score": 70.15845280764637,
+              "market": 2500000
+            },
+            {
+              "id": "146020",
+              "name": "Vinícius",
+              "score": 69.83529612561871,
+              "market": 200000
+            },
+            {
+              "id": "243298",
+              "name": "Ismael Díaz",
+              "score": 69.51356886840757,
+              "market": 1800000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 190,
+          "top": [
+            {
+              "id": "244275",
+              "name": "Gabriel",
+              "score": 79.70429460164561,
+              "market": 3000000
+            },
+            {
+              "id": "338962",
+              "name": "Alfredo Morelos",
+              "score": 77.78392597939087,
+              "market": 2000000
+            },
+            {
+              "id": "697056",
+              "name": "Valentin Depietri",
+              "score": 76.36725024658307,
+              "market": 500000
+            },
+            {
+              "id": "334586",
+              "name": "Lucas Passerini",
+              "score": 75.41570968954018,
+              "market": 1500000
+            },
+            {
+              "id": "480422",
+              "name": "Guillermo Paiva",
+              "score": 74.60093163187025,
+              "market": 700000
+            },
+            {
+              "id": "550495",
+              "name": "Fernando",
+              "score": 70.93136664659843,
+              "market": 1500000
+            },
+            {
+              "id": "333921",
+              "name": "Nicolás Fernández",
+              "score": 69.61871707590804,
+              "market": 3000000
+            },
+            {
+              "id": "627226",
+              "name": "Reinier",
+              "score": 68.26585390327112,
+              "market": 2000000
+            },
+            {
+              "id": "243298",
+              "name": "Ismael Díaz",
+              "score": 67.04350316126305,
+              "market": 1800000
+            },
+            {
+              "id": "259930",
+              "name": "Gabriel Fernandez",
+              "score": 66.95984925732162,
+              "market": 1500000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 190,
+          "top": [
+            {
+              "id": "244275",
+              "name": "Gabriel",
+              "score": 81.04744226801726,
+              "market": 3000000
+            },
+            {
+              "id": "338962",
+              "name": "Alfredo Morelos",
+              "score": 80.13808101580646,
+              "market": 2000000
+            },
+            {
+              "id": "334586",
+              "name": "Lucas Passerini",
+              "score": 76.80527730475143,
+              "market": 1500000
+            },
+            {
+              "id": "480422",
+              "name": "Guillermo Paiva",
+              "score": 76.10175932668466,
+              "market": 700000
+            },
+            {
+              "id": "697056",
+              "name": "Valentin Depietri",
+              "score": 74.57657183879262,
+              "market": 500000
+            },
+            {
+              "id": "333921",
+              "name": "Nicolás Fernández",
+              "score": 69.98256685488138,
+              "market": 3000000
+            },
+            {
+              "id": "259930",
+              "name": "Gabriel Fernandez",
+              "score": 69.4723739415566,
+              "market": 1500000
+            },
+            {
+              "id": "550495",
+              "name": "Fernando",
+              "score": 69.08917887681787,
+              "market": 1500000
+            },
+            {
+              "id": "627226",
+              "name": "Reinier",
+              "score": 68.24756125817933,
+              "market": 2000000
+            },
+            {
+              "id": "119342",
+              "name": "Edwin Cardona",
+              "score": 68.09167513270579,
+              "market": 450000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Left Winger",
+      "budget": 300000,
+      "pool": 453,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 149,
+          "top": [
+            {
+              "id": "518080",
+              "name": "Júnior Todinho",
+              "score": 72.6163553092508,
+              "market": 200000
+            },
+            {
+              "id": "227404",
+              "name": "Luis Quiñones",
+              "score": 71.26211637141358,
+              "market": 300000
+            },
+            {
+              "id": "139607",
+              "name": "Guilherme",
+              "score": 70.34640824058654,
+              "market": 200000
+            },
+            {
+              "id": "146020",
+              "name": "Vinícius",
+              "score": 69.73968487874767,
+              "market": 200000
+            },
+            {
+              "id": "656406",
+              "name": "Darío Pazmiño",
+              "score": 67.8878772832475,
+              "market": 300000
+            },
+            {
+              "id": "1298505",
+              "name": "Enzo Taborda",
+              "score": 67.7561352232436,
+              "market": 100000
+            },
+            {
+              "id": "532828",
+              "name": "Jean Lucas",
+              "score": 67.34530765456155,
+              "market": 200000
+            },
+            {
+              "id": "1227286",
+              "name": "Jeremías Lázaro",
+              "score": 66.12534708606948,
+              "market": 200000
+            },
+            {
+              "id": "546253",
+              "name": "Dadá Belmonte",
+              "score": 65.70633191972615,
+              "market": 300000
+            },
+            {
+              "id": "325147",
+              "name": "Nahuel Luján",
+              "score": 64.46420676743618,
+              "market": 225000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 149,
+          "top": [
+            {
+              "id": "227404",
+              "name": "Luis Quiñones",
+              "score": 69.59165445331966,
+              "market": 300000
+            },
+            {
+              "id": "656406",
+              "name": "Darío Pazmiño",
+              "score": 65.57276249587082,
+              "market": 300000
+            },
+            {
+              "id": "1298505",
+              "name": "Enzo Taborda",
+              "score": 64.79253706294531,
+              "market": 100000
+            },
+            {
+              "id": "518080",
+              "name": "Júnior Todinho",
+              "score": 63.16377223168672,
+              "market": 200000
+            },
+            {
+              "id": "139607",
+              "name": "Guilherme",
+              "score": 61.001325483267976,
+              "market": 200000
+            },
+            {
+              "id": "325147",
+              "name": "Nahuel Luján",
+              "score": 60.89890680924515,
+              "market": 225000
+            },
+            {
+              "id": "1227286",
+              "name": "Jeremías Lázaro",
+              "score": 60.71108371216006,
+              "market": 200000
+            },
+            {
+              "id": "146020",
+              "name": "Vinícius",
+              "score": 60.26612709517394,
+              "market": 200000
+            },
+            {
+              "id": "1173444",
+              "name": "Jeremías Lucco",
+              "score": 59.532568208527344,
+              "market": 150000
+            },
+            {
+              "id": "212310",
+              "name": "Ayrton Preciado",
+              "score": 59.38793072746259,
+              "market": 250000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 149,
+          "top": [
+            {
+              "id": "227404",
+              "name": "Luis Quiñones",
+              "score": 69.5293505816172,
+              "market": 300000
+            },
+            {
+              "id": "1298505",
+              "name": "Enzo Taborda",
+              "score": 65.24559314426806,
+              "market": 100000
+            },
+            {
+              "id": "1227286",
+              "name": "Jeremías Lázaro",
+              "score": 64.16417782825579,
+              "market": 200000
+            },
+            {
+              "id": "518080",
+              "name": "Júnior Todinho",
+              "score": 64.1301599317507,
+              "market": 200000
+            },
+            {
+              "id": "656406",
+              "name": "Darío Pazmiño",
+              "score": 64.00646046038027,
+              "market": 300000
+            },
+            {
+              "id": "139607",
+              "name": "Guilherme",
+              "score": 63.29713111703536,
+              "market": 200000
+            },
+            {
+              "id": "146020",
+              "name": "Vinícius",
+              "score": 62.32822205265971,
+              "market": 200000
+            },
+            {
+              "id": "1173444",
+              "name": "Jeremías Lucco",
+              "score": 60.821911353796374,
+              "market": 150000
+            },
+            {
+              "id": "212310",
+              "name": "Ayrton Preciado",
+              "score": 59.02268489554399,
+              "market": 250000
+            },
+            {
+              "id": "253846",
+              "name": "Andrés Ricaurte",
+              "score": 58.65513720241986,
+              "market": 150000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Left Winger",
+      "budget": 1000000,
+      "pool": 1178,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 425,
+          "top": [
+            {
+              "id": "520467",
+              "name": "Juan Alano",
+              "score": 80.90770432292175,
+              "market": 900000
+            },
+            {
+              "id": "638305",
+              "name": "Thiaguinho",
+              "score": 77.3165193852096,
+              "market": 800000
+            },
+            {
+              "id": "141813",
+              "name": "Claudio Aquino",
+              "score": 74.13184666790693,
+              "market": 500000
+            },
+            {
+              "id": "718307",
+              "name": "Matías Segovia",
+              "score": 73.16975469338095,
+              "market": 700000
+            },
+            {
+              "id": "518080",
+              "name": "Júnior Todinho",
+              "score": 72.6163553092508,
+              "market": 200000
+            },
+            {
+              "id": "135853",
+              "name": "Manuel Lanzini",
+              "score": 72.51633238240127,
+              "market": 900000
+            },
+            {
+              "id": "733083",
+              "name": "Nicolás Quagliata",
+              "score": 72.0261341975416,
+              "market": 700000
+            },
+            {
+              "id": "871077",
+              "name": "Léider Berdugo",
+              "score": 71.57412893208475,
+              "market": 1000000
+            },
+            {
+              "id": "227404",
+              "name": "Luis Quiñones",
+              "score": 71.26211637141358,
+              "market": 300000
+            },
+            {
+              "id": "644210",
+              "name": "Bruno José",
+              "score": 71.18377849997943,
+              "market": 400000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 425,
+          "top": [
+            {
+              "id": "135853",
+              "name": "Manuel Lanzini",
+              "score": 74.02796764387315,
+              "market": 900000
+            },
+            {
+              "id": "141813",
+              "name": "Claudio Aquino",
+              "score": 71.84198874684017,
+              "market": 500000
+            },
+            {
+              "id": "227404",
+              "name": "Luis Quiñones",
+              "score": 69.59165445331966,
+              "market": 300000
+            },
+            {
+              "id": "520467",
+              "name": "Juan Alano",
+              "score": 68.69908531906279,
+              "market": 900000
+            },
+            {
+              "id": "871077",
+              "name": "Léider Berdugo",
+              "score": 68.66190719249232,
+              "market": 1000000
+            },
+            {
+              "id": "282476",
+              "name": "Maximiliano Meza",
+              "score": 67.71296528262864,
+              "market": 700000
+            },
+            {
+              "id": "733083",
+              "name": "Nicolás Quagliata",
+              "score": 67.30665856259023,
+              "market": 700000
+            },
+            {
+              "id": "439626",
+              "name": "Emanuel Reynoso",
+              "score": 67.05550537138527,
+              "market": 900000
+            },
+            {
+              "id": "638305",
+              "name": "Thiaguinho",
+              "score": 66.28706902739904,
+              "market": 800000
+            },
+            {
+              "id": "656406",
+              "name": "Darío Pazmiño",
+              "score": 65.57276249587082,
+              "market": 300000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 425,
+          "top": [
+            {
+              "id": "135853",
+              "name": "Manuel Lanzini",
+              "score": 75.11858262144857,
+              "market": 900000
+            },
+            {
+              "id": "282476",
+              "name": "Maximiliano Meza",
+              "score": 70.76534518836377,
+              "market": 700000
+            },
+            {
+              "id": "871077",
+              "name": "Léider Berdugo",
+              "score": 69.86582802652836,
+              "market": 1000000
+            },
+            {
+              "id": "227404",
+              "name": "Luis Quiñones",
+              "score": 69.5293505816172,
+              "market": 300000
+            },
+            {
+              "id": "141813",
+              "name": "Claudio Aquino",
+              "score": 69.3242153863861,
+              "market": 500000
+            },
+            {
+              "id": "569222",
+              "name": "Luis Sandoval",
+              "score": 68.82711973723502,
+              "market": 900000
+            },
+            {
+              "id": "520467",
+              "name": "Juan Alano",
+              "score": 68.71190212833096,
+              "market": 900000
+            },
+            {
+              "id": "638305",
+              "name": "Thiaguinho",
+              "score": 67.11488892548984,
+              "market": 800000
+            },
+            {
+              "id": "697056",
+              "name": "Valentin Depietri",
+              "score": 65.99097822320938,
+              "market": 500000
+            },
+            {
+              "id": "119342",
+              "name": "Edwin Cardona",
+              "score": 65.5406717077862,
+              "market": 450000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Left Winger",
+      "budget": 3000000,
+      "pool": 1544,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 562,
+          "top": [
+            {
+              "id": "520467",
+              "name": "Juan Alano",
+              "score": 80.90770432292175,
+              "market": 900000
+            },
+            {
+              "id": "638305",
+              "name": "Thiaguinho",
+              "score": 77.3165193852096,
+              "market": 800000
+            },
+            {
+              "id": "711338",
+              "name": "Jhonata Robert",
+              "score": 74.34539654586261,
+              "market": 2000000
+            },
+            {
+              "id": "141813",
+              "name": "Claudio Aquino",
+              "score": 74.13184666790693,
+              "market": 500000
+            },
+            {
+              "id": "718307",
+              "name": "Matías Segovia",
+              "score": 73.16975469338095,
+              "market": 700000
+            },
+            {
+              "id": "993722",
+              "name": "Andres Montaño",
+              "score": 73.03408687923252,
+              "market": 1500000
+            },
+            {
+              "id": "518080",
+              "name": "Júnior Todinho",
+              "score": 72.6163553092508,
+              "market": 200000
+            },
+            {
+              "id": "135853",
+              "name": "Manuel Lanzini",
+              "score": 72.51633238240127,
+              "market": 900000
+            },
+            {
+              "id": "733083",
+              "name": "Nicolás Quagliata",
+              "score": 72.0261341975416,
+              "market": 700000
+            },
+            {
+              "id": "1053759",
+              "name": "Johan Martínez",
+              "score": 71.96832886188321,
+              "market": 1400000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 562,
+          "top": [
+            {
+              "id": "135853",
+              "name": "Manuel Lanzini",
+              "score": 74.02796764387315,
+              "market": 900000
+            },
+            {
+              "id": "159372",
+              "name": "Felipe Anderson",
+              "score": 73.32210519295512,
+              "market": 1500000
+            },
+            {
+              "id": "141813",
+              "name": "Claudio Aquino",
+              "score": 71.84198874684017,
+              "market": 500000
+            },
+            {
+              "id": "230030",
+              "name": "Lucas Zelarayán",
+              "score": 69.67538774147418,
+              "market": 2800000
+            },
+            {
+              "id": "227404",
+              "name": "Luis Quiñones",
+              "score": 69.59165445331966,
+              "market": 300000
+            },
+            {
+              "id": "espn:110987",
+              "name": "Fran Villalba",
+              "score": 68.8082428819005,
+              "market": 1500000
+            },
+            {
+              "id": "520467",
+              "name": "Juan Alano",
+              "score": 68.69908531906279,
+              "market": 900000
+            },
+            {
+              "id": "871077",
+              "name": "Léider Berdugo",
+              "score": 68.66190719249232,
+              "market": 1000000
+            },
+            {
+              "id": "1053759",
+              "name": "Johan Martínez",
+              "score": 68.57648372266799,
+              "market": 1400000
+            },
+            {
+              "id": "993722",
+              "name": "Andres Montaño",
+              "score": 68.10991515564724,
+              "market": 1500000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 562,
+          "top": [
+            {
+              "id": "135853",
+              "name": "Manuel Lanzini",
+              "score": 75.11858262144857,
+              "market": 900000
+            },
+            {
+              "id": "159372",
+              "name": "Felipe Anderson",
+              "score": 72.48540656478193,
+              "market": 1500000
+            },
+            {
+              "id": "993722",
+              "name": "Andres Montaño",
+              "score": 71.93722842710929,
+              "market": 1500000
+            },
+            {
+              "id": "282476",
+              "name": "Maximiliano Meza",
+              "score": 70.76534518836377,
+              "market": 700000
+            },
+            {
+              "id": "230030",
+              "name": "Lucas Zelarayán",
+              "score": 70.0227852940382,
+              "market": 2800000
+            },
+            {
+              "id": "871077",
+              "name": "Léider Berdugo",
+              "score": 69.86582802652836,
+              "market": 1000000
+            },
+            {
+              "id": "227404",
+              "name": "Luis Quiñones",
+              "score": 69.5293505816172,
+              "market": 300000
+            },
+            {
+              "id": "espn:110987",
+              "name": "Fran Villalba",
+              "score": 69.34189439379311,
+              "market": 1500000
+            },
+            {
+              "id": "141813",
+              "name": "Claudio Aquino",
+              "score": 69.3242153863861,
+              "market": 500000
+            },
+            {
+              "id": "569222",
+              "name": "Luis Sandoval",
+              "score": 68.82711973723502,
+              "market": 900000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Defensive Midfield",
+      "budget": 300000,
+      "pool": 453,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 101,
+          "top": [
+            {
+              "id": "671895",
+              "name": "Alejandro Cabrera",
+              "score": 90.32163085498517,
+              "market": 250000
+            },
+            {
+              "id": "657053",
+              "name": "Jhair Castillo",
+              "score": 77.18869111937019,
+              "market": 300000
+            },
+            {
+              "id": "1033501",
+              "name": "Calebe Costa",
+              "score": 76.39487053200901,
+              "market": 300000
+            },
+            {
+              "id": "656911",
+              "name": "Luis Pérez",
+              "score": 76.25480735612895,
+              "market": 300000
+            },
+            {
+              "id": "524404",
+              "name": "Wenderson",
+              "score": 73.61087549365658,
+              "market": 300000
+            },
+            {
+              "id": "434192",
+              "name": "David Dioses",
+              "score": 72.77483093090393,
+              "market": 225000
+            },
+            {
+              "id": "193929",
+              "name": "Dixon Arroyo",
+              "score": 71.49702675280307,
+              "market": 150000
+            },
+            {
+              "id": "147263",
+              "name": "Fernando Gaibor",
+              "score": 71.26214950003495,
+              "market": 250000
+            },
+            {
+              "id": "902135",
+              "name": "Cristiano",
+              "score": 70.0369387364216,
+              "market": 200000
+            },
+            {
+              "id": "965449",
+              "name": "Jorge Palomino",
+              "score": 69.10116175692009,
+              "market": 200000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 101,
+          "top": [
+            {
+              "id": "671895",
+              "name": "Alejandro Cabrera",
+              "score": 89.17210114018626,
+              "market": 250000
+            },
+            {
+              "id": "657053",
+              "name": "Jhair Castillo",
+              "score": 74.0478930763957,
+              "market": 300000
+            },
+            {
+              "id": "193929",
+              "name": "Dixon Arroyo",
+              "score": 72.89619846067959,
+              "market": 150000
+            },
+            {
+              "id": "656911",
+              "name": "Luis Pérez",
+              "score": 71.62224629296566,
+              "market": 300000
+            },
+            {
+              "id": "434192",
+              "name": "David Dioses",
+              "score": 69.53806072347108,
+              "market": 225000
+            },
+            {
+              "id": "147263",
+              "name": "Fernando Gaibor",
+              "score": 68.46158983950271,
+              "market": 250000
+            },
+            {
+              "id": "1033501",
+              "name": "Calebe Costa",
+              "score": 67.55832593020382,
+              "market": 300000
+            },
+            {
+              "id": "587550",
+              "name": "Rafael Bustamante",
+              "score": 67.30145164508875,
+              "market": 200000
+            },
+            {
+              "id": "524404",
+              "name": "Wenderson",
+              "score": 64.56795513224746,
+              "market": 300000
+            },
+            {
+              "id": "174580",
+              "name": "Jack Durán",
+              "score": 64.5348232987544,
+              "market": 100000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 101,
+          "top": [
+            {
+              "id": "671895",
+              "name": "Alejandro Cabrera",
+              "score": 90.71007678725412,
+              "market": 250000
+            },
+            {
+              "id": "657053",
+              "name": "Jhair Castillo",
+              "score": 76.28459061946641,
+              "market": 300000
+            },
+            {
+              "id": "193929",
+              "name": "Dixon Arroyo",
+              "score": 76.11160093752756,
+              "market": 150000
+            },
+            {
+              "id": "656911",
+              "name": "Luis Pérez",
+              "score": 74.04566462125241,
+              "market": 300000
+            },
+            {
+              "id": "434192",
+              "name": "David Dioses",
+              "score": 70.974999065157,
+              "market": 225000
+            },
+            {
+              "id": "147263",
+              "name": "Fernando Gaibor",
+              "score": 70.75856663660981,
+              "market": 250000
+            },
+            {
+              "id": "1033501",
+              "name": "Calebe Costa",
+              "score": 69.83226729121553,
+              "market": 300000
+            },
+            {
+              "id": "587550",
+              "name": "Rafael Bustamante",
+              "score": 68.48955822624083,
+              "market": 200000
+            },
+            {
+              "id": "174580",
+              "name": "Jack Durán",
+              "score": 67.85257641398252,
+              "market": 100000
+            },
+            {
+              "id": "180019",
+              "name": "Claudio Sepúlveda",
+              "score": 66.92039187099475,
+              "market": 175000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Defensive Midfield",
+      "budget": 1000000,
+      "pool": 1178,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 276,
+          "top": [
+            {
+              "id": "671895",
+              "name": "Alejandro Cabrera",
+              "score": 90.32163085498517,
+              "market": 250000
+            },
+            {
+              "id": "723699",
+              "name": "Mateo Maccari",
+              "score": 80.12792026817021,
+              "market": 350000
+            },
+            {
+              "id": "espn:315958",
+              "name": "Germán Díaz",
+              "score": 79.88012826275884,
+              "market": 325000
+            },
+            {
+              "id": "1531997",
+              "name": "Lucas Barrera",
+              "score": 79.28498813961369,
+              "market": 400000
+            },
+            {
+              "id": "657053",
+              "name": "Jhair Castillo",
+              "score": 77.18869111937019,
+              "market": 300000
+            },
+            {
+              "id": "520629",
+              "name": "Filipe Machado",
+              "score": 77.08749464160306,
+              "market": 1000000
+            },
+            {
+              "id": "1033501",
+              "name": "Calebe Costa",
+              "score": 76.39487053200901,
+              "market": 300000
+            },
+            {
+              "id": "656911",
+              "name": "Luis Pérez",
+              "score": 76.25480735612895,
+              "market": 300000
+            },
+            {
+              "id": "357956",
+              "name": "Federico Fattori",
+              "score": 76.13559741077047,
+              "market": 600000
+            },
+            {
+              "id": "119333",
+              "name": "Gustavo Cuéllar",
+              "score": 75.20464989253952,
+              "market": 700000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 276,
+          "top": [
+            {
+              "id": "671895",
+              "name": "Alejandro Cabrera",
+              "score": 89.17210114018626,
+              "market": 250000
+            },
+            {
+              "id": "723699",
+              "name": "Mateo Maccari",
+              "score": 77.8263636274926,
+              "market": 350000
+            },
+            {
+              "id": "357956",
+              "name": "Federico Fattori",
+              "score": 77.74737499281572,
+              "market": 600000
+            },
+            {
+              "id": "1531997",
+              "name": "Lucas Barrera",
+              "score": 75.33213507026929,
+              "market": 400000
+            },
+            {
+              "id": "espn:315958",
+              "name": "Germán Díaz",
+              "score": 74.54704557034852,
+              "market": 325000
+            },
+            {
+              "id": "657053",
+              "name": "Jhair Castillo",
+              "score": 74.0478930763957,
+              "market": 300000
+            },
+            {
+              "id": "210747",
+              "name": "Willian Arão",
+              "score": 73.83169983169982,
+              "market": 800000
+            },
+            {
+              "id": "454238",
+              "name": "Tomás Alarcón",
+              "score": 73.5488876855489,
+              "market": 700000
+            },
+            {
+              "id": "330682",
+              "name": "Jhegson Méndez",
+              "score": 73.43900852368068,
+              "market": 900000
+            },
+            {
+              "id": "193929",
+              "name": "Dixon Arroyo",
+              "score": 72.89619846067959,
+              "market": 150000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 276,
+          "top": [
+            {
+              "id": "671895",
+              "name": "Alejandro Cabrera",
+              "score": 90.71007678725412,
+              "market": 250000
+            },
+            {
+              "id": "723699",
+              "name": "Mateo Maccari",
+              "score": 80.24117700401801,
+              "market": 350000
+            },
+            {
+              "id": "357956",
+              "name": "Federico Fattori",
+              "score": 78.30460655086983,
+              "market": 600000
+            },
+            {
+              "id": "espn:315958",
+              "name": "Germán Díaz",
+              "score": 76.76656924276936,
+              "market": 325000
+            },
+            {
+              "id": "1531997",
+              "name": "Lucas Barrera",
+              "score": 76.28811051143605,
+              "market": 400000
+            },
+            {
+              "id": "657053",
+              "name": "Jhair Castillo",
+              "score": 76.28459061946641,
+              "market": 300000
+            },
+            {
+              "id": "454238",
+              "name": "Tomás Alarcón",
+              "score": 76.2726641823163,
+              "market": 700000
+            },
+            {
+              "id": "193929",
+              "name": "Dixon Arroyo",
+              "score": 76.11160093752756,
+              "market": 150000
+            },
+            {
+              "id": "330682",
+              "name": "Jhegson Méndez",
+              "score": 75.68018360153343,
+              "market": 900000
+            },
+            {
+              "id": "210747",
+              "name": "Willian Arão",
+              "score": 75.08907412730349,
+              "market": 800000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Defensive Midfield",
+      "budget": 3000000,
+      "pool": 1544,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 360,
+          "top": [
+            {
+              "id": "671895",
+              "name": "Alejandro Cabrera",
+              "score": 90.32163085498517,
+              "market": 250000
+            },
+            {
+              "id": "532938",
+              "name": "Luis Romo",
+              "score": 88.53873854975177,
+              "market": 3000000
+            },
+            {
+              "id": "248346",
+              "name": "Claudio Baeza",
+              "score": 80.36273315212298,
+              "market": 1600000
+            },
+            {
+              "id": "723699",
+              "name": "Mateo Maccari",
+              "score": 80.12792026817021,
+              "market": 350000
+            },
+            {
+              "id": "espn:315958",
+              "name": "Germán Díaz",
+              "score": 79.88012826275884,
+              "market": 325000
+            },
+            {
+              "id": "1531997",
+              "name": "Lucas Barrera",
+              "score": 79.28498813961369,
+              "market": 400000
+            },
+            {
+              "id": "333760",
+              "name": "Jorge Rodríguez",
+              "score": 78.71547444234668,
+              "market": 3000000
+            },
+            {
+              "id": "657053",
+              "name": "Jhair Castillo",
+              "score": 77.18869111937019,
+              "market": 300000
+            },
+            {
+              "id": "520629",
+              "name": "Filipe Machado",
+              "score": 77.08749464160306,
+              "market": 1000000
+            },
+            {
+              "id": "1033501",
+              "name": "Calebe Costa",
+              "score": 76.39487053200901,
+              "market": 300000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 360,
+          "top": [
+            {
+              "id": "671895",
+              "name": "Alejandro Cabrera",
+              "score": 89.17210114018626,
+              "market": 250000
+            },
+            {
+              "id": "532938",
+              "name": "Luis Romo",
+              "score": 86.13607372472619,
+              "market": 3000000
+            },
+            {
+              "id": "248346",
+              "name": "Claudio Baeza",
+              "score": 78.82432026841262,
+              "market": 1600000
+            },
+            {
+              "id": "723699",
+              "name": "Mateo Maccari",
+              "score": 77.8263636274926,
+              "market": 350000
+            },
+            {
+              "id": "357956",
+              "name": "Federico Fattori",
+              "score": 77.74737499281572,
+              "market": 600000
+            },
+            {
+              "id": "323934",
+              "name": "Matheus Pereira",
+              "score": 77.53390753390752,
+              "market": 2500000
+            },
+            {
+              "id": "1531997",
+              "name": "Lucas Barrera",
+              "score": 75.33213507026929,
+              "market": 400000
+            },
+            {
+              "id": "457221",
+              "name": "Lucas Robertone",
+              "score": 74.9588352171939,
+              "market": 2000000
+            },
+            {
+              "id": "744279",
+              "name": "Adrián Sánchez",
+              "score": 74.8741359683609,
+              "market": 3000000
+            },
+            {
+              "id": "espn:315958",
+              "name": "Germán Díaz",
+              "score": 74.54704557034852,
+              "market": 325000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 360,
+          "top": [
+            {
+              "id": "671895",
+              "name": "Alejandro Cabrera",
+              "score": 90.71007678725412,
+              "market": 250000
+            },
+            {
+              "id": "532938",
+              "name": "Luis Romo",
+              "score": 87.97132713170905,
+              "market": 3000000
+            },
+            {
+              "id": "723699",
+              "name": "Mateo Maccari",
+              "score": 80.24117700401801,
+              "market": 350000
+            },
+            {
+              "id": "323934",
+              "name": "Matheus Pereira",
+              "score": 79.87831752419277,
+              "market": 2500000
+            },
+            {
+              "id": "248346",
+              "name": "Claudio Baeza",
+              "score": 79.38787741647451,
+              "market": 1600000
+            },
+            {
+              "id": "357956",
+              "name": "Federico Fattori",
+              "score": 78.30460655086983,
+              "market": 600000
+            },
+            {
+              "id": "espn:315958",
+              "name": "Germán Díaz",
+              "score": 76.76656924276936,
+              "market": 325000
+            },
+            {
+              "id": "385271",
+              "name": "Allan",
+              "score": 76.6648142825205,
+              "market": 2500000
+            },
+            {
+              "id": "1531997",
+              "name": "Lucas Barrera",
+              "score": 76.28811051143605,
+              "market": 400000
+            },
+            {
+              "id": "657053",
+              "name": "Jhair Castillo",
+              "score": 76.28459061946641,
+              "market": 300000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Centre-Back",
+      "budget": 300000,
+      "pool": 453,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 127,
+          "top": [
+            {
+              "id": "873232",
+              "name": "Nicolás Monserrat",
+              "score": 75.15622986728515,
+              "market": 300000
+            },
+            {
+              "id": "725453",
+              "name": "Hector González",
+              "score": 73.13218390804597,
+              "market": 100000
+            },
+            {
+              "id": "656911",
+              "name": "Luis Pérez",
+              "score": 71.36111592444983,
+              "market": 300000
+            },
+            {
+              "id": "187161",
+              "name": "Hansell Riojas",
+              "score": 70.421792872408,
+              "market": 100000
+            },
+            {
+              "id": "1341641",
+              "name": "Jeremy Cusme",
+              "score": 69.49249452390154,
+              "market": 50000
+            },
+            {
+              "id": "227781",
+              "name": "Yonatthan Rak",
+              "score": 68.59715242881072,
+              "market": 200000
+            },
+            {
+              "id": "246548",
+              "name": "Maximiliano Amondarain",
+              "score": 66.81612083405533,
+              "market": 250000
+            },
+            {
+              "id": "258960",
+              "name": "Pablo Pedraza",
+              "score": 66.03776458047814,
+              "market": 200000
+            },
+            {
+              "id": "225479",
+              "name": "Érik Godoy",
+              "score": 65.88641738102275,
+              "market": 300000
+            },
+            {
+              "id": "647304",
+              "name": "Alex Rambal",
+              "score": 64.85076899649764,
+              "market": 200000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 127,
+          "top": [
+            {
+              "id": "227781",
+              "name": "Yonatthan Rak",
+              "score": 70.53467136591027,
+              "market": 200000
+            },
+            {
+              "id": "873232",
+              "name": "Nicolás Monserrat",
+              "score": 70.14144443592595,
+              "market": 300000
+            },
+            {
+              "id": "656911",
+              "name": "Luis Pérez",
+              "score": 69.45876016939458,
+              "market": 300000
+            },
+            {
+              "id": "225479",
+              "name": "Érik Godoy",
+              "score": 69.27991285780682,
+              "market": 300000
+            },
+            {
+              "id": "725453",
+              "name": "Hector González",
+              "score": 66.99638076557623,
+              "market": 100000
+            },
+            {
+              "id": "1341641",
+              "name": "Jeremy Cusme",
+              "score": 66.17292757172291,
+              "market": 50000
+            },
+            {
+              "id": "187161",
+              "name": "Hansell Riojas",
+              "score": 65.62645429751505,
+              "market": 100000
+            },
+            {
+              "id": "1119049",
+              "name": "Gonzalo Escudero",
+              "score": 65.08524601214293,
+              "market": 50000
+            },
+            {
+              "id": "186862",
+              "name": "Enzo Roco",
+              "score": 62.17395303446051,
+              "market": 300000
+            },
+            {
+              "id": "246548",
+              "name": "Maximiliano Amondarain",
+              "score": 61.107599628563186,
+              "market": 250000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 127,
+          "top": [
+            {
+              "id": "227781",
+              "name": "Yonatthan Rak",
+              "score": 73.16929133858267,
+              "market": 200000
+            },
+            {
+              "id": "656911",
+              "name": "Luis Pérez",
+              "score": 72.19345349134757,
+              "market": 300000
+            },
+            {
+              "id": "225479",
+              "name": "Érik Godoy",
+              "score": 71.9676354793886,
+              "market": 300000
+            },
+            {
+              "id": "873232",
+              "name": "Nicolás Monserrat",
+              "score": 71.93036001241404,
+              "market": 300000
+            },
+            {
+              "id": "725453",
+              "name": "Hector González",
+              "score": 69.51081274540508,
+              "market": 100000
+            },
+            {
+              "id": "1341641",
+              "name": "Jeremy Cusme",
+              "score": 68.71618922306128,
+              "market": 50000
+            },
+            {
+              "id": "187161",
+              "name": "Hansell Riojas",
+              "score": 66.48150662201706,
+              "market": 100000
+            },
+            {
+              "id": "186862",
+              "name": "Enzo Roco",
+              "score": 66.27330500519484,
+              "market": 300000
+            },
+            {
+              "id": "1119049",
+              "name": "Gonzalo Escudero",
+              "score": 66.24562554680665,
+              "market": 50000
+            },
+            {
+              "id": "246548",
+              "name": "Maximiliano Amondarain",
+              "score": 63.55687375160962,
+              "market": 250000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Centre-Back",
+      "budget": 1000000,
+      "pool": 1178,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 301,
+          "top": [
+            {
+              "id": "269467",
+              "name": "César Martins",
+              "score": 83.11258674324,
+              "market": 400000
+            },
+            {
+              "id": "338977",
+              "name": "Yordi Vilchez",
+              "score": 79.7587073297522,
+              "market": 375000
+            },
+            {
+              "id": "168259",
+              "name": "Matías Zaldivia",
+              "score": 75.38627043262287,
+              "market": 350000
+            },
+            {
+              "id": "471640",
+              "name": "Nicolás Zalazar",
+              "score": 75.29005320721252,
+              "market": 800000
+            },
+            {
+              "id": "873232",
+              "name": "Nicolás Monserrat",
+              "score": 75.15622986728515,
+              "market": 300000
+            },
+            {
+              "id": "1059722",
+              "name": "Jhair Soto",
+              "score": 73.71050655576734,
+              "market": 550000
+            },
+            {
+              "id": "422700",
+              "name": "Tomás Cardona",
+              "score": 73.28846614022493,
+              "market": 900000
+            },
+            {
+              "id": "725453",
+              "name": "Hector González",
+              "score": 73.13218390804597,
+              "market": 100000
+            },
+            {
+              "id": "546033",
+              "name": "Sabino",
+              "score": 72.80412479061975,
+              "market": 1000000
+            },
+            {
+              "id": "656911",
+              "name": "Luis Pérez",
+              "score": 71.36111592444983,
+              "market": 300000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 301,
+          "top": [
+            {
+              "id": "168259",
+              "name": "Matías Zaldivia",
+              "score": 73.3128654577537,
+              "market": 350000
+            },
+            {
+              "id": "210747",
+              "name": "Willian Arão",
+              "score": 72.80104378818737,
+              "market": 800000
+            },
+            {
+              "id": "522204",
+              "name": "Lucas Carrizo",
+              "score": 72.75325841506455,
+              "market": 800000
+            },
+            {
+              "id": "424289",
+              "name": "Juan Viacava",
+              "score": 72.16566685518455,
+              "market": 500000
+            },
+            {
+              "id": "471640",
+              "name": "Nicolás Zalazar",
+              "score": 72.0907923770973,
+              "market": 800000
+            },
+            {
+              "id": "269467",
+              "name": "César Martins",
+              "score": 71.73513654425386,
+              "market": 400000
+            },
+            {
+              "id": "486120",
+              "name": "Leonel Quiñónez",
+              "score": 70.80875008194417,
+              "market": 450000
+            },
+            {
+              "id": "227781",
+              "name": "Yonatthan Rak",
+              "score": 70.53467136591027,
+              "market": 200000
+            },
+            {
+              "id": "873232",
+              "name": "Nicolás Monserrat",
+              "score": 70.14144443592595,
+              "market": 300000
+            },
+            {
+              "id": "546033",
+              "name": "Sabino",
+              "score": 69.87811863543787,
+              "market": 1000000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 301,
+          "top": [
+            {
+              "id": "522204",
+              "name": "Lucas Carrizo",
+              "score": 75.59383202099737,
+              "market": 800000
+            },
+            {
+              "id": "424289",
+              "name": "Juan Viacava",
+              "score": 75.47621427388675,
+              "market": 500000
+            },
+            {
+              "id": "168259",
+              "name": "Matías Zaldivia",
+              "score": 75.34418433214329,
+              "market": 350000
+            },
+            {
+              "id": "486120",
+              "name": "Leonel Quiñónez",
+              "score": 73.96237688831368,
+              "market": 450000
+            },
+            {
+              "id": "269467",
+              "name": "César Martins",
+              "score": 73.90085906527871,
+              "market": 400000
+            },
+            {
+              "id": "210747",
+              "name": "Willian Arão",
+              "score": 73.25910433070865,
+              "market": 800000
+            },
+            {
+              "id": "471640",
+              "name": "Nicolás Zalazar",
+              "score": 73.17189671144047,
+              "market": 800000
+            },
+            {
+              "id": "227781",
+              "name": "Yonatthan Rak",
+              "score": 73.16929133858267,
+              "market": 200000
+            },
+            {
+              "id": "656911",
+              "name": "Luis Pérez",
+              "score": 72.19345349134757,
+              "market": 300000
+            },
+            {
+              "id": "225479",
+              "name": "Érik Godoy",
+              "score": 71.9676354793886,
+              "market": 300000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Centre-Back",
+      "budget": 3000000,
+      "pool": 1544,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 377,
+          "top": [
+            {
+              "id": "833268",
+              "name": "Alonso Aceves",
+              "score": 83.53586112380081,
+              "market": 2000000
+            },
+            {
+              "id": "269467",
+              "name": "César Martins",
+              "score": 83.11258674324,
+              "market": 400000
+            },
+            {
+              "id": "532938",
+              "name": "Luis Romo",
+              "score": 81.81214041220595,
+              "market": 3000000
+            },
+            {
+              "id": "338977",
+              "name": "Yordi Vilchez",
+              "score": 79.7587073297522,
+              "market": 375000
+            },
+            {
+              "id": "284120",
+              "name": "Gonzalo Piovi",
+              "score": 77.73013618818732,
+              "market": 2000000
+            },
+            {
+              "id": "333760",
+              "name": "Jorge Rodríguez",
+              "score": 75.53073337703007,
+              "market": 3000000
+            },
+            {
+              "id": "168259",
+              "name": "Matías Zaldivia",
+              "score": 75.38627043262287,
+              "market": 350000
+            },
+            {
+              "id": "690737",
+              "name": "John Ontaneda",
+              "score": 75.32619236533546,
+              "market": 1500000
+            },
+            {
+              "id": "471640",
+              "name": "Nicolás Zalazar",
+              "score": 75.29005320721252,
+              "market": 800000
+            },
+            {
+              "id": "873232",
+              "name": "Nicolás Monserrat",
+              "score": 75.15622986728515,
+              "market": 300000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 377,
+          "top": [
+            {
+              "id": "833268",
+              "name": "Alonso Aceves",
+              "score": 82.65594804919674,
+              "market": 2000000
+            },
+            {
+              "id": "532938",
+              "name": "Luis Romo",
+              "score": 81.4818443358812,
+              "market": 3000000
+            },
+            {
+              "id": "284120",
+              "name": "Gonzalo Piovi",
+              "score": 78.01012321907399,
+              "market": 2000000
+            },
+            {
+              "id": "168259",
+              "name": "Matías Zaldivia",
+              "score": 73.3128654577537,
+              "market": 350000
+            },
+            {
+              "id": "210747",
+              "name": "Willian Arão",
+              "score": 72.80104378818737,
+              "market": 800000
+            },
+            {
+              "id": "522204",
+              "name": "Lucas Carrizo",
+              "score": 72.75325841506455,
+              "market": 800000
+            },
+            {
+              "id": "424289",
+              "name": "Juan Viacava",
+              "score": 72.16566685518455,
+              "market": 500000
+            },
+            {
+              "id": "471640",
+              "name": "Nicolás Zalazar",
+              "score": 72.0907923770973,
+              "market": 800000
+            },
+            {
+              "id": "269467",
+              "name": "César Martins",
+              "score": 71.73513654425386,
+              "market": 400000
+            },
+            {
+              "id": "333760",
+              "name": "Jorge Rodríguez",
+              "score": 70.85736284260695,
+              "market": 3000000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 377,
+          "top": [
+            {
+              "id": "833268",
+              "name": "Alonso Aceves",
+              "score": 84.78778609181371,
+              "market": 2000000
+            },
+            {
+              "id": "532938",
+              "name": "Luis Romo",
+              "score": 83.65623146809493,
+              "market": 3000000
+            },
+            {
+              "id": "284120",
+              "name": "Gonzalo Piovi",
+              "score": 80.89641261998959,
+              "market": 2000000
+            },
+            {
+              "id": "522204",
+              "name": "Lucas Carrizo",
+              "score": 75.59383202099737,
+              "market": 800000
+            },
+            {
+              "id": "424289",
+              "name": "Juan Viacava",
+              "score": 75.47621427388675,
+              "market": 500000
+            },
+            {
+              "id": "168259",
+              "name": "Matías Zaldivia",
+              "score": 75.34418433214329,
+              "market": 350000
+            },
+            {
+              "id": "486120",
+              "name": "Leonel Quiñónez",
+              "score": 73.96237688831368,
+              "market": 450000
+            },
+            {
+              "id": "269467",
+              "name": "César Martins",
+              "score": 73.90085906527871,
+              "market": 400000
+            },
+            {
+              "id": "210747",
+              "name": "Willian Arão",
+              "score": 73.25910433070865,
+              "market": 800000
+            },
+            {
+              "id": "471640",
+              "name": "Nicolás Zalazar",
+              "score": 73.17189671144047,
+              "market": 800000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Goalkeeper",
+      "budget": 300000,
+      "pool": 453,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 16,
+          "top": [
+            {
+              "id": "280379",
+              "name": "Luis Cárdenas",
+              "score": 74.90103936311367,
+              "market": 200000
+            },
+            {
+              "id": "512344",
+              "name": "Jandrei",
+              "score": 63.328414237347765,
+              "market": 200000
+            },
+            {
+              "id": "670569",
+              "name": "Federico Abadía",
+              "score": 57.39409799007323,
+              "market": 300000
+            },
+            {
+              "id": "907359",
+              "name": "Diógenes",
+              "score": 57.292785535266745,
+              "market": 200000
+            },
+            {
+              "id": "236710",
+              "name": "Luis García",
+              "score": 51.975895621406465,
+              "market": 300000
+            },
+            {
+              "id": "651655",
+              "name": "David Agudelo",
+              "score": 47.35490687503072,
+              "market": 100000
+            },
+            {
+              "id": "593071",
+              "name": "Vitor Caetano",
+              "score": 45.51263025986019,
+              "market": 100000
+            },
+            {
+              "id": "159893",
+              "name": "Richard",
+              "score": 45.022644330123555,
+              "market": 100000
+            },
+            {
+              "id": "985859",
+              "name": "Franklin Mosquera",
+              "score": 42.53019190132195,
+              "market": 100000
+            },
+            {
+              "id": "espn:201700",
+              "name": "Neto Volpi",
+              "score": 36.4257271468144,
+              "market": 250000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 16,
+          "top": [
+            {
+              "id": "280379",
+              "name": "Luis Cárdenas",
+              "score": 61.521958051053424,
+              "market": 200000
+            },
+            {
+              "id": "512344",
+              "name": "Jandrei",
+              "score": 51.52848761850615,
+              "market": 200000
+            },
+            {
+              "id": "907359",
+              "name": "Diógenes",
+              "score": 51.118575126340446,
+              "market": 200000
+            },
+            {
+              "id": "670569",
+              "name": "Federico Abadía",
+              "score": 48.589731268198,
+              "market": 300000
+            },
+            {
+              "id": "236710",
+              "name": "Luis García",
+              "score": 47.53963977356894,
+              "market": 300000
+            },
+            {
+              "id": "985859",
+              "name": "Franklin Mosquera",
+              "score": 42.69432994867399,
+              "market": 100000
+            },
+            {
+              "id": "593071",
+              "name": "Vitor Caetano",
+              "score": 40.10128200214646,
+              "market": 100000
+            },
+            {
+              "id": "651655",
+              "name": "David Agudelo",
+              "score": 37.10119506347752,
+              "market": 100000
+            },
+            {
+              "id": "espn:201700",
+              "name": "Neto Volpi",
+              "score": 32.1506397342833,
+              "market": 250000
+            },
+            {
+              "id": "159893",
+              "name": "Richard",
+              "score": 30.675820977389982,
+              "market": 100000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 15,
+          "top": [
+            {
+              "id": "280379",
+              "name": "Luis Cárdenas",
+              "score": 59.545996649447574,
+              "market": 200000
+            },
+            {
+              "id": "512344",
+              "name": "Jandrei",
+              "score": 52.044480118384634,
+              "market": 200000
+            },
+            {
+              "id": "907359",
+              "name": "Diógenes",
+              "score": 51.07733175914994,
+              "market": 200000
+            },
+            {
+              "id": "670569",
+              "name": "Federico Abadía",
+              "score": 49.095793855921585,
+              "market": 300000
+            },
+            {
+              "id": "236710",
+              "name": "Luis García",
+              "score": 48.569591580017445,
+              "market": 300000
+            },
+            {
+              "id": "985859",
+              "name": "Franklin Mosquera",
+              "score": 45.680451263685214,
+              "market": 100000
+            },
+            {
+              "id": "593071",
+              "name": "Vitor Caetano",
+              "score": 42.149751273361474,
+              "market": 100000
+            },
+            {
+              "id": "651655",
+              "name": "David Agudelo",
+              "score": 36.69198816930899,
+              "market": 100000
+            },
+            {
+              "id": "911960",
+              "name": "Agustín Lastra",
+              "score": 33.53163294385864,
+              "market": 200000
+            },
+            {
+              "id": "159893",
+              "name": "Richard",
+              "score": 29.474932450733633,
+              "market": 100000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Goalkeeper",
+      "budget": 1000000,
+      "pool": 1178,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 34,
+          "top": [
+            {
+              "id": "280379",
+              "name": "Luis Cárdenas",
+              "score": 74.90103936311367,
+              "market": 200000
+            },
+            {
+              "id": "296799",
+              "name": "Lucas Acosta",
+              "score": 74.52232027112117,
+              "market": 600000
+            },
+            {
+              "id": "242580",
+              "name": "Gibrán Lajud",
+              "score": 68.7936753648828,
+              "market": 350000
+            },
+            {
+              "id": "273250",
+              "name": "Luan Polli",
+              "score": 67.80767708745549,
+              "market": 400000
+            },
+            {
+              "id": "131074",
+              "name": "José Antonio Rodríguez",
+              "score": 64.937527642636,
+              "market": 550000
+            },
+            {
+              "id": "100379",
+              "name": "Andrés Mosquera",
+              "score": 64.76439259914493,
+              "market": 350000
+            },
+            {
+              "id": "512344",
+              "name": "Jandrei",
+              "score": 63.328414237347765,
+              "market": 200000
+            },
+            {
+              "id": "670569",
+              "name": "Federico Abadía",
+              "score": 57.39409799007323,
+              "market": 300000
+            },
+            {
+              "id": "907359",
+              "name": "Diógenes",
+              "score": 57.292785535266745,
+              "market": 200000
+            },
+            {
+              "id": "997947",
+              "name": "Otávio",
+              "score": 57.0421589688507,
+              "market": 500000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 34,
+          "top": [
+            {
+              "id": "296799",
+              "name": "Lucas Acosta",
+              "score": 63.44111002160514,
+              "market": 600000
+            },
+            {
+              "id": "280379",
+              "name": "Luis Cárdenas",
+              "score": 61.521958051053424,
+              "market": 200000
+            },
+            {
+              "id": "131074",
+              "name": "José Antonio Rodríguez",
+              "score": 55.663878093230565,
+              "market": 550000
+            },
+            {
+              "id": "242580",
+              "name": "Gibrán Lajud",
+              "score": 55.520879865050375,
+              "market": 350000
+            },
+            {
+              "id": "512344",
+              "name": "Jandrei",
+              "score": 51.52848761850615,
+              "market": 200000
+            },
+            {
+              "id": "907359",
+              "name": "Diógenes",
+              "score": 51.118575126340446,
+              "market": 200000
+            },
+            {
+              "id": "356455",
+              "name": "Jorge Soto",
+              "score": 50.40413377425455,
+              "market": 350000
+            },
+            {
+              "id": "100379",
+              "name": "Andrés Mosquera",
+              "score": 49.28631069730655,
+              "market": 350000
+            },
+            {
+              "id": "670569",
+              "name": "Federico Abadía",
+              "score": 48.589731268198,
+              "market": 300000
+            },
+            {
+              "id": "273250",
+              "name": "Luan Polli",
+              "score": 47.911356839729855,
+              "market": 400000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 33,
+          "top": [
+            {
+              "id": "296799",
+              "name": "Lucas Acosta",
+              "score": 63.042991491267365,
+              "market": 600000
+            },
+            {
+              "id": "280379",
+              "name": "Luis Cárdenas",
+              "score": 59.545996649447574,
+              "market": 200000
+            },
+            {
+              "id": "131074",
+              "name": "José Antonio Rodríguez",
+              "score": 54.12726503289346,
+              "market": 550000
+            },
+            {
+              "id": "242580",
+              "name": "Gibrán Lajud",
+              "score": 53.59740209776757,
+              "market": 350000
+            },
+            {
+              "id": "512344",
+              "name": "Jandrei",
+              "score": 52.044480118384634,
+              "market": 200000
+            },
+            {
+              "id": "356455",
+              "name": "Jorge Soto",
+              "score": 51.7437095535045,
+              "market": 350000
+            },
+            {
+              "id": "907359",
+              "name": "Diógenes",
+              "score": 51.07733175914994,
+              "market": 200000
+            },
+            {
+              "id": "670569",
+              "name": "Federico Abadía",
+              "score": 49.095793855921585,
+              "market": 300000
+            },
+            {
+              "id": "236710",
+              "name": "Luis García",
+              "score": 48.569591580017445,
+              "market": 300000
+            },
+            {
+              "id": "273250",
+              "name": "Luan Polli",
+              "score": 46.99248865370514,
+              "market": 400000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    },
+    {
+      "role": "Goalkeeper",
+      "budget": 3000000,
+      "pool": 1544,
+      "result": [
+        {
+          "club": "Sport",
+          "scored": 49,
+          "top": [
+            {
+              "id": "387925",
+              "name": "Ronaldo",
+              "score": 78.59156820622988,
+              "market": 2000000
+            },
+            {
+              "id": "280379",
+              "name": "Luis Cárdenas",
+              "score": 74.90103936311367,
+              "market": 200000
+            },
+            {
+              "id": "296799",
+              "name": "Lucas Acosta",
+              "score": 74.52232027112117,
+              "market": 600000
+            },
+            {
+              "id": "242580",
+              "name": "Gibrán Lajud",
+              "score": 68.7936753648828,
+              "market": 350000
+            },
+            {
+              "id": "273250",
+              "name": "Luan Polli",
+              "score": 67.80767708745549,
+              "market": 400000
+            },
+            {
+              "id": "592427",
+              "name": "Matias Borgogno",
+              "score": 65.85903644579429,
+              "market": 2800000
+            },
+            {
+              "id": "131074",
+              "name": "José Antonio Rodríguez",
+              "score": 64.937527642636,
+              "market": 550000
+            },
+            {
+              "id": "100379",
+              "name": "Andrés Mosquera",
+              "score": 64.76439259914493,
+              "market": 350000
+            },
+            {
+              "id": "512344",
+              "name": "Jandrei",
+              "score": 63.328414237347765,
+              "market": 200000
+            },
+            {
+              "id": "596909",
+              "name": "Tomás Marchiori",
+              "score": 62.59844114596837,
+              "market": 2000000
+            }
+          ]
+        },
+        {
+          "club": "Flamengo",
+          "scored": 49,
+          "top": [
+            {
+              "id": "387925",
+              "name": "Ronaldo",
+              "score": 71.63092156621062,
+              "market": 2000000
+            },
+            {
+              "id": "296799",
+              "name": "Lucas Acosta",
+              "score": 63.44111002160514,
+              "market": 600000
+            },
+            {
+              "id": "280379",
+              "name": "Luis Cárdenas",
+              "score": 61.521958051053424,
+              "market": 200000
+            },
+            {
+              "id": "592427",
+              "name": "Matias Borgogno",
+              "score": 59.158908420516674,
+              "market": 2800000
+            },
+            {
+              "id": "131074",
+              "name": "José Antonio Rodríguez",
+              "score": 55.663878093230565,
+              "market": 550000
+            },
+            {
+              "id": "242580",
+              "name": "Gibrán Lajud",
+              "score": 55.520879865050375,
+              "market": 350000
+            },
+            {
+              "id": "512344",
+              "name": "Jandrei",
+              "score": 51.52848761850615,
+              "market": 200000
+            },
+            {
+              "id": "907359",
+              "name": "Diógenes",
+              "score": 51.118575126340446,
+              "market": 200000
+            },
+            {
+              "id": "596909",
+              "name": "Tomás Marchiori",
+              "score": 51.118414986144145,
+              "market": 2000000
+            },
+            {
+              "id": "356455",
+              "name": "Jorge Soto",
+              "score": 50.40413377425455,
+              "market": 350000
+            }
+          ]
+        },
+        {
+          "club": "Boca",
+          "scored": 48,
+          "top": [
+            {
+              "id": "387925",
+              "name": "Ronaldo",
+              "score": 70.25285320739867,
+              "market": 2000000
+            },
+            {
+              "id": "296799",
+              "name": "Lucas Acosta",
+              "score": 63.042991491267365,
+              "market": 600000
+            },
+            {
+              "id": "280379",
+              "name": "Luis Cárdenas",
+              "score": 59.545996649447574,
+              "market": 200000
+            },
+            {
+              "id": "592427",
+              "name": "Matias Borgogno",
+              "score": 59.19370598053984,
+              "market": 2800000
+            },
+            {
+              "id": "131074",
+              "name": "José Antonio Rodríguez",
+              "score": 54.12726503289346,
+              "market": 550000
+            },
+            {
+              "id": "242580",
+              "name": "Gibrán Lajud",
+              "score": 53.59740209776757,
+              "market": 350000
+            },
+            {
+              "id": "512344",
+              "name": "Jandrei",
+              "score": 52.044480118384634,
+              "market": 200000
+            },
+            {
+              "id": "356455",
+              "name": "Jorge Soto",
+              "score": 51.7437095535045,
+              "market": 350000
+            },
+            {
+              "id": "907359",
+              "name": "Diógenes",
+              "score": 51.07733175914994,
+              "market": 200000
+            },
+            {
+              "id": "292985",
+              "name": "Álvaro Montero",
+              "score": 50.689044497821925,
+              "market": 2500000
+            }
+          ]
+        }
+      ],
+      "identicalOrder": false
+    }
+  ]
+}
