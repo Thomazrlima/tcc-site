@@ -1,0 +1,417 @@
+{
+  "version": "V73 research checkpoint; V72 remains production",
+  "scope": "12 leagues, 2020–2026; sources and denominators separate",
+  "coverage2026": [
+    {
+      "league": "ARG",
+      "view": "primary",
+      "active": 470,
+      "active_market": 402,
+      "market_active_pct": 85.5,
+      "active_min_goals_assists_market": 402
+    },
+    {
+      "league": "BOL1",
+      "view": "primary",
+      "active": 498,
+      "active_market": 248,
+      "market_active_pct": 49.8,
+      "active_min_goals_assists_market": 142
+    },
+    {
+      "league": "BRA1",
+      "view": "current_CBF_ESPN_cohort",
+      "active": 750,
+      "active_market": 638,
+      "market_active_pct": 85.1,
+      "active_min_goals_assists_market": 397
+    },
+    {
+      "league": "BRA2",
+      "view": "current_CBF_ESPN_cohort",
+      "active": 774,
+      "active_market": 451,
+      "market_active_pct": 58.3,
+      "active_min_goals_assists_market": 135
+    },
+    {
+      "league": "BRA3",
+      "view": "primary",
+      "active": 665,
+      "active_market": 8,
+      "market_active_pct": 1.2,
+      "active_min_goals_assists_market": 0
+    },
+    {
+      "league": "BRA4",
+      "view": "primary",
+      "active": 2729,
+      "active_market": 0,
+      "market_active_pct": 0.0,
+      "active_min_goals_assists_market": 0
+    },
+    {
+      "league": "CLPD",
+      "view": "primary",
+      "active": 452,
+      "active_market": 314,
+      "market_active_pct": 69.5,
+      "active_min_goals_assists_market": 310
+    },
+    {
+      "league": "COL1",
+      "view": "primary",
+      "active": 462,
+      "active_market": 289,
+      "market_active_pct": 62.6,
+      "active_min_goals_assists_market": 281
+    },
+    {
+      "league": "ECU1",
+      "view": "primary",
+      "active": 447,
+      "active_market": 294,
+      "market_active_pct": 65.8,
+      "active_min_goals_assists_market": 289
+    },
+    {
+      "league": "MEX1",
+      "view": "primary",
+      "active": 471,
+      "active_market": 361,
+      "market_active_pct": 76.6,
+      "active_min_goals_assists_market": 361
+    },
+    {
+      "league": "PER1",
+      "view": "primary",
+      "active": 373,
+      "active_market": 245,
+      "market_active_pct": 65.7,
+      "active_min_goals_assists_market": 245
+    },
+    {
+      "league": "URU1",
+      "view": "primary",
+      "active": 680,
+      "active_market": 274,
+      "market_active_pct": 40.3,
+      "active_min_goals_assists_market": 0
+    }
+  ],
+  "sport": {
+    "protocol": "Chronological rolling origin, fixed ridge alpha=10. Select mean NDCG@5 on 2023/24 only, 2025 reproduction and 2026 observational test. Attacking outcome goals+assists per 90, restricted to forwards/midfielders with >=450 min, single club and complete origin/destination prior-year style. Groups destination club × macro role with >=3 players and positive outcome. Not a test of counterfactual recruitment or isolated causal style effect. Bootstrap destination-club clusters, 1000 samples.",
+    "validation_ndcg5": {
+      "persistence": 0.9319531815544287,
+      "role_age": 0.9294650319283244,
+      "competition": 0.9306407300323125,
+      "style": 0.933960755552911,
+      "style_interactions": 0.9320919360010349
+    },
+    "selected": "style",
+    "results": [
+      {
+        "year": 2023,
+        "model": "persistence",
+        "n": 542,
+        "training": 576,
+        "groups": 112,
+        "ranked_rows": 427,
+        "ndcg5": 0.9266324026231695,
+        "pair_concordance": 0.6694019274376418,
+        "mae": 0.15098541013790578
+      },
+      {
+        "year": 2023,
+        "model": "role_age",
+        "n": 542,
+        "training": 576,
+        "groups": 112,
+        "ranked_rows": 427,
+        "ndcg5": 0.9214187018719218,
+        "pair_concordance": 0.6555413832199546,
+        "mae": 0.1286761700809232
+      },
+      {
+        "year": 2023,
+        "model": "competition",
+        "n": 542,
+        "training": 576,
+        "groups": 112,
+        "ranked_rows": 427,
+        "ndcg5": 0.9252136740796393,
+        "pair_concordance": 0.6628330498866213,
+        "mae": 0.12963285536797575
+      },
+      {
+        "year": 2023,
+        "model": "style",
+        "n": 542,
+        "training": 576,
+        "groups": 112,
+        "ranked_rows": 427,
+        "ndcg5": 0.9320052044388447,
+        "pair_concordance": 0.6732426303854874,
+        "mae": 0.12849159903823756
+      },
+      {
+        "year": 2023,
+        "model": "style_interactions",
+        "n": 542,
+        "training": 576,
+        "groups": 112,
+        "ranked_rows": 427,
+        "ndcg5": 0.931680311430347,
+        "pair_concordance": 0.6842545351473923,
+        "mae": 0.12816080255013415
+      },
+      {
+        "year": 2024,
+        "model": "persistence",
+        "n": 553,
+        "training": 1118,
+        "groups": 117,
+        "ranked_rows": 459,
+        "ndcg5": 0.937273960485688,
+        "pair_concordance": 0.6832044498711165,
+        "mae": 0.1516849781321881
+      },
+      {
+        "year": 2024,
+        "model": "role_age",
+        "n": 553,
+        "training": 1118,
+        "groups": 117,
+        "ranked_rows": 459,
+        "ndcg5": 0.937511361984727,
+        "pair_concordance": 0.6873151539818206,
+        "mae": 0.13603943013236217
+      },
+      {
+        "year": 2024,
+        "model": "competition",
+        "n": 553,
+        "training": 1118,
+        "groups": 117,
+        "ranked_rows": 459,
+        "ndcg5": 0.9360677859849856,
+        "pair_concordance": 0.6772486772486771,
+        "mae": 0.13683639536588402
+      },
+      {
+        "year": 2024,
+        "model": "style",
+        "n": 553,
+        "training": 1118,
+        "groups": 117,
+        "ranked_rows": 459,
+        "ndcg5": 0.9359163066669772,
+        "pair_concordance": 0.6728666395333063,
+        "mae": 0.1359372015511068
+      },
+      {
+        "year": 2024,
+        "model": "style_interactions",
+        "n": 553,
+        "training": 1118,
+        "groups": 117,
+        "ranked_rows": 459,
+        "ndcg5": 0.9325035605717227,
+        "pair_concordance": 0.6617555284221951,
+        "mae": 0.13529698951998456
+      },
+      {
+        "year": 2025,
+        "model": "persistence",
+        "n": 590,
+        "training": 1671,
+        "groups": 124,
+        "ranked_rows": 488,
+        "ndcg5": 0.9083617173062949,
+        "pair_concordance": 0.6443036354326678,
+        "mae": 0.15341388373381276
+      },
+      {
+        "year": 2025,
+        "model": "role_age",
+        "n": 590,
+        "training": 1671,
+        "groups": 124,
+        "ranked_rows": 488,
+        "ndcg5": 0.9127121809852891,
+        "pair_concordance": 0.6522337429595494,
+        "mae": 0.12826011111856117
+      },
+      {
+        "year": 2025,
+        "model": "competition",
+        "n": 590,
+        "training": 1671,
+        "groups": 124,
+        "ranked_rows": 488,
+        "ndcg5": 0.9084169473124948,
+        "pair_concordance": 0.6529057859703021,
+        "mae": 0.127319187344083
+      },
+      {
+        "year": 2025,
+        "model": "style",
+        "n": 590,
+        "training": 1671,
+        "groups": 124,
+        "ranked_rows": 488,
+        "ndcg5": 0.9080360776768321,
+        "pair_concordance": 0.6485663082437276,
+        "mae": 0.12749082844311413
+      },
+      {
+        "year": 2025,
+        "model": "style_interactions",
+        "n": 590,
+        "training": 1671,
+        "groups": 124,
+        "ranked_rows": 488,
+        "ndcg5": 0.9099437787232054,
+        "pair_concordance": 0.6561635944700462,
+        "mae": 0.12906977572044445
+      },
+      {
+        "year": 2026,
+        "model": "persistence",
+        "n": 151,
+        "training": 2261,
+        "groups": 27,
+        "ranked_rows": 106,
+        "ndcg5": 0.9513855394410109,
+        "pair_concordance": 0.745679012345679,
+        "mae": 0.14110658211937582
+      },
+      {
+        "year": 2026,
+        "model": "role_age",
+        "n": 151,
+        "training": 2261,
+        "groups": 27,
+        "ranked_rows": 106,
+        "ndcg5": 0.9532430377733553,
+        "pair_concordance": 0.7506172839506172,
+        "mae": 0.12428518931403112
+      },
+      {
+        "year": 2026,
+        "model": "competition",
+        "n": 151,
+        "training": 2261,
+        "groups": 27,
+        "ranked_rows": 106,
+        "ndcg5": 0.9414359914016257,
+        "pair_concordance": 0.7345679012345678,
+        "mae": 0.12451904362172066
+      },
+      {
+        "year": 2026,
+        "model": "style",
+        "n": 151,
+        "training": 2261,
+        "groups": 27,
+        "ranked_rows": 106,
+        "ndcg5": 0.9553850254831903,
+        "pair_concordance": 0.7691358024691358,
+        "mae": 0.12136410042067032
+      },
+      {
+        "year": 2026,
+        "model": "style_interactions",
+        "n": 151,
+        "training": 2261,
+        "groups": 27,
+        "ranked_rows": 106,
+        "ndcg5": 0.9549630233990838,
+        "pair_concordance": 0.7654320987654321,
+        "mae": 0.12087862117349324
+      }
+    ],
+    "comparisons": [
+      {
+        "year": 2025,
+        "baseline": "persistence",
+        "delta": -0.0003256396294627439,
+        "ci95": [
+          -0.006812832435010954,
+          0.006016258675765141
+        ],
+        "clubs": 81
+      },
+      {
+        "year": 2025,
+        "baseline": "competition",
+        "delta": -0.000380869635662559,
+        "ci95": [
+          -0.005778172758726254,
+          0.005714240989756925
+        ],
+        "clubs": 81
+      },
+      {
+        "year": 2026,
+        "baseline": "persistence",
+        "delta": 0.0039994860421793885,
+        "ci95": [
+          -0.0003547833557854986,
+          0.010940009910546897
+        ],
+        "clubs": 19
+      },
+      {
+        "year": 2026,
+        "baseline": "competition",
+        "delta": 0.013949034081564707,
+        "ci95": [
+          0.0010315009644562198,
+          0.0374397563148229
+        ],
+        "clubs": 19
+      }
+    ]
+  },
+  "price": {
+    "all": {
+      "n": 536,
+      "median_abs_eur": 449160.94976466044,
+      "mae_eur": 1904245.4113664383,
+      "mean_abs_log_error": 0.6846476585413818,
+      "median_abs_log_error": 0.5797275681129552,
+      "within_factor_2": 0.5802238805970149,
+      "point_above_share": 0.35634328358208955,
+      "spearman": 0.8567628247546936,
+      "interval_coverage": 0.8563432835820896,
+      "lower_above_market": 0.014925373134328358,
+      "upper_below_market": 0.1287313432835821,
+      "median_interval_ratio": 12.524612928577156
+    },
+    "baseline": {
+      "n": 536,
+      "median_abs_eur": 100000.0,
+      "mae_eur": 567444.0298507463,
+      "mean_abs_log_error": 0.233975785366528,
+      "median_abs_log_error": 0.1823215567939546,
+      "within_factor_2": 0.9514925373134329,
+      "point_above_share": 0.42723880597014924,
+      "spearman": 0.9687422318983393
+    },
+    "up_to_300k": {
+      "n": 97,
+      "median_abs_eur": 109190.80832770848,
+      "mae_eur": 132898.75147047968,
+      "mean_abs_log_error": 0.5636207221994964,
+      "median_abs_log_error": 0.5075838107190361,
+      "within_factor_2": 0.7010309278350515,
+      "point_above_share": 0.9381443298969072,
+      "spearman": 0.6602055413299351,
+      "interval_coverage": 0.9381443298969072,
+      "lower_above_market": 0.061855670103092786,
+      "upper_below_market": 0.0,
+      "median_interval_ratio": 9.137743448088338
+    }
+  }
+}

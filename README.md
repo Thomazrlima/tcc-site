@@ -1,3 +1,11 @@
+# Halftime — scouting e análise de mercado
+
+**[Acessar a aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site)** · versão de produção V72.
+
+Dados de 12 ligas latino-americanas, 2020–2026, com cobertura variável. A consulta por temporada, a prancheta de clubes, a comparação de atletas e a triagem por orçamento utilizam evidência datada. O checkpoint V73 de pesquisa está registrado em [metodologia e resultados](docs/VALIDACAO_HALFTIME_V73.md), [matriz de cobertura](docs/data-coverage-matrix-v73.csv) e [resultados agregados](docs/validation-summary-v73.json). A nova estimativa monetária e o índice tático definitivo **não foram promovidos** à produção. Os preços observados não equivalem a taxas de transferência.
+
+## Reprodução das versões anteriores
+
 # Halftime (protótipo acadêmico)
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
