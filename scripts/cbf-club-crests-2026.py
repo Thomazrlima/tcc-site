@@ -32,7 +32,7 @@ for lg,slug in [('BRA3','serie-c'),('BRA4','serie-d')]:
   if len(cand)!=1:
    alias=manual.get(n);cand=[z for z in cards if parts(z['name'])==(norm(alias or ''),state)];method='reviewed alias/state'
   if len(cand)==1:
-   z=cand[0];c.update(logo=z['logo'],logoSource=z['url'],cbfClubId=z['cbfId']);audit.append({'club':id,'rosterName':c['sourceName'],**z,'method':method});allmatches+=1
+   z=cand[0];local=ROOT/'dist/assets/cbf-crests'/f"{z['cbfId']}.png";c.update(logo='./assets/cbf-crests/'+local.name if local.exists() else z['logo'],logoOriginal=z['logo'],logoSource=z['url'],cbfClubId=z['cbfId']);audit.append({'club':id,'rosterName':c['sourceName'],**z,'method':method});allmatches+=1
   else:audit.append({'club':id,'rosterName':c['sourceName'],'candidates':[z['name']for z in cand],'unmatched':True,'stateCandidates':[z['name']for z in cards if parts(z['name'])[1]==state]})
 P.write_text(json.dumps(x,ensure_ascii=False,separators=(',',':'))+'\n')
 (ROOT/'docs/cbf-club-crests-2026.json').write_text(json.dumps({'matches':allmatches,'total':len(audit),'rows':audit},ensure_ascii=False,indent=2)+'\n')

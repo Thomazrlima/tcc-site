@@ -1,0 +1,5 @@
+# V57 — Escudos CBF sem fundo branco e separação de dados
+- 116 escudos oficiais identificados por ID CBF (20 C, 96 D). PNG RGBA 128×128, fundo branco externo conectado removido; detalhes brancos internos preservados. 111 tiveram fundo branco removido; cinco não continham região branca externa detectável. Essas cinco mantêm o grafismo oficial e recebem margem transparente.
+- Cada arquivo foi aberto com Pillow, sua transparência validada e o SHA-256 registrado. O catálogo guarda a URL original e a página oficial. A reconstrução do catálogo preserva os PNGs.
+- A main pública tcc-site não contém CSVs, arquivos gzip ou snapshots brutos; mantém código e documentação. Snapshots congelados e fontes retiradas permanecem exclusivamente no repositório TCC. Os JSONs derivados efetivamente necessários à execução permanecem na implantação enquanto a substituição dos recortes 2020–2025 por CBF/ESPN/Transfermarkt não alcançar cobertura equivalente.
+- Não remover dados históricos usados pela interface antes da validação de cada recorte substituto. Não publicar bases brutas no repositório do produto.

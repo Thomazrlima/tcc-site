@@ -31,9 +31,14 @@ Capturas reais da V45 no navegador (viewport móvel 390×844). A V47 preserva es
 
 ## Dados e score
 
-A base original do TCC abrange Brasil A/B, Argentina, Chile e Peru (2020–2025), e permanece congelada para reprodução. O produto inclui recortes observacionais de 2026, Brasil C/D e outras ligas latino-americanas; a disponibilidade depende de cada temporada e métrica. O plano de migração utiliza **CBF** como referência brasileira de jogos e minutos, **ESPN** como fonte esportiva complementar no Brasil e principal candidata para dados internacionais, e **Transfermarkt** para avaliações datadas e identidade complementar. Fontes históricas não serão apagadas e serão substituídas no pipeline corrente somente após validar a nova cobertura. Nenhuma ausência é convertida em zero.
+A base original do TCC abrange Brasil A/B, Argentina, Chile e Peru (2020–2025), e permanece congelada exclusivamente no repositório acadêmico privado, para reprodução. O produto inclui recortes observacionais de 2026, Brasil C/D e outras ligas latino-americanas; a disponibilidade depende de cada temporada e métrica. O plano de migração utiliza **CBF** como referência brasileira de jogos e minutos, **ESPN** como fonte esportiva complementar no Brasil e principal candidata para dados internacionais, e **Transfermarkt** para avaliações datadas e identidade complementar. Fontes históricas descontinuadas permanecem apenas no TCC. Na aplicação, os recortes derivados necessários ao funcionamento serão substituídos por CBF/ESPN/Transfermarkt após validação por liga e ano. Nenhuma ausência é convertida em zero.
 
 O índice exibido em produção ainda é a versão exploratória documentada (posição, produção, ajuste em métricas calibradas e estilo de jogo, conforme recorte e cobertura). Preço não constitui a nota esportiva e valor estimado não significa economia garantida. A nova abordagem por domínios, força de liga e contexto de clube foi testada como baseline exploratório, mas não promovida a produção sem validação. Consulte o [plano acadêmico](https://github.com/Thomazrlima/tcc/blob/main/docs/PLANO_MIGRACAO_E_SCORE.md), [auditoria V46–V47](docs/QA-V46-V47-ESPN.md) e o [experimento de domínios](scripts/audit-score-domains.mjs).
+
+### Estado V57
+
+- 116 escudos oficiais das Séries C e D convertidos para PNG transparente, com procedência preservada.
+- Bases brutas e congeladas fora da main pública. Apenas código, documentação e referências necessárias à execução.
 
 ### Estado V49
 

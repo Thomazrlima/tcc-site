@@ -36,6 +36,8 @@ for lg in ['BRA3','BRA4']:
  for name,members in group.items():
   id='cbfclub:'+lg+':'+norm(name)
   clubs[id]={'name':name,'sourceName':name,'league':lg,'file':file,'source':'CBF','scope':'Súmulas CBF','logo':None}
+  if cached.get(id,{}).get('sourceName')==name:
+   clubs[id].update({k:cached[id][k] for k in ('logo','logoOriginal','logoSource','cbfClubId') if k in cached[id]})
   expect={r[10] for r in members if r[10] is not None};obs={r[9] for r in members if r[9] is not None}
   index[id+'|2026|'+lg]={'clubId':id,'season':2026,'league':lg,'relatedCount':len(members),'playedCount':sum((r[4]or 0)>0 for r in members),'minutesCount':sum(r[3] is not None for r in members),'primary':True,'supplemental':True,'source':'CBF','expectedMatches':next(iter(expect)) if len(expect)==1 else None,'observedMatches':next(iter(obs)) if len(obs)==1 else None}
 (D/'current-club-catalog-2026.json').write_text(json.dumps({'clubs':clubs,'rosters':index},ensure_ascii=False,separators=(',',':'))+'\n')

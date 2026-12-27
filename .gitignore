@@ -9,3 +9,13 @@ dist/assets/sport.png
 __pycache__/
 .env*
 node_modules/
+
+# Snapshots acadêmicos ficam exclusivamente no TCC.
+/dados/
+/data/
+/raw/
+/snapshots/
+*.csv
+*.csv.gz
+*.jsonl
+*.parquet
