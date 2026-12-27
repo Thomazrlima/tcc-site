@@ -35,6 +35,12 @@ A base original do TCC abrange Brasil A/B, Argentina, Chile e Peru (2020–2025)
 
 O índice exibido em produção ainda é a versão exploratória documentada (posição, produção, ajuste em métricas calibradas e estilo de jogo, conforme recorte e cobertura). Preço não constitui a nota esportiva e valor estimado não significa economia garantida. A nova abordagem por domínios, força de liga e contexto de clube foi testada como baseline exploratório, mas não promovida a produção sem validação. Consulte o [plano acadêmico](https://github.com/Thomazrlima/tcc/blob/main/docs/PLANO_MIGRACAO_E_SCORE.md), [auditoria V46–V47](docs/QA-V46-V47-ESPN.md) e o [experimento de domínios](scripts/audit-score-domains.mjs).
 
+### Estado V48
+
+- O orçamento segue automaticamente a temporada do elenco. 2025 usa valores observados de 2025; Atual usa valores registrados em 2026. O ranking não usa estimativa histórica como preço atual. Para temporadas anteriores, os elencos permanecem consultáveis sem ranking que use valor de ano incompatível.
+- Teto reativo nos campos da prancheta e de Jogadores. Teste de David Romero (€650 mil em 2025, €5 milhões em 2026) confirma exclusão no Atual de €3 milhões. Pesos padrão protegidos; personalização sob opção avançada.
+- QA: quatro testes automatizados, oito tetos/ano sobre a base real, e verificação de temporada e orçamento no navegador. 
+
 ### Estado V47
 
 - Históricos CBF de 1.815 registros de 40 clubes A/B de 2026, indexados por identidade.

@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import {readFileSync} from 'node:fs';
+import {marketBasis,marketRecord,filterByMarketYear} from '../dist/market-period.mjs';
+const players=JSON.parse(readFileSync(new URL('../dist/data.json',import.meta.url))).players;
+const index=JSON.parse(readFileSync(new URL('../dist/current-market-index.json',import.meta.url))).players;
+test('orçamento acompanha temporada, não preferência salva',()=>{assert.equal(marketBasis(2026),'latest');assert.equal(marketBasis(2025),'historical');assert.equal(marketBasis(2024),'unsupported')});
+test('David Romero: 650 mil em 2025, 5 milhões em 2026',()=>{const r=players.find(x=>x.name==='David Romero');assert.equal(marketRecord(r,2025,index).value,650000);assert.equal(marketRecord(r,2026,index).value,5000000);assert.equal(filterByMarketYear([r],2025,3000000,index).length,1);assert.equal(filterByMarketYear([r],2026,3000000,index).length,0);assert.equal(filterByMarketYear([r],2026,5000000,index).length,1)});
+test('todos os candidatos respeitam o teto efetivo e período',()=>{for(const year of [2025,2026])for(const budget of [1,100000,300000,500000,1000000,3000000,5000000,20000000]){const rows=filterByMarketYear(players,year,budget,index);assert(rows.every(r=>r.marketReference.value>0&&r.marketReference.value<=budget&&r.marketReference.date.startsWith(String(year))))}});
+test('preço ausente, não positivo ou de ano errado não passa',()=>{const r={id:'test',value:100,valuationDate:'2025-01-01'};for(const x of [undefined,{value:0,date:'2026-01-01'},{value:null,date:'2026-01-01'},{value:1,date:'2025-12-31'}])assert.equal(filterByMarketYear([r],2026,3000000,{test:x}).length,0);assert.equal(filterByMarketYear([r],2024,1000000,{}).length,0)});
