@@ -1,5 +1,5 @@
 league,year,view,source,scope,ranking_validated,rows,active,minutes_known,games_known,position_known,goals_known,assists_known,dated_market_known,active_minutes,active_position,active_goals,active_assists,active_market,active_min_goals_assists,active_min_goals_assists_market,market_active_pct,minutes_active_pct
-ARG,2020,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,356,356,356,356,356,356,356,338,356,356,356,356,338,356,338,94.9,100.0
+ARG,2020,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,356,356,356,356,356,356,356,355,356,356,356,356,355,356,355,99.7,100.0
 ARG,2021,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,504,504,504,504,504,504,504,504,504,504,504,504,504,504,504,100.0,100.0
 ARG,2022,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,554,554,554,554,554,554,554,554,554,554,554,554,554,554,554,100.0,100.0
 ARG,2023,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,536,536,536,536,536,536,536,536,536,536,536,536,536,536,536,100.0,100.0
@@ -20,7 +20,7 @@ BOL1,2024,secondary,ESPN+TM,Elencos históricos de 14 clubes; dados de fase obse
 BOL1,2025,primary,API,recorte do provedor,False,575,575,575,575,447,6,508,0,575,447,6,508,0,6,0,0.0,100.0
 BOL1,2025,secondary,ESPN+TM,Elencos históricos de 15 clubes; dados de fase observados e avaliação do ano; sem total anual comparável,False,406,2,2,2,406,2,2,48,2,2,2,2,1,2,1,50.0,100.0
 BOL1,2026,primary,ESPN,ESPN · 176/240 partidas com minutos validados; recorte parcial por clube,False,721,498,498,498,667,498,286,267,498,490,498,286,248,281,142,49.8,100.0
-BRA1,2020,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,382,382,382,382,382,382,382,15,382,382,382,382,15,382,15,3.9,100.0
+BRA1,2020,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,382,382,382,382,382,382,382,359,382,382,382,382,359,382,359,94.0,100.0
 BRA1,2021,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,387,387,387,387,387,387,387,387,387,387,387,387,387,387,387,100.0,100.0
 BRA1,2022,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,399,399,399,399,399,399,399,399,399,399,399,399,399,399,399,100.0,100.0
 BRA1,2023,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,372,372,372,372,372,372,372,372,372,372,372,372,372,372,372,100.0,100.0
@@ -28,7 +28,7 @@ BRA1,2024,original_TCC,TCC frozen sample,"athlete-league-season historical origi
 BRA1,2025,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,407,407,407,407,407,407,407,407,407,407,407,407,407,407,407,100.0,100.0
 BRA1,2026,current_CBF_ESPN_cohort,CBF + verified ESPN; dated TM,athlete-league-season current cohort; multiple club rows combined with evidence,False,750,750,750,750,698,720,448,638,750,698,720,448,638,446,397,85.1,100.0
 BRA1,2026,primary,CBF,recorte do provedor,False,773,773,773,773,53,689,0,0,773,53,689,0,0,0,0,0.0,100.0
-BRA2,2020,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,180,180,180,180,180,180,180,145,180,180,180,180,145,180,145,80.6,100.0
+BRA2,2020,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,180,180,180,180,180,180,180,166,180,180,180,180,166,180,166,92.2,100.0
 BRA2,2021,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,372,372,372,372,372,372,372,372,372,372,372,372,372,372,372,100.0,100.0
 BRA2,2022,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,377,377,377,377,377,377,377,377,377,377,377,377,377,377,377,100.0,100.0
 BRA2,2023,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,395,395,395,395,395,395,395,395,395,395,395,395,395,395,395,100.0,100.0
@@ -50,7 +50,7 @@ BRA4,2023,primary,CBF,recorte do provedor,False,1931,1931,1931,1931,128,1835,0,8
 BRA4,2024,primary,CBF,recorte do provedor,False,2017,2017,2017,2017,133,1867,0,6,2017,133,1867,0,6,0,0,0.3,100.0
 BRA4,2025,primary,CBF,recorte do provedor,False,2037,2037,2037,2037,131,1974,0,3,2037,131,1974,0,3,0,0,0.1,100.0
 BRA4,2026,primary,CBF,recorte do provedor,False,2729,2729,2729,2729,350,2668,0,0,2729,350,2668,0,0,0,0,0.0,100.0
-CLPD,2020,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,311,311,311,311,311,311,311,305,311,311,311,311,305,311,305,98.1,100.0
+CLPD,2020,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,311,311,311,311,311,311,311,311,311,311,311,311,311,311,311,100.0,100.0
 CLPD,2021,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,292,292,292,292,292,292,292,292,292,292,292,292,292,292,292,100.0,100.0
 CLPD,2022,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,272,272,272,272,272,272,272,272,272,272,272,272,272,272,272,100.0,100.0
 CLPD,2023,original_TCC,TCC frozen sample,"athlete-league-season historical original, not club roster",False,263,263,263,263,263,263,263,263,263,263,263,263,263,263,263,100.0,100.0

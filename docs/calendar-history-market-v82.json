@@ -1,0 +1,43 @@
+{
+  "method": "Only historical biography display fields with date outside year. Exact TM ID, latest calendar year assessment, conflicting same-day values rejected. Historical statistical records and frozen research sources unaffected. Reference is year-end; this is NOT model training or an estimate.",
+  "sources": [
+    {
+      "name": "Transfermarkt via dcaribou (snapshot July 2026)",
+      "sha256": "608e32e5ad2231074f3505c469ad727be66d7e6efda6af918afd85379439631d"
+    },
+    {
+      "name": "Transfermarkt via salimt (snapshot October 2025)",
+      "sha256": "e9e1868c883f0f40559127a407f5755c6a7f2e1ded1b4cec842d9185c4edb984"
+    }
+  ],
+  "sameDayConflicts": 0,
+  "byLeagueYear": [
+    {
+      "league": "ARG",
+      "year": 2020,
+      "incorrectCalendarDate": 18,
+      "recoveredExactDatedValue": 17,
+      "unavailableWithoutFutureLeakage": 1
+    },
+    {
+      "league": "BRA1",
+      "year": 2020,
+      "incorrectCalendarDate": 367,
+      "recoveredExactDatedValue": 344,
+      "unavailableWithoutFutureLeakage": 23
+    },
+    {
+      "league": "BRA2",
+      "year": 2020,
+      "incorrectCalendarDate": 35,
+      "unavailableWithoutFutureLeakage": 14,
+      "recoveredExactDatedValue": 21
+    },
+    {
+      "league": "CLPD",
+      "year": 2020,
+      "incorrectCalendarDate": 6,
+      "recoveredExactDatedValue": 6
+    }
+  ]
+}

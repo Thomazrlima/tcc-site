@@ -1,6 +1,107 @@
 {
   "summary": [
     {
+      "schedules_read": 17,
+      "schedules_valid": 17,
+      "fixturesExpected": 361,
+      "fixturesRead": 361,
+      "audit": {
+        "missing roster summary": 361
+      },
+      "clubs": [
+        {
+          "teamId": "2687",
+          "expected": 42,
+          "valid": 0
+        },
+        {
+          "teamId": "10311",
+          "expected": 42,
+          "valid": 0
+        },
+        {
+          "teamId": "18984",
+          "expected": 44,
+          "valid": 0
+        },
+        {
+          "teamId": "9497",
+          "expected": 40,
+          "valid": 0
+        },
+        {
+          "teamId": "20655",
+          "expected": 40,
+          "valid": 0
+        },
+        {
+          "teamId": "20890",
+          "expected": 42,
+          "valid": 0
+        },
+        {
+          "teamId": "20654",
+          "expected": 40,
+          "valid": 0
+        },
+        {
+          "teamId": "6047",
+          "expected": 44,
+          "valid": 0
+        },
+        {
+          "teamId": "20889",
+          "expected": 42,
+          "valid": 0
+        },
+        {
+          "teamId": "19425",
+          "expected": 44,
+          "valid": 0
+        },
+        {
+          "teamId": "2681",
+          "expected": 45,
+          "valid": 0
+        },
+        {
+          "teamId": "21379",
+          "expected": 44,
+          "valid": 0
+        },
+        {
+          "teamId": "6054",
+          "expected": 44,
+          "valid": 0
+        },
+        {
+          "teamId": "21826",
+          "expected": 42,
+          "valid": 0
+        },
+        {
+          "teamId": "21778",
+          "expected": 42,
+          "valid": 0
+        },
+        {
+          "teamId": "6046",
+          "expected": 43,
+          "valid": 0
+        },
+        {
+          "teamId": "2682",
+          "expected": 42,
+          "valid": 0
+        }
+      ],
+      "year": 2023,
+      "league": "BOL1",
+      "schedules_expected": 17,
+      "scheduleCensusComplete": true,
+      "validPct": 0.0
+    },
+    {
       "schedules_read": 20,
       "schedules_valid": 20,
       "fixturesExpected": 452,
