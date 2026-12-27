@@ -326,37 +326,37 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
 @media(max-width:400px){#board .slot-current #slotHint{font-size:12px}#board .search-row #openFilter{padding:0 8px}}
 
 /* V42 — coherent candidate card, readable statistics and integrated actions. */
-#boardResults .integrated-candidate{display:block;overflow:hidden;padding:13px 12px!important;margin:0 0 10px!important;border:1px solid #373f4b;border-radius:10px}
-#boardResults .integrated-candidate .candidate-top{display:grid!important;grid-template-columns:48px minmax(0,1fr) minmax(62px,91px)!important;gap:9px;align-items:start}
-#boardResults .integrated-candidate .candidate-top:has(.candidate-right:empty){grid-template-columns:48px minmax(0,1fr)!important}
-#boardResults .integrated-candidate .candidate-top .avatar{width:48px;height:55px}
-#boardResults .integrated-candidate .candidate-person{min-width:0}
-#boardResults .integrated-candidate .candidate-person h3 button{font-size:16px;line-height:1.2;overflow-wrap:anywhere}
-#boardResults .integrated-candidate .candidate-person .club-line{font-size:12px;line-height:1.35;flex-wrap:wrap}
-#boardResults .integrated-candidate .candidate-division{font-size:10px;gap:4px;line-height:1.2;margin:3px 0}
-#boardResults .integrated-candidate .candidate-division .league-logo{width:16px;height:16px;flex-basis:16px}
-#boardResults .integrated-candidate .candidate-evidence{font-size:11px;line-height:1.3;margin:2px 0}
-#boardResults .integrated-candidate .candidate-right{display:flex!important;grid-column:auto!important;flex-direction:column!important;align-items:flex-end!important;justify-content:flex-start!important;gap:7px!important;border:0!important;padding:0!important;min-width:0;text-align:right}
-#boardResults .integrated-candidate .candidate-right:empty{display:none!important}
-#boardResults .integrated-candidate .candidate-right .score-trigger.fit-badge,#boardResults .integrated-candidate .candidate-right .club-fit-trigger{display:flex!important;flex-direction:column!important;align-items:flex-end!important;justify-content:flex-start!important;text-align:right!important;white-space:normal!important;min-width:0!important;width:100%!important;gap:2px!important;min-height:0!important;padding:1px 0!important;background:transparent!important;border:0!important}
-#boardResults .integrated-candidate .candidate-right .fit-badge>span,#boardResults .integrated-candidate .candidate-right .club-fit-trigger b{font-size:20px;line-height:1.1;font-weight:800;letter-spacing:-.035em;color:var(--ink)}
-#boardResults .integrated-candidate .candidate-right .fit-badge small,#boardResults .integrated-candidate .candidate-right .club-fit-trigger small{font-size:10px!important;line-height:1.2;letter-spacing:0!important;white-space:normal!important;color:#aebac8}
-#boardResults .integrated-candidate .candidate-metrics{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:0;margin:11px 0 9px!important;padding:10px 0!important;border-top:1px solid #343c47;border-bottom:1px solid #343c47}
-#boardResults .integrated-candidate .candidate-metrics>div{text-align:center;padding:0 3px;min-width:0}
-#boardResults .integrated-candidate .candidate-metrics small{font-size:10px!important;letter-spacing:.025em}
-#boardResults .integrated-candidate .candidate-metrics b{font-size:18px!important;line-height:1.2;color:var(--ink);font-weight:750}
-#boardResults .integrated-candidate .candidate-finance{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0!important;background:#242932;border:1px solid #39434f;border-radius:7px;padding:0;margin:0!important}
-#boardResults .integrated-candidate .candidate-finance>div{background:transparent!important;border:0!important;border-radius:0!important;padding:9px 10px!important;min-width:0;display:flex;flex-direction:column;gap:3px}
-#boardResults .integrated-candidate .candidate-finance .candidate-price+ .candidate-price{border-left:1px solid #39434f!important}
-#boardResults .integrated-candidate .candidate-finance .candidate-price small{font-size:10px!important;line-height:1.25;color:#aab9c9;letter-spacing:0!important;font-weight:650}
-#boardResults .integrated-candidate .candidate-finance .candidate-price b{font-size:16px!important;letter-spacing:-.025em;white-space:normal;overflow-wrap:anywhere}
-#boardResults .integrated-candidate .candidate-finance .value-margin{grid-column:1/-1;border-top:1px solid #39434f!important;padding:8px 10px!important}
-#boardResults .integrated-candidate .candidate-finance .value-margin .margin-label small{font-size:12px!important;font-weight:650}
-#boardResults .integrated-candidate .candidate-finance .value-margin .margin-label b{font-size:20px!important;color:#e3e8ef!important}
-#boardResults .integrated-candidate .candidate-latest{grid-column:1/-1;border-top:1px solid #39434f!important;flex-direction:row!important;align-items:baseline;flex-wrap:wrap;gap:5px 9px!important}
-#boardResults .integrated-candidate .candidate-latest small{font-size:11px;color:#aebac8}
-#boardResults .integrated-candidate .candidate-latest b{margin-left:auto;font-size:14px;font-weight:700}
-#boardResults .integrated-candidate .candidate-latest .latest-over-budget{font-size:10px;color:#ffae98}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate{display:block;overflow:hidden;padding:13px 12px!important;margin:0 0 10px!important;border:1px solid #373f4b;border-radius:10px}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-top{display:grid!important;grid-template-columns:48px minmax(0,1fr) minmax(62px,91px)!important;gap:9px;align-items:start}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-top:has(.candidate-right:empty){grid-template-columns:48px minmax(0,1fr)!important}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-top .avatar{width:48px;height:55px}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-person{min-width:0}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-person h3 button{font-size:16px;line-height:1.2;overflow-wrap:anywhere}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-person .club-line{font-size:12px;line-height:1.35;flex-wrap:wrap}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-division{font-size:10px;gap:4px;line-height:1.2;margin:3px 0}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-division .league-logo{width:16px;height:16px;flex-basis:16px}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-evidence{font-size:11px;line-height:1.3;margin:2px 0}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right{display:flex!important;grid-column:auto!important;flex-direction:column!important;align-items:flex-end!important;justify-content:flex-start!important;gap:7px!important;border:0!important;padding:0!important;min-width:0;text-align:right}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right:empty{display:none!important}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .score-trigger.fit-badge,:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .club-fit-trigger{display:flex!important;flex-direction:column!important;align-items:flex-end!important;justify-content:flex-start!important;text-align:right!important;white-space:normal!important;min-width:0!important;width:100%!important;gap:2px!important;min-height:0!important;padding:1px 0!important;background:transparent!important;border:0!important}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .fit-badge>span,:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .club-fit-trigger b{font-size:20px;line-height:1.1;font-weight:800;letter-spacing:-.035em;color:var(--ink)}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .fit-badge small,:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .club-fit-trigger small{font-size:10px!important;line-height:1.2;letter-spacing:0!important;white-space:normal!important;color:#aebac8}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-metrics{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:0;margin:11px 0 9px!important;padding:10px 0!important;border-top:1px solid #343c47;border-bottom:1px solid #343c47}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-metrics>div{text-align:center;padding:0 3px;min-width:0}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-metrics small{font-size:10px!important;letter-spacing:.025em}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-metrics b{font-size:18px!important;line-height:1.2;color:var(--ink);font-weight:750}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0!important;background:#242932;border:1px solid #39434f;border-radius:7px;padding:0;margin:0!important}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance>div{background:transparent!important;border:0!important;border-radius:0!important;padding:9px 10px!important;min-width:0;display:flex;flex-direction:column;gap:3px}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance .candidate-price+ .candidate-price{border-left:1px solid #39434f!important}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance .candidate-price small{font-size:10px!important;line-height:1.25;color:#aab9c9;letter-spacing:0!important;font-weight:650}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance .candidate-price b{font-size:16px!important;letter-spacing:-.025em;white-space:normal;overflow-wrap:anywhere}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance .value-margin{grid-column:1/-1;border-top:1px solid #39434f!important;padding:8px 10px!important}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance .value-margin .margin-label small{font-size:12px!important;font-weight:650}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance .value-margin .margin-label b{font-size:20px!important;color:#e3e8ef!important}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-latest{grid-column:1/-1;border-top:1px solid #39434f!important;flex-direction:row!important;align-items:baseline;flex-wrap:wrap;gap:5px 9px!important}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-latest small{font-size:11px;color:#aebac8}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-latest b{margin-left:auto;font-size:14px;font-weight:700}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-latest .latest-over-budget{font-size:10px;color:#ffae98}
 .candidate-action-bar{display:flex;justify-content:flex-end;align-items:stretch;gap:6px;margin-top:11px;padding-top:10px;border-top:1px solid #343c47}
 .candidate-action-bar.contextual-actions{display:grid;grid-template-columns:minmax(0,1fr) 38px}
 .candidate-action-bar.contextual-actions.can-assign{grid-template-columns:minmax(0,1fr) 38px auto}
@@ -365,4 +365,105 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
 .candidate-action-bar .candidate-incumbent{justify-content:center;white-space:normal;line-height:1.2}
 .candidate-action-bar .candidate-compare-list[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
 .candidate-action-bar .candidate-assign{color:#1a1820;background:var(--accent);border-color:var(--accent);font-weight:750}
-@media(max-width:400px){#boardResults .integrated-candidate{padding:11px 9px!important}#boardResults .integrated-candidate .candidate-top{grid-template-columns:42px minmax(0,1fr) minmax(57px,76px)!important;gap:6px}#boardResults .integrated-candidate .candidate-top:has(.candidate-right:empty){grid-template-columns:42px minmax(0,1fr)!important}#boardResults .integrated-candidate .candidate-top .avatar{width:42px;height:49px}#boardResults .integrated-candidate .candidate-person h3 button{font-size:15px}#boardResults .integrated-candidate .candidate-right .fit-badge>span,#boardResults .integrated-candidate .candidate-right .club-fit-trigger b{font-size:18px}#boardResults .integrated-candidate .candidate-right .fit-badge small,#boardResults .integrated-candidate .candidate-right .club-fit-trigger small{font-size:9px!important}#boardResults .integrated-candidate .candidate-metrics b{font-size:16px!important}.candidate-action-bar{gap:5px}.candidate-action-bar button{font-size:11px;padding:6px 7px}}
+@media(max-width:400px){:is(#boardResults,#marketResults .market-cards) .integrated-candidate{padding:11px 9px!important}:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-top{grid-template-columns:42px minmax(0,1fr) minmax(57px,76px)!important;gap:6px}:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-top:has(.candidate-right:empty){grid-template-columns:42px minmax(0,1fr)!important}:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-top .avatar{width:42px;height:49px}:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-person h3 button{font-size:15px}:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .fit-badge>span,:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .club-fit-trigger b{font-size:18px}:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .fit-badge small,:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .club-fit-trigger small{font-size:9px!important}:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-metrics b{font-size:16px!important}.candidate-action-bar{gap:5px}.candidate-action-bar button{font-size:11px;padding:6px 7px}}
+
+/* V43 — visual score bands, neutral market summary and matching mobile cards. */
+[data-score-band="low"]{--score-ink:#ff8c83}
+[data-score-band="mid"]{--score-ink:#ffc36b}
+[data-score-band="good"]{--score-ink:#79c5f5}
+[data-score-band="high"]{--score-ink:#72dca4}
+[data-score-band="elite"]{--score-ink:#c2ef7b}
+[data-score-band="unavailable"]{--score-ink:#aebac8}
+.score-trigger[data-score-band]{color:var(--score-ink)!important}
+.score-trigger[data-score-band]>span:first-child,.score-trigger[data-score-band]>span:first-child>b,:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .fit-badge[data-score-band]>span{color:var(--score-ink)!important}
+.score-hero [data-score-band],.calibrated-badge [data-score-band]{color:var(--score-ink)!important}
+.calibrated-badge b{white-space:nowrap}
+#players .market-banner{border-left:1px solid var(--edge)!important;background:#20242b;display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:7px 12px;padding:10px 12px!important}
+#players .market-banner-main{min-width:0;flex:1}
+#players .market-banner h2{font-size:18px;margin:0 0 5px}
+.market-mode-line{display:flex;align-items:center;flex-wrap:wrap;gap:5px 12px;font-size:12px;color:var(--muted)}
+.market-mode-line strong{font-size:13px;font-weight:650;color:var(--ink)}
+#players .market-context-help{margin:0}
+#players .market-context-help[open]{flex-basis:100%}
+#players .market-banner .market-applied{color:inherit!important;font-weight:400;max-width:none}
+.market-estimate-sub{display:block;color:var(--muted);font-size:11px;margin-top:4px;white-space:normal}
+.market-score-line{display:flex;align-items:center;gap:6px;font-size:11px;margin-top:6px}
+.market-score-line small{color:var(--muted);font-size:10px}
+.market-cards{display:none}
+@media(max-width:760px){#marketResults:has(>.market-cards){background:transparent!important;border:0!important;overflow:visible!important}
+#marketResults:has(>.market-cards)>table{display:none!important}
+#marketResults .market-cards{display:grid;grid-template-columns:minmax(0,1fr);gap:9px}
+#marketResults .market-cards .integrated-candidate{margin:0!important}
+#marketResults .market-cards .candidate-action-bar{justify-content:flex-end}
+#marketResults .market-cards .candidate-action-bar button{min-width:105px}
+#marketResults .market-cards .compact-calibration{background:transparent;border:0;padding:4px 0;margin-top:5px}
+#marketResults .market-cards .compact-calibration>div{display:flex;gap:6px}
+#marketResults .market-cards .compact-calibration b{font-size:16px;white-space:nowrap}
+#marketResults .market-cards .compact-calibration span{font-size:11px}
+}
+
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+
+/* V44: fixed, balanced desktop market columns; cards remain the mobile layout. */
+@media(min-width:761px){
+ #marketResults>table{table-layout:fixed;width:100%;min-width:1160px}
+ #marketResults>table :is(th,td){box-sizing:border-box;white-space:normal;min-width:0;max-width:none;overflow-wrap:break-word;padding:11px 6px}
+ #marketResults>table :is(th,td):nth-child(1){width:12%;min-width:0;max-width:none}
+ #marketResults>table :is(th,td):nth-child(2){width:15%}
+ #marketResults>table :is(th,td):nth-child(3){width:9%}
+ #marketResults>table :is(th,td):nth-child(4){width:4%}
+ #marketResults>table :is(th,td):nth-child(5){width:4%}
+ #marketResults>table :is(th,td):nth-child(6){width:5%}
+ #marketResults>table :is(th,td):nth-child(7){width:3%}
+ #marketResults>table :is(th,td):nth-child(8){width:3%}
+ #marketResults>table :is(th,td):nth-child(9){width:10%}
+ #marketResults>table :is(th,td):nth-child(10){width:12%}
+ #marketResults>table :is(th,td):nth-child(11){width:15%}
+ #marketResults>table :is(th,td):nth-child(12){width:8%}
+ #marketResults>table td:nth-child(10) .value-margin-compact{min-width:0;padding:6px}
+ #marketResults>table td:nth-child(10) .value-margin-compact .margin-label b{font-size:14px;white-space:normal}
+ #marketResults>table .compact-calibration{display:grid!important;grid-template-columns:minmax(0,1fr) 30px;max-width:100%;width:100%;min-width:0;padding:0;margin:0;border:0;background:transparent;gap:4px;align-items:center}
+ #marketResults>table .compact-calibration>div:first-child{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0}
+ #marketResults>table .compact-calibration b{font-size:17px;white-space:nowrap}
+ #marketResults>table .compact-calibration span{font-size:10px;white-space:normal;line-height:1.2}
+ #marketResults>table .compact-calibration .ui-help{min-width:0}
+ #marketResults>table .compact-calibration .ui-help[open]{grid-column:1/-1}
+ #marketResults>table .market-score-line{display:flex;gap:5px;flex-wrap:wrap;align-items:center;margin:7px 0 0}
+ #marketResults>table td:last-child button{max-width:100%;min-width:0;padding:7px 6px;font-size:11px;white-space:normal}
+ #marketResults>table .namecell{min-width:0;gap:6px}
+ #marketResults>table .namecell>div{min-width:0}
+}
+
+/* V45 — one visible recruitment score, and resilient mobile data cards. */
+#marketResults>table .score-trigger.table-score{display:inline-flex;align-items:center;gap:4px;max-width:100%;padding:4px 0;font-size:17px;font-weight:800;white-space:nowrap}
+#marketResults>table td:nth-child(11){vertical-align:middle}
+#marketResults .adjusted-score .score-help{flex-shrink:0}
+#sources,#sourceCoverage,#sources .panel,#sources .source-grid,#sources .ref-box{min-width:0;max-width:100%;box-sizing:border-box}
+#sources .coverage-heading>div,#sources .coverage-kpis>div,#sources .coverage-card,#sources .coverage-minor>span,#sources .source-grid>article{min-width:0;max-width:100%}
+#sources .coverage-kpis strong{white-space:normal;overflow-wrap:anywhere;line-height:1.15}
+#sources .coverage-kpis strong i{display:inline-block;white-space:normal;max-width:100%}
+#sources .coverage-heading,.coverage-track-title,.coverage-card header{min-width:0;flex-wrap:wrap}
+#sources .coverage-card :is(p,span,b,small,summary),#sources .coverage-notes,#sources .ref-box a{overflow-wrap:anywhere;max-width:100%}
+#sources .ref-box a{display:block;white-space:normal}
+@media(max-width:760px){
+ #sources .coverage{padding:10px!important}
+ #sources .coverage-grid,#sources .source-grid{grid-template-columns:minmax(0,1fr)!important;gap:8px}
+ #sources .coverage-heading{display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+ #sources .coverage-heading h2{font-size:19px;line-height:1.2;margin:3px 0}
+ #sources .coverage-tag{justify-self:start;white-space:normal;font-size:10px}
+ #sources .coverage-kpis,#sources .coverage-kpis.v12{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px}
+ #sources .coverage-kpis>div{padding:8px!important}
+ #sources .coverage-kpis small{min-height:0!important;font-size:10px;line-height:1.25;margin-bottom:4px}
+ #sources .coverage-kpis strong{font-size:clamp(17px,5vw,22px)}
+ #sources .coverage-kpis strong i{font-size:11px}
+ #sources .coverage-card{padding:10px!important}
+ #sources .coverage-card .league-badge{max-width:100%;min-width:0}
+ #sources .coverage-card .league-logo{width:23px;height:23px;flex-basis:23px}
+ #sources .coverage-minor{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ #sources .coverage-minor b{font-size:15px}
+ #sources .coverage-track-title{gap:5px;line-height:1.35}
+ #sources .coverage-participation{padding:7px;gap:5px}
+ #sources .coverage-notes{padding:8px}
+ #sources .valuation-audit a.text-button{white-space:normal;max-width:100%;overflow-wrap:anywhere;text-align:left}
+}
+@media(max-width:350px){#sources .coverage-kpis,#sources .coverage-kpis.v12{grid-template-columns:minmax(0,1fr)!important}}
