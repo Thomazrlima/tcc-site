@@ -6,6 +6,12 @@ export function coherentDisplayRecord(r){
 }
 export function currentMicro(r,key,verified={}){
  if(!r?.current)return null;
+ const g=r.keeper2026;
+ if(g?.valid&&g.season===2026){
+  const ratio=(a,b,f)=>Number.isFinite(a)&&Number.isFinite(b)&&b>0?f*a/b:null;
+  const stats={savesTotal:g.saves,saves:ratio(g.saves,g.minutes,90),savePct:g.savePct,cleanSheetsCount:g.cleanSheets,cleanSheetRate:ratio(g.cleanSheets,g.games,100),goalsConcededTotal:g.goalsConceded,goalsConceded:ratio(g.goalsConceded,g.games,1),passes:ratio(g.passes,g.minutes,90),passCompletion:ratio(g.accuratePasses,g.passes,100)};
+  if(key in stats)return stats[key]??null;
+ }
  const display=coherentDisplayRecord(r);let s=display.displayScope?r.espnAlternate:null;
  if(!s&&r.clubIds?.length===1){
   const k=r.clubIds[0]+'|2026|'+r.league+'|'+r.id;const q=verified[k];
