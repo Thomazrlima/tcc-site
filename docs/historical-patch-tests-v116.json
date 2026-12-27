@@ -1,0 +1,22 @@
+{
+  "rosterPatches": 10274,
+  "competitionPatches": 6443,
+  "datedPricePatches": 4809,
+  "newPriceWhereNoOriginal": 3056,
+  "priorYearPricePatches": 351,
+  "dobPatches": 3033,
+  "photoPatchURLs": 9835,
+  "descriptiveFiles": 42,
+  "descriptiveRows": 35353,
+  "illustrative2025_300k_900min_18_35_macro": {
+    "BOL1": 0,
+    "BRA3": 3,
+    "BRA4": 3,
+    "COL1": 0,
+    "ECU1": 19,
+    "MEX1": 8,
+    "URU1": 11
+  },
+  "pass": true,
+  "scope": "All patch pointers match pinned data, no dates beyond historical season, performance and score untouched. Data test only, no deployed UI test."
+}

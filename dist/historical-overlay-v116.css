@@ -1,0 +1,10 @@
+.historical-observation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.historical-observation{min-width:0;padding:12px;background:var(--surface-2,#1b2027);border:1px solid var(--line,#343e4a);border-radius:9px;display:grid;gap:8px}
+.historical-observation-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+.historical-observation-top .league-badge{max-width:100%;min-width:0}
+.historical-observation>strong{overflow-wrap:anywhere}
+.historical-observation-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;min-width:0}
+.historical-observation-metrics>div{display:flex;flex-direction:column;min-width:0;gap:4px}
+.historical-observation-metrics small,.historical-observation-value small{font-size:11px;color:#a1a9b7;overflow-wrap:anywhere}
+.historical-observation-value{display:flex;align-items:center;justify-content:space-between;gap:6px;font-weight:700;flex-wrap:wrap}
+@media(max-width:760px){.historical-observation-grid{grid-template-columns:minmax(0,1fr)}.historical-observation{max-width:100%;box-sizing:border-box}.historical-observation-metrics b{font-size:13px}}

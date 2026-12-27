@@ -1,0 +1,65 @@
+[
+  {
+    "file": "PER1-2025.json",
+    "players": 94,
+    "recortes": 94,
+    "metrics": 1417,
+    "sha256": "57b6a490907bda624553de8cdcc9d353c0b206a5245c4b51721480fb110d5777"
+  },
+  {
+    "file": "CLPD-2025.json",
+    "players": 101,
+    "recortes": 101,
+    "metrics": 1503,
+    "sha256": "31f190d1a93f25df2637683e1ad5e6cf9bccedad5a1d646c58888baa6c797a00"
+  },
+  {
+    "file": "CLPD-2024.json",
+    "players": 81,
+    "recortes": 81,
+    "metrics": 1086,
+    "sha256": "4af74ef8dc12e797bafa7c65dd327f11787a1653ff1df8a2d7c723f281efd8e3"
+  },
+  {
+    "file": "ARG-2025.json",
+    "players": 74,
+    "recortes": 132,
+    "metrics": 2141,
+    "sha256": "4d3f8133377710f2e7ac76f52d1e8983f06ec60a30eea30630ed7237e69dafd3"
+  },
+  {
+    "file": "ARG-2024.json",
+    "players": 47,
+    "recortes": 47,
+    "metrics": 676,
+    "sha256": "0ba4b9d566492075cf4a25632e8e7dff3ec2e0a34bc19268dde33a942e6c01bb"
+  },
+  {
+    "file": "BRA2-2025.json",
+    "players": 162,
+    "recortes": 162,
+    "metrics": 2326,
+    "sha256": "2473646fea5d74ad385e7dd87b2ec487f295f434638eede8c02e5c09b614c355"
+  },
+  {
+    "file": "BRA2-2024.json",
+    "players": 127,
+    "recortes": 127,
+    "metrics": 1400,
+    "sha256": "de09f0402ee2a233feffa3b4cba96ec1d2bc471be55c8cdf722561cc56d4dbf2"
+  },
+  {
+    "file": "BRA1-2025.json",
+    "players": 265,
+    "recortes": 265,
+    "metrics": 3416,
+    "sha256": "c14ee6096ed216f66a81f3595ebb446aac19063fb50b212b8216225b9bc565fa"
+  },
+  {
+    "file": "BRA1-2024.json",
+    "players": 238,
+    "recortes": 238,
+    "metrics": 2973,
+    "sha256": "de5b271cca70fe97d8b6cd8d4dc1c9b7d671e916613f49febdf70077a39cc3f6"
+  }
+]
