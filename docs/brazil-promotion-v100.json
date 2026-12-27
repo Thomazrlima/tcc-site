@@ -1,0 +1,58 @@
+{
+  "method": "Adjacent seasons, \u226512 matches in both, same persistent club, smoothed win-equivalent points share; ridge regression of next-season logit share from prior share and square and division incidence; 2024/25 temporal holdout. Selection and squad changes limit causal interpretation.",
+  "pairs": 448,
+  "transitions": {
+    "BRA2\u2192BRA1": 20,
+    "BRA1\u2192BRA2": 20,
+    "BRA2\u2192BRA3": 20,
+    "BRA3\u2192BRA4": 14,
+    "BRA3\u2192BRA2": 20,
+    "BRA4\u2192BRA3": 14
+  },
+  "validation": {
+    "2024": {
+      "n": 20,
+      "with_transition_mae": 0.05167511736272925,
+      "without_transition_mae": 0.06768729501616462
+    },
+    "2025": {
+      "n": 23,
+      "with_transition_mae": 0.06809653781481133,
+      "without_transition_mae": 0.07859000033723108
+    }
+  },
+  "relative": {
+    "BRA1": {
+      "logitStrength": 0.0,
+      "index": 1.0,
+      "interval": [
+        1.0,
+        1.0
+      ]
+    },
+    "BRA2": {
+      "logitStrength": -0.27949537172524563,
+      "index": 0.8611549934894139,
+      "interval": [
+        0.8220827428844084,
+        0.9052527036296965
+      ]
+    },
+    "BRA3": {
+      "logitStrength": -0.3337077154044643,
+      "index": 0.8346775066239168,
+      "interval": [
+        0.7767259164870123,
+        0.9170658929388692
+      ]
+    },
+    "BRA4": {
+      "logitStrength": -0.5286919503536905,
+      "index": 0.7416440429653743,
+      "interval": [
+        0.6527536135388868,
+        0.8557920578913253
+      ]
+    }
+  }
+}

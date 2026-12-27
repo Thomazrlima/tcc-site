@@ -1,0 +1,922 @@
+[
+  {
+    "league": "BRA1",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=2020&limit=1000",
+    "sha256": "3278f1a2495c8781e55e6baad2dcc76bc41d9b4d7ac32e5f51a42d6d54621594",
+    "events": 268,
+    "name": "Brazilian Serie A"
+  },
+  {
+    "league": "BRA2",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.2/scoreboard?dates=2020&limit=1000",
+    "sha256": "aabfeb73ab93f8e3840c90a33a57ea8f13d87c02822797b520b09ea2c19cbd58",
+    "events": 313,
+    "name": "Brazilian Serie B"
+  },
+  {
+    "league": "BRA3",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.3/scoreboard?dates=2020&limit=1000",
+    "sha256": "d983928ad8603f36be0a6e205da77b13eb3bd1a132eb3eff19753f85603af991",
+    "events": 192,
+    "name": "Brazilian Serie C"
+  },
+  {
+    "league": "BRA4",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.4/scoreboard?dates=2020&limit=1000",
+    "sha256": "42479c04ee717be8aae747c8cfe8604fa8dfdd77b2876ac74296ee3d660acc87",
+    "events": 0,
+    "name": "Brazilian Serie D"
+  },
+  {
+    "league": "ARG",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard?dates=2020&limit=1000",
+    "sha256": "628c31a2a89c1a7f5bd6904c796a19095ba3ce566ab3f56c6c1fdf5f46ba18f2",
+    "events": 193,
+    "name": "Argentine Liga Profesional de F\u00fatbol"
+  },
+  {
+    "league": "MEX1",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard?dates=2020&limit=1000",
+    "sha256": "4ea45a08acb0d6d1a5bed8115b96386a3e351d88fec39d3e9dc7671aec82af08",
+    "events": 324,
+    "name": "Mexican Liga BBVA MX"
+  },
+  {
+    "league": "COL1",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard?dates=2020&limit=1000",
+    "sha256": "135713a2118512de717425973d5806fa681bdca9d54110bde98dc9ca3c448d8b",
+    "events": 233,
+    "name": "Colombian Primera A"
+  },
+  {
+    "league": "CLPD",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chi.1/scoreboard?dates=2020&limit=1000",
+    "sha256": "dddb3986f4bc713b219ff87813045ddc27f486ef3552d1495c88b0604f420c53",
+    "events": 225,
+    "name": "Chilean Primera Divisi\u00f3n"
+  },
+  {
+    "league": "PER1",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/per.1/scoreboard?dates=2020&limit=1000",
+    "sha256": "3424f77825cd1214233200a902ae529ce265427076e101a0b09564a6684d4e0f",
+    "events": 285,
+    "name": "Peruvian Liga 1"
+  },
+  {
+    "league": "ECU1",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ecu.1/scoreboard?dates=2020&limit=1000",
+    "sha256": "633f81189c55b65e7e84b35292297c42a3f9c7a59003427c7aafde9090a7433c",
+    "events": 242,
+    "name": "LigaPro Ecuador"
+  },
+  {
+    "league": "BOL1",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bol.1/scoreboard?dates=2020&limit=1000",
+    "sha256": "1064f9951726475f2176370859ed5392a81659ace8875ade8f698c5585063a97",
+    "events": 182,
+    "name": "Bolivian Liga Profesional"
+  },
+  {
+    "league": "URU1",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uru.1/scoreboard?dates=2020&limit=1000",
+    "sha256": "1ce61ac289cc92adfe55e645d4b12f75200fc574a41eaa8a179fa39ac35f4139",
+    "events": 183,
+    "name": "Liga AUF Uruguaya"
+  },
+  {
+    "league": "LIB",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=2020&limit=1000",
+    "sha256": "cb0b8ae35b16500258969a11df2c020df69d6130ed257ea17713434530fa4304",
+    "events": 150,
+    "name": "CONMEBOL Libertadores"
+  },
+  {
+    "league": "SUD",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.sudamericana/scoreboard?dates=2020&limit=1000",
+    "sha256": "fbd24549c71203c66abe981476a9bd11216b3024f17f3210e3cb15397fd35f8b",
+    "events": 100,
+    "name": "CONMEBOL Sudamericana"
+  },
+  {
+    "league": "CUP",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard?dates=2020&limit=1000",
+    "sha256": "427f03fb17d33190ecde7cb3a7c9b952a4c4efe606c3efb5debb081a94e25127",
+    "events": 118,
+    "name": "Copa do Brasil"
+  },
+  {
+    "league": "CWC",
+    "year": 2020,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.cwc/scoreboard?dates=2020&limit=1000",
+    "sha256": "19aa900ed0267a86ca0cda541217b3542340938c486215f1326ce96a54ae3517",
+    "events": 0,
+    "name": "FIFA Club World Cup"
+  },
+  {
+    "league": "BRA1",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=2021&limit=1000",
+    "sha256": "4593a8eabdac49bbfc10234ef1a7e6cbd5a27b469ff1e46622cabf67fc46065e",
+    "events": 492,
+    "name": "Brazilian Serie A"
+  },
+  {
+    "league": "BRA2",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.2/scoreboard?dates=2021&limit=1000",
+    "sha256": "2abf5585ee98f7f26ff5f4daa74ea3b3f47b11de6ea764c24b6f2cc98a4170c1",
+    "events": 447,
+    "name": "Brazilian Serie B"
+  },
+  {
+    "league": "BRA3",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.3/scoreboard?dates=2021&limit=1000",
+    "sha256": "ead79e731801f194b08c27902bc1c488b324278bac12bb147da29f7ead9eee30",
+    "events": 220,
+    "name": "Brazilian Serie C"
+  },
+  {
+    "league": "BRA4",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.4/scoreboard?dates=2021&limit=1000",
+    "sha256": "42479c04ee717be8aae747c8cfe8604fa8dfdd77b2876ac74296ee3d660acc87",
+    "events": 0,
+    "name": "Brazilian Serie D"
+  },
+  {
+    "league": "ARG",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard?dates=2021&limit=1000",
+    "sha256": "9a9e64f39a69e4aa24204ec74d19da117b5f1a7b276d11782ecfee508c06751b",
+    "events": 352,
+    "name": "Argentine Liga Profesional de F\u00fatbol"
+  },
+  {
+    "league": "MEX1",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard?dates=2021&limit=1000",
+    "sha256": "be2a8781dae6b7883358e75c52f87a2d6e318cdb5976fcf4b6959be99013c62e",
+    "events": 342,
+    "name": "Mexican Liga BBVA MX"
+  },
+  {
+    "league": "COL1",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard?dates=2021&limit=1000",
+    "sha256": "d1519ac785fcf30e02262903c6389c7cb89f3c7f5f979219439d27e268d58893",
+    "events": 411,
+    "name": "Colombian Primera A"
+  },
+  {
+    "league": "CLPD",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chi.1/scoreboard?dates=2021&limit=1000",
+    "sha256": "cd578d7f7aab449d8c6db136b7722ff0addbd5ac2f42ef57a8851399090179f0",
+    "events": 354,
+    "name": "Chilean Primera Divisi\u00f3n"
+  },
+  {
+    "league": "PER1",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/per.1/scoreboard?dates=2021&limit=1000",
+    "sha256": "baeb145d9a3ba264367e75252b6320325b019a856b4db8d72b081a2ec8c5af55",
+    "events": 238,
+    "name": "Peruvian Liga 1"
+  },
+  {
+    "league": "ECU1",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ecu.1/scoreboard?dates=2021&limit=1000",
+    "sha256": "53b5b0a0d7545778f5241fd19e1e7e7c6252c534d809f55acc9e5f1996b787e7",
+    "events": 242,
+    "name": "LigaPro Ecuador"
+  },
+  {
+    "league": "BOL1",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bol.1/scoreboard?dates=2021&limit=1000",
+    "sha256": "16bb70ed8d857dffbfe457fab3bf64b5356c82d48599d62d329c95a2449ed173",
+    "events": 240,
+    "name": "Bolivian Liga Profesional"
+  },
+  {
+    "league": "URU1",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uru.1/scoreboard?dates=2021&limit=1000",
+    "sha256": "e3e80c06224205894e92ce7ffc0c267031eb19db53893aa1b3178171ab2f6853",
+    "events": 367,
+    "name": "Liga AUF Uruguaya"
+  },
+  {
+    "league": "LIB",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=2021&limit=1000",
+    "sha256": "7fd99d5218a41cbacf9a2bdf26d1c296e7bd5e530e4bed19cf6dfa8e7f0e410b",
+    "events": 160,
+    "name": "CONMEBOL Libertadores"
+  },
+  {
+    "league": "SUD",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.sudamericana/scoreboard?dates=2021&limit=1000",
+    "sha256": "646ca74198134fb498a7c64b782ffa618043fee7b5d0f3a019763f589d6bd79d",
+    "events": 162,
+    "name": "CONMEBOL Sudamericana"
+  },
+  {
+    "league": "CUP",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard?dates=2021&limit=1000",
+    "sha256": "0eeea380ff057d16b64adb1b4b35e0a0dcd7062714d67540ab551aec9725424c",
+    "events": 124,
+    "name": "Copa do Brasil"
+  },
+  {
+    "league": "CWC",
+    "year": 2021,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.cwc/scoreboard?dates=2021&limit=1000",
+    "sha256": "e3079079c674e6efdd5b79a03bb49d2367f3f0b894a8aa4d1d929e6ac4421df6",
+    "events": 8,
+    "name": "FIFA Club World Cup"
+  },
+  {
+    "league": "BRA1",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=2022&limit=1000",
+    "sha256": "8a5e938840fac626ad5338620ffdf0e78a923145d59c923c95d1e2ee6bd2b086",
+    "events": 380,
+    "name": "Brazilian Serie A"
+  },
+  {
+    "league": "BRA2",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.2/scoreboard?dates=2022&limit=1000",
+    "sha256": "beee64c9bd70a766904884d5e5e8a5941e3a0556adc993d92896170f27c5189c",
+    "events": 380,
+    "name": "Brazilian Serie B"
+  },
+  {
+    "league": "BRA3",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.3/scoreboard?dates=2022&limit=1000",
+    "sha256": "990c28158feb7aa1c8e5e32e72977216e4c798bb6f82a8f24816ad8e76aa3241",
+    "events": 216,
+    "name": "Brazilian Serie C"
+  },
+  {
+    "league": "BRA4",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.4/scoreboard?dates=2022&limit=1000",
+    "sha256": "42479c04ee717be8aae747c8cfe8604fa8dfdd77b2876ac74296ee3d660acc87",
+    "events": 0,
+    "name": "Brazilian Serie D"
+  },
+  {
+    "league": "ARG",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard?dates=2022&limit=1000",
+    "sha256": "b24cede7411dd6d62301a3079f3c9a04eaf99c7d94189e5aad05372f01109b70",
+    "events": 378,
+    "name": "Argentine Liga Profesional de F\u00fatbol"
+  },
+  {
+    "league": "MEX1",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard?dates=2022&limit=1000",
+    "sha256": "79f5972a453fe11c0d7f7499979088913e6ca9dc5c6c2ccd684b3958ebced62d",
+    "events": 342,
+    "name": "Mexican Liga BBVA MX"
+  },
+  {
+    "league": "COL1",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard?dates=2022&limit=1000",
+    "sha256": "babdf808a886e1ee04e291bd836db90f2041a65b07adf194a48a5fa319d15fd3",
+    "events": 452,
+    "name": "Colombian Primera A"
+  },
+  {
+    "league": "CLPD",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chi.1/scoreboard?dates=2022&limit=1000",
+    "sha256": "da2935b67d81369026c5c36f6abe2c82f9f2fff99c0a28c9e05e9e8ee33b122e",
+    "events": 240,
+    "name": "Chilean Primera Divisi\u00f3n"
+  },
+  {
+    "league": "PER1",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/per.1/scoreboard?dates=2022&limit=1000",
+    "sha256": "d9472527736d8ffc70d8a2421cb6a8573c0a972d7998b55676bbce0a80058c8e",
+    "events": 346,
+    "name": "Peruvian Liga 1"
+  },
+  {
+    "league": "ECU1",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ecu.1/scoreboard?dates=2022&limit=1000",
+    "sha256": "99afad721ce942bf4942df784398ac3f95353a2be7501a95f82c99063de6ee22",
+    "events": 242,
+    "name": "LigaPro Ecuador"
+  },
+  {
+    "league": "BOL1",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bol.1/scoreboard?dates=2022&limit=1000",
+    "sha256": "c86b3af621442f3119a1e8a307da2c2d1064c0ef210c971bb1c8f500a478f102",
+    "events": 365,
+    "name": "Bolivian Liga Profesional"
+  },
+  {
+    "league": "URU1",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uru.1/scoreboard?dates=2022&limit=1000",
+    "sha256": "cae013782115570a7b6c0d08fbad38d9c783d02f3dd21e38402935af6d0e2c27",
+    "events": 298,
+    "name": "Liga AUF Uruguaya"
+  },
+  {
+    "league": "LIB",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=2022&limit=1000",
+    "sha256": "c0897b9eadfaf1e431c7b84e575c5e21ad26af6c2639cbb5b5df05318e691229",
+    "events": 155,
+    "name": "CONMEBOL Libertadores"
+  },
+  {
+    "league": "SUD",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.sudamericana/scoreboard?dates=2022&limit=1000",
+    "sha256": "62a25c5b71f3ca0b9b70fe3024da0cce2398aaae0ec3e08887856b0971a0a9f7",
+    "events": 157,
+    "name": "CONMEBOL Sudamericana"
+  },
+  {
+    "league": "CUP",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard?dates=2022&limit=1000",
+    "sha256": "706f0a29536d0ebd7c5e69be091c5f2ec0af39d8bd36054c2909c684d022b5b4",
+    "events": 122,
+    "name": "Copa do Brasil"
+  },
+  {
+    "league": "CWC",
+    "year": 2022,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.cwc/scoreboard?dates=2022&limit=1000",
+    "sha256": "fb76a81c0c95bcd6d99e426ceac2b818d9f85a20b33e5e6d801767d9e5da0986",
+    "events": 8,
+    "name": "FIFA Club World Cup"
+  },
+  {
+    "league": "BRA1",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=2023&limit=1000",
+    "sha256": "c95182ffb7091f6cf7b303b7d5e13d2165355f0e644167607d4a11c7cf6e38fb",
+    "events": 380,
+    "name": "Brazilian Serie A"
+  },
+  {
+    "league": "BRA2",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.2/scoreboard?dates=2023&limit=1000",
+    "sha256": "588956743d12a1ebbde1cdce73dd99a5ba5c8cf281f3f15101e1f96ee39044f9",
+    "events": 380,
+    "name": "Brazilian Serie B"
+  },
+  {
+    "league": "BRA3",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.3/scoreboard?dates=2023&limit=1000",
+    "sha256": "fc614d9372cc4a14297d76b2f0b6b8d9150aa8760e574c683ee29ced36f7dfce",
+    "events": 216,
+    "name": "Brazilian Serie C"
+  },
+  {
+    "league": "BRA4",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.4/scoreboard?dates=2023&limit=1000",
+    "sha256": "42479c04ee717be8aae747c8cfe8604fa8dfdd77b2876ac74296ee3d660acc87",
+    "events": 0,
+    "name": "Brazilian Serie D"
+  },
+  {
+    "league": "ARG",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard?dates=2023&limit=1000",
+    "sha256": "f8ec4d069e3114f05d3164aa65ee2a49e71323fd5ff2bab17d7b550c72d9912d",
+    "events": 378,
+    "name": "Argentine Liga Profesional de F\u00fatbol"
+  },
+  {
+    "league": "MEX1",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard?dates=2023&limit=1000",
+    "sha256": "d68f922e307f53e639812aaf83f937a19fd83513a60802e80ea3d4e34f06a3df",
+    "events": 341,
+    "name": "Mexican Liga BBVA MX"
+  },
+  {
+    "league": "COL1",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard?dates=2023&limit=1000",
+    "sha256": "cdaa895d375b6d683cb90d20fd7f5566b1b04a06b35ee826b76631c31847b19e",
+    "events": 452,
+    "name": "Colombian Primera A"
+  },
+  {
+    "league": "CLPD",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chi.1/scoreboard?dates=2023&limit=1000",
+    "sha256": "e06d77669ef8ea94b7b1decce83fcf554bc83d77532bf43448ca5ba28634118f",
+    "events": 240,
+    "name": "Chilean Primera Divisi\u00f3n"
+  },
+  {
+    "league": "PER1",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/per.1/scoreboard?dates=2023&limit=1000",
+    "sha256": "ab2e79a4d85526782630236158f3e4d5c91bd3c3c1739be4b9665a51f15ba1b8",
+    "events": 344,
+    "name": "Peruvian Liga 1"
+  },
+  {
+    "league": "ECU1",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ecu.1/scoreboard?dates=2023&limit=1000",
+    "sha256": "f15286d27602e93f4fe598bde41b74bef62e412f3942d13d09220c2a7d008071",
+    "events": 242,
+    "name": "LigaPro Ecuador"
+  },
+  {
+    "league": "BOL1",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bol.1/scoreboard?dates=2023&limit=1000",
+    "sha256": "7f58136e86cd75929ff0fb1fa21153b28797e1942dec48d1c67c6430d2990021",
+    "events": 361,
+    "name": "Bolivian Liga Profesional"
+  },
+  {
+    "league": "URU1",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uru.1/scoreboard?dates=2023&limit=1000",
+    "sha256": "bedacdcf228f63ea3520b48a3b6b087678285ddfd8e2bad68fe049bf7d2aefbd",
+    "events": 300,
+    "name": "Liga AUF Uruguaya"
+  },
+  {
+    "league": "LIB",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=2023&limit=1000",
+    "sha256": "34d9ef2875607d06d016dc9b8ab0aca9b45f6495fe251bbaf72b1280678d26ee",
+    "events": 155,
+    "name": "CONMEBOL Libertadores"
+  },
+  {
+    "league": "SUD",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.sudamericana/scoreboard?dates=2023&limit=1000",
+    "sha256": "e93f2146cd62ac910bff572f8aa5477f37eef32f8459a65e3ff433be32846d7e",
+    "events": 157,
+    "name": "CONMEBOL Sudamericana"
+  },
+  {
+    "league": "CUP",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard?dates=2023&limit=1000",
+    "sha256": "30597087ee8a6b19e8d699fde614873ddc403e1c4f7c110d5453d0d0f4d80b5d",
+    "events": 122,
+    "name": "Copa do Brasil"
+  },
+  {
+    "league": "CWC",
+    "year": 2023,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.cwc/scoreboard?dates=2023&limit=1000",
+    "sha256": "dfdfa887eb335976bcc2cd6881fd5a7e4552b4bdfcc980cfeb517286f753b465",
+    "events": 14,
+    "name": "FIFA Club World Cup"
+  },
+  {
+    "league": "BRA1",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=2024&limit=1000",
+    "sha256": "8636ff1b30b80ac291363de39df069effd870b60052c7a062986952568fcdd80",
+    "events": 380,
+    "name": "Brazilian Serie A"
+  },
+  {
+    "league": "BRA2",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.2/scoreboard?dates=2024&limit=1000",
+    "sha256": "d8c30a3558e98c282df87ac2c6414c0f2b430f0ebe45aad102a0052aca01cf99",
+    "events": 380,
+    "name": "Brazilian Serie B"
+  },
+  {
+    "league": "BRA3",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.3/scoreboard?dates=2024&limit=1000",
+    "sha256": "94574e869a27bc1a4040078ef8d3bf0cbe033fd05718a114f4bad2583dabdd02",
+    "events": 216,
+    "name": "Brazilian Serie C"
+  },
+  {
+    "league": "BRA4",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.4/scoreboard?dates=2024&limit=1000",
+    "sha256": "42479c04ee717be8aae747c8cfe8604fa8dfdd77b2876ac74296ee3d660acc87",
+    "events": 0,
+    "name": "Brazilian Serie D"
+  },
+  {
+    "league": "ARG",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard?dates=2024&limit=1000",
+    "sha256": "11929912326e1f280989b7968fddf11e7774a90473e5962e7deeb4f2fd0e8741",
+    "events": 378,
+    "name": "Argentine Liga Profesional de F\u00fatbol"
+  },
+  {
+    "league": "MEX1",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard?dates=2024&limit=1000",
+    "sha256": "634cd29a7ca0e629befdae62b98687d038819855749ff7fd43ddb932ca659f8e",
+    "events": 340,
+    "name": "Mexican Liga BBVA MX"
+  },
+  {
+    "league": "COL1",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard?dates=2024&limit=1000",
+    "sha256": "a3f5f595eac56579e77a9a6ff9384a188437d82e2eefe5cf921169c8aabd64b6",
+    "events": 432,
+    "name": "Colombian Primera A"
+  },
+  {
+    "league": "CLPD",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chi.1/scoreboard?dates=2024&limit=1000",
+    "sha256": "977fb0c613ab618799ea2328651d0fcb6f86c913a2a9027b79afd802a48f7ba2",
+    "events": 240,
+    "name": "Chilean Primera Divisi\u00f3n"
+  },
+  {
+    "league": "PER1",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/per.1/scoreboard?dates=2024&limit=1000",
+    "sha256": "aa1142683541a1ef42cc0f67d671b844b6a043b6c3bf1ea683023219bedcd4a8",
+    "events": 306,
+    "name": "Peruvian Liga 1"
+  },
+  {
+    "league": "ECU1",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ecu.1/scoreboard?dates=2024&limit=1000",
+    "sha256": "b88716efd3c803fd7634d360c2befe8695be2163130bf9b6b0a22485a00bfcdf",
+    "events": 242,
+    "name": "LigaPro Ecuador"
+  },
+  {
+    "league": "BOL1",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bol.1/scoreboard?dates=2024&limit=1000",
+    "sha256": "909f8a10f5c4d84fdda97355eb7da8e68b26af448e0ef9be1d865df7ae7d9969",
+    "events": 319,
+    "name": "Bolivian Liga Profesional"
+  },
+  {
+    "league": "URU1",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uru.1/scoreboard?dates=2024&limit=1000",
+    "sha256": "ea3dbf5467cc92e2ac628256faf296a50070672c79da6995c696de3f261c0375",
+    "events": 297,
+    "name": "Liga AUF Uruguaya"
+  },
+  {
+    "league": "LIB",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=2024&limit=1000",
+    "sha256": "9184c473fbdf770d55f8655cb5fddab33b852699bd599b83d374bdb1ac6fe1b8",
+    "events": 155,
+    "name": "CONMEBOL Libertadores"
+  },
+  {
+    "league": "SUD",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.sudamericana/scoreboard?dates=2024&limit=1000",
+    "sha256": "f7b735863f7d827214473215fd9621fdb1dad338e387cb8d70559964eb906c55",
+    "events": 157,
+    "name": "CONMEBOL Sudamericana"
+  },
+  {
+    "league": "CUP",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard?dates=2024&limit=1000",
+    "sha256": "05428259d6877132a7420d77ad99acb4f843644bc18b543a56a136351eb50150",
+    "events": 122,
+    "name": "Copa do Brasil"
+  },
+  {
+    "league": "CWC",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.cwc/scoreboard?dates=2024&limit=1000",
+    "sha256": "8d854f681d1d8fe7dd10c40f6cd92f8a4b08e98dae65e2f3725215e14e1b84d5",
+    "events": 0,
+    "name": "FIFA Club World Cup"
+  },
+  {
+    "league": "IC",
+    "year": 2024,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.intercontinental_cup/scoreboard?dates=2024&limit=1000",
+    "sha256": "4732b83f0538d0bada7a8473107c10f471c8c3fad42d35ea4c682043e68341f6",
+    "events": 5,
+    "name": "FIFA Intercontinental Cup"
+  },
+  {
+    "league": "BRA1",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=2025&limit=1000",
+    "sha256": "d68338c687dee3e69b24ee71ffbc9de7bae636a2f3d970f168e0169cb3f7a515",
+    "events": 380,
+    "name": "Brazilian Serie A"
+  },
+  {
+    "league": "BRA2",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.2/scoreboard?dates=2025&limit=1000",
+    "sha256": "17344b25d0cfec2f48dc47dbd73c25d8c11658f54746023efdaa6752a87127fa",
+    "events": 380,
+    "name": "Brazilian Serie B"
+  },
+  {
+    "league": "BRA3",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.3/scoreboard?dates=2025&limit=1000",
+    "sha256": "4cdf23acfd738673594026e1bc55cbb14e7b518d4bfb546928ca7b65fdbf3a72",
+    "events": 216,
+    "name": "Brazilian Serie C"
+  },
+  {
+    "league": "BRA4",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.4/scoreboard?dates=2025&limit=1000",
+    "sha256": "42479c04ee717be8aae747c8cfe8604fa8dfdd77b2876ac74296ee3d660acc87",
+    "events": 0,
+    "name": "Brazilian Serie D"
+  },
+  {
+    "league": "ARG",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard?dates=2025&limit=1000",
+    "sha256": "753f30fedb389d6035b3feb11fce9b786e51ae711bdf63820db157886eabdb68",
+    "events": 510,
+    "name": "Argentine Liga Profesional de F\u00fatbol"
+  },
+  {
+    "league": "MEX1",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard?dates=2025&limit=1000",
+    "sha256": "0cadc46b106f48439228c3304c7f31a8e5a5153bbd4a73baa8a76827933d8869",
+    "events": 340,
+    "name": "Mexican Liga BBVA MX"
+  },
+  {
+    "league": "COL1",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard?dates=2025&limit=1000",
+    "sha256": "e015181c1273e8cb77095425418d3df74bcfd15f28ab8aea9eaf4377c746caf8",
+    "events": 452,
+    "name": "Colombian Primera A"
+  },
+  {
+    "league": "CLPD",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chi.1/scoreboard?dates=2025&limit=1000",
+    "sha256": "85187ce0e53fce5c58734bf70648ea83b8960bfd17b8844e0666fb2447165904",
+    "events": 240,
+    "name": "Chilean Primera Divisi\u00f3n"
+  },
+  {
+    "league": "PER1",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/per.1/scoreboard?dates=2025&limit=1000",
+    "sha256": "3baf5a4cc04cefa2d96e9031fa9e60a5dc92465b49f15c91aa04e1957c1ab5d5",
+    "events": 346,
+    "name": "Peruvian Liga 1"
+  },
+  {
+    "league": "ECU1",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ecu.1/scoreboard?dates=2025&limit=1000",
+    "sha256": "0a316ec63f367fecfd3d7b4bbbb5ef0293f68fdffb04207af036212fbdd36b3e",
+    "events": 312,
+    "name": "LigaPro Ecuador"
+  },
+  {
+    "league": "BOL1",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bol.1/scoreboard?dates=2025&limit=1000",
+    "sha256": "dce91f1ba91610e6ac86881bf5a9b5b1a5788eac4743009c507bf6e37de208ed",
+    "events": 240,
+    "name": "Bolivian Liga Profesional"
+  },
+  {
+    "league": "URU1",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uru.1/scoreboard?dates=2025&limit=1000",
+    "sha256": "06406f71f568d304c495a79dfb11d6907b5f496636571c588d78c203faccd55b",
+    "events": 300,
+    "name": "Liga AUF Uruguaya"
+  },
+  {
+    "league": "LIB",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=2025&limit=1000",
+    "sha256": "c13aae5df104ae8cb2a3e919a674a376b17ffbe175397d4c2e5c4de15fb8a85f",
+    "events": 155,
+    "name": "CONMEBOL Libertadores"
+  },
+  {
+    "league": "SUD",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.sudamericana/scoreboard?dates=2025&limit=1000",
+    "sha256": "edf11c928f82fb3bd5706a650153ceff7109d3f28d9fd64043db156325adfb87",
+    "events": 157,
+    "name": "CONMEBOL Sudamericana"
+  },
+  {
+    "league": "CUP",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard?dates=2025&limit=1000",
+    "sha256": "6fb000074c9620ae149797b470772d8b0c750b99f1e2046b9fc8e8a9988d431d",
+    "events": 122,
+    "name": "Copa do Brasil"
+  },
+  {
+    "league": "CWC",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.cwc/scoreboard?dates=2025&limit=1000",
+    "sha256": "bbcb66b9394f360c456b4bd93b179bc8d18fbe0bf64ebdc32cab9891dc940a9c",
+    "events": 64,
+    "name": "FIFA Club World Cup"
+  },
+  {
+    "league": "IC",
+    "year": 2025,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.intercontinental_cup/scoreboard?dates=2025&limit=1000",
+    "sha256": "ea964db08361b384c8009a1622c60c8f9fa3c271fe106650d428da3096de0642",
+    "events": 5,
+    "name": "FIFA Intercontinental Cup"
+  },
+  {
+    "league": "BRA1",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=2026&limit=1000",
+    "sha256": "c162ee40fe205240e27ab106a6f051b83551f587dd4a4142ba8818e18d39a7be",
+    "events": 383,
+    "name": "Brazilian Serie A"
+  },
+  {
+    "league": "BRA2",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.2/scoreboard?dates=2026&limit=1000",
+    "sha256": "5b4897aed23518fc698164f76802adc664ee3eec8a77cc74f8e5cb6f166a76df",
+    "events": 384,
+    "name": "Brazilian Serie B"
+  },
+  {
+    "league": "BRA3",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.3/scoreboard?dates=2026&limit=1000",
+    "sha256": "5126187971ed26d5b0d73c0f69d4b72cd001ebec930f5d1b05030f1dc32288ca",
+    "events": 0,
+    "name": "Brazilian Serie C"
+  },
+  {
+    "league": "BRA4",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.4/scoreboard?dates=2026&limit=1000",
+    "sha256": "42479c04ee717be8aae747c8cfe8604fa8dfdd77b2876ac74296ee3d660acc87",
+    "events": 0,
+    "name": "Brazilian Serie D"
+  },
+  {
+    "league": "ARG",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard?dates=2026&limit=1000",
+    "sha256": "6ee315d224c2412c3096158b2fb1f997cac8ae7f220814c31b745849c8e9bbaa",
+    "events": 510,
+    "name": "Argentine Liga Profesional de F\u00fatbol"
+  },
+  {
+    "league": "MEX1",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard?dates=2026&limit=1000",
+    "sha256": "0bc0a9c7e05ceb6c4bb01672c8eb9b5396060dda4f9059d4815b90c899a9ca89",
+    "events": 334,
+    "name": "Mexican Liga BBVA MX"
+  },
+  {
+    "league": "COL1",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard?dates=2026&limit=1000",
+    "sha256": "bc72e84b1e0c460c9a0666d40f60db8424b63306769e1e19136f4ed1721e75eb",
+    "events": 420,
+    "name": "Colombian Primera A"
+  },
+  {
+    "league": "CLPD",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chi.1/scoreboard?dates=2026&limit=1000",
+    "sha256": "d2d53a23d0ee9236a7b3f28f5aa042c19369ae566de0677ceb8507bbfff98d8e",
+    "events": 240,
+    "name": "Chilean Primera Divisi\u00f3n"
+  },
+  {
+    "league": "PER1",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/per.1/scoreboard?dates=2026&limit=1000",
+    "sha256": "f4beb7c4e6201b92147f601628fcab752bb129638b9d6581fdf5440b14a5750e",
+    "events": 310,
+    "name": "Peruvian Liga 1"
+  },
+  {
+    "league": "ECU1",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ecu.1/scoreboard?dates=2026&limit=1000",
+    "sha256": "693071767a3ca265fb2a2ea4d2c473728cd066946060a070d2ea754d99124478",
+    "events": 312,
+    "name": "LigaPro Ecuador"
+  },
+  {
+    "league": "BOL1",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bol.1/scoreboard?dates=2026&limit=1000",
+    "sha256": "f8adacb970e8f67892a361660de834a96dd677f9c6d9ac78e1354f63953d07d7",
+    "events": 240,
+    "name": "Bolivian Liga Profesional"
+  },
+  {
+    "league": "URU1",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uru.1/scoreboard?dates=2026&limit=1000",
+    "sha256": "1519a93d7d09807c76a677d385bdfa6a7dcbde2e7b93787fac75cff42186fdd7",
+    "events": 300,
+    "name": "Liga AUF Uruguaya"
+  },
+  {
+    "league": "LIB",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=2026&limit=1000",
+    "sha256": "fd84e6b29956728c1cde8e1df4d6fb5d69aac48c7471a2978c05347fddcb0310",
+    "events": 155,
+    "name": "CONMEBOL Libertadores"
+  },
+  {
+    "league": "SUD",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.sudamericana/scoreboard?dates=2026&limit=1000",
+    "sha256": "c29e2856fd2c0a3bdea3510da5a36939908aa512d51eb2468cad8f471d133f37",
+    "events": 157,
+    "name": "CONMEBOL Sudamericana"
+  },
+  {
+    "league": "CUP",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard?dates=2026&limit=1000",
+    "sha256": "4e2323936471720d194dbd8918390bf0dbde92212893b020747f7d39e6e06c26",
+    "events": 155,
+    "name": "Copa do Brasil"
+  },
+  {
+    "league": "CWC",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.cwc/scoreboard?dates=2026&limit=1000",
+    "sha256": "8d854f681d1d8fe7dd10c40f6cd92f8a4b08e98dae65e2f3725215e14e1b84d5",
+    "events": 0,
+    "name": "FIFA Club World Cup"
+  },
+  {
+    "league": "IC",
+    "year": 2026,
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.intercontinental_cup/scoreboard?dates=2026&limit=1000",
+    "sha256": "0f6aac81558a3c6662f0485396844855bbeaee4e08c486e0090c065959792e76",
+    "events": 5,
+    "name": "FIFA Intercontinental Cup"
+  }
+]

@@ -1,0 +1,6 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {test} from 'node:test';
+const read=f=>JSON.parse(fs.readFileSync(new URL('../docs/'+f+'.json',import.meta.url)));
+const q=read('league-strength-v100'),p=read('brazil-promotion-v100'),x=read('player-translation-strength-v100'),j=read('joint-negative-v100');
+test('all 12 leagues reported with Brazil A anchor and match-model temporal validation',()=>{assert.equal(Object.keys(q.strength).length,12);assert.equal(q.strength.BRA1.asof2026,1);assert.equal(q.rows,29493);for(const y of ['2025','2026'])assert(q.validation[y].cross_league.log_loss<q.validation[y].home_only.log_loss);assert.equal(q.strength.MEX1.cross_matches_development,4)});
+test('independent promotion study preserves observed ordering; joint model failure recorded',()=>{assert(p.relative.BRA2.index>p.relative.BRA3.index&&p.relative.BRA3.index>p.relative.BRA4.index);for(const z of Object.values(p.validation))assert(z.with_transition_mae<z.without_transition_mae);assert(j.candidates.every(c=>!c.domestic_order))});
+test('do not use common match factor for player production when validation worsens',()=>{for(const z of Object.values(x.metrics))assert(z.test.core_fixed_factor_holdout.common_match_strength>z.test.core_fixed_factor_holdout.expanded)});

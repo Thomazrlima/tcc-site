@@ -1,0 +1,2282 @@
+{
+  "method": "Weighted regularized Bradley-Terry fractional win score (win=1, draw=.5, loss=0); team and division difference + home advantage; league index=2×expected neutral win-equivalent share of equally weighted mean fitted club ability (2025 membership) against Brazil A mean, equal=1, not a multiplier for assists. Older seasons downweighted with 3y half-life. 2020–23 train, 2024 tune, 2025 & 2026 rolling holdout; 2026 factors use through 2025. Cup matches classify by exact ESPN domestic season; CBF D exact unique name across linked cups. No extra time/shootout, unclassified opponents left out; selection bias remains, especially Mexican bridge and Série D.",
+  "rows": 29493,
+  "rows_by_year": {
+    "2020": 3337,
+    "2021": 4571,
+    "2022": 4454,
+    "2023": 4466,
+    "2024": 4361,
+    "2025": 4541,
+    "2026": 3763
+  },
+  "rows_by_competition": {
+    "MEX1": 2299,
+    "ARG": 2699,
+    "BOL1": 1914,
+    "LIB": 780,
+    "CLPD": 1779,
+    "COL1": 2851,
+    "PER1": 2161,
+    "SUD": 788,
+    "CUP": 673,
+    "ECU1": 1834,
+    "URU1": 2037,
+    "BRA2": 2664,
+    "BRA1": 2659,
+    "BRA3": 1276,
+    "BRA4": 3073,
+    "CWC": 3,
+    "IC": 3
+  },
+  "unclassified_skips": {
+    "CUP": 211,
+    "CWC": 90,
+    "IC": 12,
+    "LIB": 304,
+    "SUD": 258
+  },
+  "cbf_cup_crosswalk": [
+    {
+      "year": 2026,
+      "cbf": "Santa Cruz / PE",
+      "espnId": "4929",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Maranhão / MA",
+      "espnId": "9303",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Paysandu / PA",
+      "espnId": "15424",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Volta Redonda / RJ",
+      "espnId": "4806",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Ferroviária / SP",
+      "espnId": "17326",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Barra / SC",
+      "espnId": "131708",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Anápolis / GO",
+      "espnId": "18424",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Botafogo Pb / PB",
+      "espnId": "17317",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Guarani / SP",
+      "espnId": "3448",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Ypiranga / RS",
+      "espnId": "4935",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Maringá / PR",
+      "espnId": "17715",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Confiança / SE",
+      "espnId": "4875",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Figueirense / SC",
+      "espnId": "3461",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Amazonas / AM",
+      "espnId": "21888",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2026,
+      "cbf": "Itabaiana / SE",
+      "espnId": "6214",
+      "basis": "unique exact CBF C roster and Copa do Brasil 2026 name; not mapped A/B"
+    },
+    {
+      "year": 2020,
+      "cbf": "Afogados / PE",
+      "espnId": "20289",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Bahia de Feira / BA",
+      "espnId": "17312",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "ABC / RN",
+      "espnId": "9965",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Galvez / AC",
+      "espnId": "18190",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Toledo / PR",
+      "espnId": "22270",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Novorizontino / SP",
+      "espnId": "18127",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Brasiliense / DF",
+      "espnId": "9968",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Moto Club / MA",
+      "espnId": "4908",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Bangu / RJ",
+      "espnId": "10265",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Ferroviária / SP",
+      "espnId": "18126",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Independente / PA",
+      "espnId": "17721",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Bragantino / PA",
+      "espnId": "19398",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Águia Negra / MS",
+      "espnId": "9300",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Aquidauanense / MS",
+      "espnId": "21552",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Vilhenense / RO",
+      "espnId": "21554",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Fast Clube / AM",
+      "espnId": "18431",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Altos / PI",
+      "espnId": "18433",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Palmas / TO",
+      "espnId": "9596",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Coruripe / AL",
+      "espnId": "7496",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Treze / PB",
+      "espnId": "4902",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Esportivo / RS",
+      "espnId": "4904",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Jaraguá / GO",
+      "espnId": "20900",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Picos / PI",
+      "espnId": "20895",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Castanhal / PA",
+      "espnId": "19962",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Porto Velho / RO",
+      "espnId": "20897",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "ABC / RN",
+      "espnId": "9965",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Nova Mutum / MT",
+      "espnId": "20902",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Galvez / AC",
+      "espnId": "18190",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Boavista / RJ",
+      "espnId": "900",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Brasiliense / DF",
+      "espnId": "9968",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Moto Club / MA",
+      "espnId": "4908",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Retrô / PE",
+      "espnId": "20896",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Águia Negra / MS",
+      "espnId": "9300",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Caldense / MG",
+      "espnId": "17318",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Cianorte / PR",
+      "espnId": "4909",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Juazeirense / BA",
+      "espnId": "18191",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Joinville / SC",
+      "espnId": "13143",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Guarany / CE",
+      "espnId": "7387",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Penarol / AM",
+      "espnId": "8407",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Cascavel / PR",
+      "espnId": "20898",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Goianesia / GO",
+      "espnId": "17329",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Murici / AL",
+      "espnId": "17722",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Rio Branco / ES",
+      "espnId": "17319",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Palmas / TO",
+      "espnId": "9596",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Madureira / RJ",
+      "espnId": "4786",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2021,
+      "cbf": "Uberlândia / MG",
+      "espnId": "9460",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Lagarto / SE",
+      "espnId": "17332",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Humaitá / AC",
+      "espnId": "21385",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Bahia de Feira / BA",
+      "espnId": "17312",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Castanhal / PA",
+      "espnId": "19962",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Porto Velho / RO",
+      "espnId": "20897",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Gremio Anapolis / GO",
+      "espnId": "21388",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Pouso Alegre / MG",
+      "espnId": "20852",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "URT / MG",
+      "espnId": "18399",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Globo / RN",
+      "espnId": "17712",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Moto Club / MA",
+      "espnId": "4908",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Brasiliense / DF",
+      "espnId": "9968",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Ferroviária / SP",
+      "espnId": "18126",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Oeste / SP",
+      "espnId": "10263",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Azuriz / PR",
+      "espnId": "21384",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Juazeirense / BA",
+      "espnId": "18191",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Rio Branco / AC",
+      "espnId": "17319",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Icasa / CE",
+      "espnId": "10983",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Costa Rica / MS",
+      "espnId": "21383",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Paraná / PR",
+      "espnId": "3453",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Cascavel / PR",
+      "espnId": "20898",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Nova Venecia / ES",
+      "espnId": "21386",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Trem / AP",
+      "espnId": "21553",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Real Noroeste / ES",
+      "espnId": "17751",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Nova Iguaçu / RJ",
+      "espnId": "6087",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Tocantinópolis / TO",
+      "espnId": "18192",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "ASA / AL",
+      "espnId": "6196",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Tuna Luso / PA",
+      "espnId": "21389",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2022,
+      "cbf": "Ceilândia / DF",
+      "espnId": "6219",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Resende / RJ",
+      "espnId": "9177",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Bahia de Feira / BA",
+      "espnId": "17312",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Humaitá / AC",
+      "espnId": "21385",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Santa Cruz / PE",
+      "espnId": "4929",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Aguia de Maraba / PA",
+      "espnId": "15562",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Brasiliense / DF",
+      "espnId": "9968",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Iguatu / CE",
+      "espnId": "21865",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Ferroviário / CE",
+      "espnId": "21901",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Retrô / PE",
+      "espnId": "20896",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Cordino / MA",
+      "espnId": "18961",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Princesa do Solimões / AM",
+      "espnId": "17336",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Parnahyba / PI",
+      "espnId": "7506",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Trem / AP",
+      "espnId": "21553",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Real Noroeste / ES",
+      "espnId": "17751",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Caucaia / CE",
+      "espnId": "20291",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Maringá / PR",
+      "espnId": "17715",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Nova Iguaçu / RJ",
+      "espnId": "6087",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Tocantinópolis / TO",
+      "espnId": "18192",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "ASA / AL",
+      "espnId": "6196",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Tuna Luso / PA",
+      "espnId": "21389",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Ceilândia / DF",
+      "espnId": "6219",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Camboriu / SC",
+      "espnId": "21866",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Real Ariquemes / RO",
+      "espnId": "18960",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Falcon / SE",
+      "espnId": "21867",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2023,
+      "cbf": "Jacuipense / BA",
+      "espnId": "17713",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Treze / PB",
+      "espnId": "4902",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Humaitá / AC",
+      "espnId": "21385",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Porto Velho / RO",
+      "espnId": "20897",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Maranhão / MA",
+      "espnId": "9303",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Aguia de Maraba / PA",
+      "espnId": "15562",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Moto Club / MA",
+      "espnId": "4908",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Brasiliense / DF",
+      "espnId": "9968",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Itabuna / BA",
+      "espnId": "22192",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Manauara / AM",
+      "espnId": "22194",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Iguatu / CE",
+      "espnId": "21865",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Retrô / PE",
+      "espnId": "20896",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Anápolis / GO",
+      "espnId": "18424",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Rio Branco / AC",
+      "espnId": "17319",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Capital / TO",
+      "espnId": "22190",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Costa Rica / MS",
+      "espnId": "21383",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Cascavel / PR",
+      "espnId": "20898",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Trem / AP",
+      "espnId": "21553",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Real Noroeste / ES",
+      "espnId": "17751",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Audax Rio / RJ",
+      "espnId": "15502",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Nova Iguaçu / RJ",
+      "espnId": "6087",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Tocantinópolis / TO",
+      "espnId": "18192",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "ASA / AL",
+      "espnId": "6196",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Agua Santa / SP",
+      "espnId": "18128",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Maringa / PR",
+      "espnId": "17715",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Real Brasília / DF",
+      "espnId": "20894",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Jacuipense / BA",
+      "espnId": "17713",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2024,
+      "cbf": "Itabaiana / SE",
+      "espnId": "6214",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Manaus / AM",
+      "espnId": "18959",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Humaitá / AC",
+      "espnId": "21385",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Portuguesa / SP",
+      "espnId": "4773",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Sampaio Corrêa / MA",
+      "espnId": "4873",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Pouso Alegre / MG",
+      "espnId": "20852",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Maranhão / MA",
+      "espnId": "9303",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Aguia de Maraba / PA",
+      "espnId": "15562",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Boavista / RJ",
+      "espnId": "900",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Independência / AC",
+      "espnId": "22559",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Ferroviário / CE",
+      "espnId": "21901",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Inter de Limeira / SP",
+      "espnId": "18963",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Parnahyba / PI",
+      "espnId": "7506",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Jequié / BA",
+      "espnId": "22560",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Santa Cruz de Natal / RN",
+      "espnId": "19961",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Maracana / CE",
+      "espnId": "22561",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Cascavel / PR",
+      "espnId": "20898",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Trem / AP",
+      "espnId": "21553",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Altos / PI",
+      "espnId": "18433",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Tocantinópolis / TO",
+      "espnId": "18192",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "ASA / AL",
+      "espnId": "6196",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Aparecidense / GO",
+      "espnId": "18188",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Nova Iguaçu / RJ",
+      "espnId": "6087",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Tuna Luso / PA",
+      "espnId": "21389",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Sampaio / RR",
+      "espnId": "22189",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2025,
+      "cbf": "Ceilândia / DF",
+      "espnId": "6219",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Mixto / MT",
+      "espnId": "15559",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Monte Roraima / RR",
+      "espnId": "131682",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Ivinhema / MS",
+      "espnId": "18195",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Serra Branca / PB",
+      "espnId": "131680",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Tombense / MG",
+      "espnId": "17339",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Trem / AP",
+      "espnId": "21553",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Altos / PI",
+      "espnId": "18433",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Tuna Luso / PA",
+      "espnId": "21389",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Capital / DF",
+      "espnId": "22190",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Jacuipense / BA",
+      "espnId": "17713",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Galvez / AC",
+      "espnId": "18190",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Nova Iguaçu / RJ",
+      "espnId": "6087",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "CSA / AL",
+      "espnId": "7531",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Aguia de Maraba / PA",
+      "espnId": "15562",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Azuriz / PR",
+      "espnId": "21384",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Independência / AC",
+      "espnId": "22559",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Retrô / PE",
+      "espnId": "20896",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Laguna / RN",
+      "espnId": "131672",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Oratório / AP",
+      "espnId": "15557",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "ASA / AL",
+      "espnId": "6196",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Madureira / RJ",
+      "espnId": "4786",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Uberlândia / MG",
+      "espnId": "9460",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Velo Clube / SP",
+      "espnId": "22487",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Manaus / AM",
+      "espnId": "18959",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Iape / MA",
+      "espnId": "131684",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "ABC / RN",
+      "espnId": "9965",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Tirol / CE",
+      "espnId": "131678",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Tocantinopolis / TO",
+      "espnId": "18192",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Manauara / AM",
+      "espnId": "22194",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Joinville / SC",
+      "espnId": "13143",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Juazeirense / BA",
+      "espnId": "18191",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Maracana / CE",
+      "espnId": "22561",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Sampaio / RR",
+      "espnId": "22189",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2026,
+      "cbf": "Ceilândia / DF",
+      "espnId": "6219",
+      "basis": "unique exact normalized club name in CBF D + Copa do Brasil, not mapped to A/B/C"
+    },
+    {
+      "year": 2020,
+      "cbf": "Floresta / CE",
+      "espnId": "18958",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Bare / RR",
+      "espnId": "131671",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Globo / RN",
+      "espnId": "17712",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Marcílio Dias / SC",
+      "espnId": "21864",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Caldense / MG",
+      "espnId": "17318",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Ji-paraná / RO",
+      "espnId": "22191",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Joinville / SC",
+      "espnId": "13143",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Mirassol / SP",
+      "espnId": "9169",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Salgueiro / PE",
+      "espnId": "1361",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Cascavel / PR",
+      "espnId": "20898",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Goianesia / GO",
+      "espnId": "17329",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Real Noroeste / ES",
+      "espnId": "17751",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Villa Nova / MG",
+      "espnId": "4910",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Tocantinópolis / TO",
+      "espnId": "18192",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Aparecidense / GO",
+      "espnId": "18188",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2020,
+      "cbf": "Itabaiana / SE",
+      "espnId": "6214",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Bahia de Feira / BA",
+      "espnId": "17312",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Santo André / SP",
+      "espnId": "17720",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "São Bento / SP",
+      "espnId": "6083",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Bangu / RJ",
+      "espnId": "10265",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Inter de Limeira / SP",
+      "espnId": "18963",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Marcílio Dias / SC",
+      "espnId": "21864",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Aquidauanense / MS",
+      "espnId": "21552",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Fast Clube / AM",
+      "espnId": "18431",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Caucaia / CE",
+      "espnId": "20291",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Tocantinópolis / TO",
+      "espnId": "18192",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "ASA / AL",
+      "espnId": "6196",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Aparecidense / GO",
+      "espnId": "18188",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Boa / MG",
+      "espnId": "15560",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Sampaio / RR",
+      "espnId": "22189",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Real Ariquemes / RO",
+      "espnId": "18960",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2021,
+      "cbf": "Itabaiana / SE",
+      "espnId": "6214",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2022,
+      "cbf": "Afogados / PE",
+      "espnId": "20289",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2022,
+      "cbf": "Santa Cruz / PE",
+      "espnId": "4929",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2022,
+      "cbf": "Santo André / SP",
+      "espnId": "17720",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2022,
+      "cbf": "CSE / AL",
+      "espnId": "130864",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2022,
+      "cbf": "Anápolis / GO",
+      "espnId": "18424",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2022,
+      "cbf": "Inter de Limeira / SP",
+      "espnId": "18963",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2022,
+      "cbf": "Retrô / PE",
+      "espnId": "20896",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2022,
+      "cbf": "Marcílio Dias / SC",
+      "espnId": "21864",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2022,
+      "cbf": "Caldense / MG",
+      "espnId": "17318",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2022,
+      "cbf": "Cianorte / PR",
+      "espnId": "4909",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2022,
+      "cbf": "Sao Bernardo / SP",
+      "espnId": "11268",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2022,
+      "cbf": "Amazonas / AM",
+      "espnId": "21888",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2022,
+      "cbf": "Jacuipense / BA",
+      "espnId": "17713",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2023,
+      "cbf": "XV de Piracicaba / SP",
+      "espnId": "17081",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2023,
+      "cbf": "Maranhão / MA",
+      "espnId": "9303",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2023,
+      "cbf": "Santo André / SP",
+      "espnId": "17720",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2023,
+      "cbf": "Globo / RN",
+      "espnId": "17712",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2023,
+      "cbf": "Anápolis / GO",
+      "espnId": "18424",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2023,
+      "cbf": "Inter de Limeira / SP",
+      "espnId": "18963",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2023,
+      "cbf": "Cascavel / PR",
+      "espnId": "20898",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2023,
+      "cbf": "Novo Hamburgo / RS",
+      "espnId": "7388",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2024,
+      "cbf": "Mixto / MT",
+      "espnId": "15559",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2024,
+      "cbf": "Manaus / AM",
+      "espnId": "18959",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2024,
+      "cbf": "Pouso Alegre / MG",
+      "espnId": "20852",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2024,
+      "cbf": "Santo André / SP",
+      "espnId": "17720",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2024,
+      "cbf": "Barra / SC",
+      "espnId": "131708",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2024,
+      "cbf": "CSE / AL",
+      "espnId": "130864",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2024,
+      "cbf": "Princesa do Solimões / AM",
+      "espnId": "17336",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2024,
+      "cbf": "Inter de Limeira / SP",
+      "espnId": "18963",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2024,
+      "cbf": "Juazeirense / BA",
+      "espnId": "18191",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2024,
+      "cbf": "Santa Cruz de Natal / RN",
+      "espnId": "19961",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2024,
+      "cbf": "Maracana / CE",
+      "espnId": "22561",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2024,
+      "cbf": "Altos / PI",
+      "espnId": "18433",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2024,
+      "cbf": "Novo Hamburgo / RS",
+      "espnId": "7388",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Treze / PB",
+      "espnId": "4902",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Mixto / MT",
+      "espnId": "15559",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Santa Cruz / PE",
+      "espnId": "4929",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Porto Vitória / ES",
+      "espnId": "131687",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Azuriz / PR",
+      "espnId": "21384",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Barra / SC",
+      "espnId": "131708",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Manauara / AM",
+      "espnId": "22194",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Iguatu / CE",
+      "espnId": "21865",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Marcílio Dias / SC",
+      "espnId": "21864",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Juazeirense / BA",
+      "espnId": "18191",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Joinville / SC",
+      "espnId": "13143",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Marica / RJ",
+      "espnId": "21387",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Goianesia / GO",
+      "espnId": "17329",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Penedense / AL",
+      "espnId": "131686",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Luverdense / MT",
+      "espnId": "15576",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Agua Santa / SP",
+      "espnId": "18128",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2025,
+      "cbf": "Uberlândia / MG",
+      "espnId": "9460",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Treze / PB",
+      "espnId": "4902",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Pouso Alegre / MG",
+      "espnId": "20852",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Iguatu / CE",
+      "espnId": "21865",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Ferroviário / CE",
+      "espnId": "21901",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Marcílio Dias / SC",
+      "espnId": "21864",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Marica / RJ",
+      "espnId": "21387",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Real Noroeste / ES",
+      "espnId": "17751",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Agua Santa / SP",
+      "espnId": "18128",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Aparecidense / GO",
+      "espnId": "18188",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "XV de Piracicaba / SP",
+      "espnId": "17081",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Brasiliense / DF",
+      "espnId": "9968",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Parnahyba / PI",
+      "espnId": "7506",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Cascavel / PR",
+      "espnId": "20898",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Humaitá / AC",
+      "espnId": "21385",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Moto Club / MA",
+      "espnId": "4908",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "CSE / AL",
+      "espnId": "130864",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    },
+    {
+      "year": 2026,
+      "cbf": "Luverdense / MT",
+      "espnId": "15576",
+      "basis": "unique exact name across all Brazilian competition seasons and CBF state-qualified D names"
+    }
+  ],
+  "tune": [
+    [
+      0.6200401958948395,
+      1.0,
+      5.0
+    ],
+    [
+      0.6200378086437583,
+      1.0,
+      15.0
+    ],
+    [
+      0.6214648238837673,
+      1.0,
+      40.0
+    ],
+    [
+      0.6169228369501508,
+      4.0,
+      5.0
+    ],
+    [
+      0.618121827624744,
+      4.0,
+      15.0
+    ],
+    [
+      0.6207244234394477,
+      4.0,
+      40.0
+    ],
+    [
+      0.6155733553811167,
+      12.0,
+      5.0
+    ],
+    [
+      0.6200855206136435,
+      12.0,
+      15.0
+    ],
+    [
+      0.6251270389284932,
+      12.0,
+      40.0
+    ]
+  ],
+  "selected": {
+    "leagueL2": 12.0,
+    "clubL2": 5.0
+  },
+  "validation": {
+    "2025": {
+      "cross_league": {
+        "n": 275,
+        "log_loss": 0.628276934692246,
+        "mae_expected_points": 0.3365643062377944
+      },
+      "home_only": {
+        "n": 275,
+        "log_loss": 0.6789016621583747,
+        "mae_expected_points": 0.37211040042526966
+      },
+      "league_only": {
+        "n": 275,
+        "log_loss": 0.6452739398115361,
+        "mae_expected_points": 0.3494463675140069
+      },
+      "per_league": {
+        "BRA1": {
+          "n": 155,
+          "log_loss": 0.611093179178521,
+          "mae_expected_points": 0.3146452678203166
+        },
+        "BRA2": {
+          "n": 30,
+          "log_loss": 0.5953009033088305,
+          "mae_expected_points": 0.2826292426986059
+        },
+        "BRA3": {
+          "n": 29,
+          "log_loss": 0.5881504112399386,
+          "mae_expected_points": 0.2850105475131068
+        },
+        "BRA4": {
+          "n": 23,
+          "log_loss": 0.49949478904215344,
+          "mae_expected_points": 0.3017781853522741
+        },
+        "ARG": {
+          "n": 83,
+          "log_loss": 0.6854936983325114,
+          "mae_expected_points": 0.3563065624096863
+        },
+        "MEX1": {
+          "n": 2,
+          "log_loss": 0.6551842693998828,
+          "mae_expected_points": 0.277669178443786
+        },
+        "COL1": {
+          "n": 42,
+          "log_loss": 0.6944330480006821,
+          "mae_expected_points": 0.3755265464488322
+        },
+        "CLPD": {
+          "n": 38,
+          "log_loss": 0.6347767637029514,
+          "mae_expected_points": 0.3548428662033076
+        },
+        "PER1": {
+          "n": 42,
+          "log_loss": 0.6491709778306253,
+          "mae_expected_points": 0.35186101497543454
+        },
+        "ECU1": {
+          "n": 42,
+          "log_loss": 0.6748208226918571,
+          "mae_expected_points": 0.36690427375884493
+        },
+        "BOL1": {
+          "n": 30,
+          "log_loss": 0.5199670961423748,
+          "mae_expected_points": 0.34661259520639376
+        },
+        "URU1": {
+          "n": 34,
+          "log_loss": 0.6390700909269824,
+          "mae_expected_points": 0.37305363559404475
+        }
+      }
+    },
+    "2026": {
+      "cross_league": {
+        "n": 261,
+        "log_loss": 0.6289536142310804,
+        "mae_expected_points": 0.3257547258013024
+      },
+      "home_only": {
+        "n": 261,
+        "log_loss": 0.6692751941301274,
+        "mae_expected_points": 0.35863780819325886
+      },
+      "league_only": {
+        "n": 261,
+        "log_loss": 0.6373993940457148,
+        "mae_expected_points": 0.3345068253401903
+      },
+      "per_league": {
+        "BRA1": {
+          "n": 133,
+          "log_loss": 0.6032552072392778,
+          "mae_expected_points": 0.313952272378469
+        },
+        "BRA2": {
+          "n": 34,
+          "log_loss": 0.6402072452022695,
+          "mae_expected_points": 0.28886999586925827
+        },
+        "BRA3": {
+          "n": 20,
+          "log_loss": 0.6182787499047355,
+          "mae_expected_points": 0.3244167708929058
+        },
+        "BRA4": {
+          "n": 18,
+          "log_loss": 0.5256322645643488,
+          "mae_expected_points": 0.24497216642320702
+        },
+        "ARG": {
+          "n": 90,
+          "log_loss": 0.6804195675135519,
+          "mae_expected_points": 0.3357882019178444
+        },
+        "MEX1": {
+          "n": 1,
+          "log_loss": 0.29614679480850586,
+          "mae_expected_points": 0.25632174809944586
+        },
+        "COL1": {
+          "n": 48,
+          "log_loss": 0.6024084680884289,
+          "mae_expected_points": 0.2944528357399172
+        },
+        "CLPD": {
+          "n": 38,
+          "log_loss": 0.7137715737102329,
+          "mae_expected_points": 0.379669950659118
+        },
+        "PER1": {
+          "n": 34,
+          "log_loss": 0.5665126414579256,
+          "mae_expected_points": 0.307630601963357
+        },
+        "ECU1": {
+          "n": 40,
+          "log_loss": 0.6717392605333152,
+          "mae_expected_points": 0.3588533101635935
+        },
+        "BOL1": {
+          "n": 24,
+          "log_loss": 0.5045790749326228,
+          "mae_expected_points": 0.34478558411970145
+        },
+        "URU1": {
+          "n": 42,
+          "log_loss": 0.6826930904553148,
+          "mae_expected_points": 0.36766712655890904
+        }
+      }
+    }
+  },
+  "strength": {
+    "BRA1": {
+      "asof2026": 1.0,
+      "club_count_2025": 20,
+      "latest_exploratory": 1.0,
+      "ridge_sensitivity_minmax": [
+        1.0,
+        1.0
+      ],
+      "cross_matches_development": 826,
+      "opponent_leagues": {
+        "CLPD": 63,
+        "BRA4": 79,
+        "BOL1": 60,
+        "ARG": 191,
+        "BRA3": 60,
+        "BRA2": 102,
+        "COL1": 72,
+        "URU1": 48,
+        "PER1": 56,
+        "ECU1": 92,
+        "MEX1": 3
+      },
+      "cross_matches_2026": 133
+    },
+    "BRA2": {
+      "asof2026": 0.6570109766891046,
+      "club_count_2025": 20,
+      "latest_exploratory": 0.7041717796832954,
+      "ridge_sensitivity_minmax": [
+        0.5073774206869215,
+        0.6570109766891046
+      ],
+      "cross_matches_development": 191,
+      "opponent_leagues": {
+        "BRA4": 65,
+        "BRA3": 24,
+        "BRA1": 102
+      },
+      "cross_matches_2026": 34
+    },
+    "BRA3": {
+      "asof2026": 0.7041198551848878,
+      "club_count_2025": 20,
+      "latest_exploratory": 0.6467639634740574,
+      "ridge_sensitivity_minmax": [
+        0.5721860545410385,
+        0.7041198551848878
+      ],
+      "cross_matches_development": 122,
+      "opponent_leagues": {
+        "BRA4": 38,
+        "BRA2": 24,
+        "BRA1": 60
+      },
+      "cross_matches_2026": 20
+    },
+    "BRA4": {
+      "asof2026": 0.4483847232178894,
+      "club_count_2025": 64,
+      "latest_exploratory": 0.44141072497177203,
+      "ridge_sensitivity_minmax": [
+        0.2888426979529382,
+        0.4483847232178894
+      ],
+      "cross_matches_development": 182,
+      "opponent_leagues": {
+        "BRA2": 65,
+        "BRA3": 38,
+        "BRA1": 79
+      },
+      "cross_matches_2026": 18
+    },
+    "ARG": {
+      "asof2026": 0.9017914966370882,
+      "club_count_2025": 30,
+      "latest_exploratory": 0.8886812443137245,
+      "ridge_sensitivity_minmax": [
+        0.8696349247378908,
+        0.9017914966370882
+      ],
+      "cross_matches_development": 481,
+      "opponent_leagues": {
+        "ECU1": 60,
+        "BOL1": 34,
+        "COL1": 44,
+        "BRA1": 191,
+        "PER1": 38,
+        "URU1": 56,
+        "CLPD": 57,
+        "MEX1": 1
+      },
+      "cross_matches_2026": 90
+    },
+    "MEX1": {
+      "asof2026": 0.7559616856011472,
+      "club_count_2025": 18,
+      "latest_exploratory": 0.7494306452015671,
+      "ridge_sensitivity_minmax": [
+        0.7559616856011472,
+        0.9007225593171972
+      ],
+      "cross_matches_development": 4,
+      "opponent_leagues": {
+        "BRA1": 3,
+        "ARG": 1
+      },
+      "cross_matches_2026": 1
+    },
+    "COL1": {
+      "asof2026": 0.7455775925138177,
+      "club_count_2025": 20,
+      "latest_exploratory": 0.722474403051059,
+      "ridge_sensitivity_minmax": [
+        0.6851215292028933,
+        0.7455775925138177
+      ],
+      "cross_matches_development": 212,
+      "opponent_leagues": {
+        "ECU1": 24,
+        "ARG": 44,
+        "BOL1": 16,
+        "CLPD": 30,
+        "BRA1": 72,
+        "URU1": 14,
+        "PER1": 12
+      },
+      "cross_matches_2026": 48
+    },
+    "CLPD": {
+      "asof2026": 0.6786568237381506,
+      "club_count_2025": 16,
+      "latest_exploratory": 0.72646060280965,
+      "ridge_sensitivity_minmax": [
+        0.5993620522197989,
+        0.6786568237381506
+      ],
+      "cross_matches_development": 222,
+      "opponent_leagues": {
+        "BRA1": 63,
+        "URU1": 14,
+        "COL1": 30,
+        "PER1": 20,
+        "BOL1": 18,
+        "ARG": 57,
+        "ECU1": 20
+      },
+      "cross_matches_2026": 38
+    },
+    "PER1": {
+      "asof2026": 0.5492807732360485,
+      "club_count_2025": 19,
+      "latest_exploratory": 0.5453038638960858,
+      "ridge_sensitivity_minmax": [
+        0.42657336520192185,
+        0.5492807732360485
+      ],
+      "cross_matches_development": 180,
+      "opponent_leagues": {
+        "BOL1": 16,
+        "ECU1": 24,
+        "ARG": 38,
+        "URU1": 14,
+        "CLPD": 20,
+        "BRA1": 56,
+        "COL1": 12
+      },
+      "cross_matches_2026": 34
+    },
+    "ECU1": {
+      "asof2026": 0.7519623183285565,
+      "club_count_2025": 16,
+      "latest_exploratory": 0.7581103210363606,
+      "ridge_sensitivity_minmax": [
+        0.6897524668547642,
+        0.7519623183285565
+      ],
+      "cross_matches_development": 260,
+      "opponent_leagues": {
+        "URU1": 20,
+        "COL1": 24,
+        "ARG": 60,
+        "BOL1": 20,
+        "PER1": 24,
+        "BRA1": 92,
+        "CLPD": 20
+      },
+      "cross_matches_2026": 40
+    },
+    "BOL1": {
+      "asof2026": 0.5643638627354054,
+      "club_count_2025": 16,
+      "latest_exploratory": 0.5291471075935097,
+      "ridge_sensitivity_minmax": [
+        0.4426102089415218,
+        0.5643638627354054
+      ],
+      "cross_matches_development": 180,
+      "opponent_leagues": {
+        "PER1": 16,
+        "ARG": 34,
+        "BRA1": 60,
+        "ECU1": 20,
+        "COL1": 16,
+        "CLPD": 18,
+        "URU1": 16
+      },
+      "cross_matches_2026": 24
+    },
+    "URU1": {
+      "asof2026": 0.6591939105120312,
+      "club_count_2025": 16,
+      "latest_exploratory": 0.6539217295503591,
+      "ridge_sensitivity_minmax": [
+        0.5657000372150279,
+        0.6591939105120312
+      ],
+      "cross_matches_development": 182,
+      "opponent_leagues": {
+        "ECU1": 20,
+        "CLPD": 14,
+        "PER1": 14,
+        "BRA1": 48,
+        "BOL1": 16,
+        "ARG": 56,
+        "COL1": 14
+      },
+      "cross_matches_2026": 42
+    }
+  }
+}

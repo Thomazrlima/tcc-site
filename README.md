@@ -88,3 +88,8 @@ A proposta 04 foi aprovada pelo autor em 26/12/2026. A assinatura vetorial, o s�
 ### V99 — calibração das 12 competições
 
 [Metodologia, matriz de fatores, intervalos, validação e sensibilidade da Argentina](docs/RESULTADOS_V99_LIGAS.md). Coeficientes de assistência argentinos: 1,158 na amostra original, 0,999 na amostra ampliada. A mudança é exploratória, não uma medida causal de força. A cobertura financeira também ganhou dez avaliações verificadas. [Painel público de calibração](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/calibracao-v99.html).
+
+
+### V100 — força competitiva independente
+
+[Pesquisa por confrontos, promoção/rebaixamento e teste de transferência individual](docs/RESULTADOS_V100_FORCA_COMPETITIVA.md). 29.493 partidas verificadas; melhora da previsão de confrontos em 2025/26, mas sem ganho ao aplicar o índice único diretamente aos indicadores de jogador. A matriz de pesquisa fica [disponível no painel](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/calibracao-v100.html).
