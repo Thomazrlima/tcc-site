@@ -1,0 +1,329 @@
+{
+  "method": "Ex ante sensitivity only (no model selection): lambda=0 equal axis baseline; lambda=1 current; lambda=2 and 4 amplify current axis weight relative to equal-axis base via power transform, keeping underlying observations. Fixed common candidate pool excludes both clubs and requires >=70% coverage under all intensities and current essential evidence. No 2026 target fitting and no claim predictive superiority. Same age, minutes, budget €3m, roles, clubs V85.",
+  "results": [
+    {
+      "role": "Centre-Forward",
+      "pool": 27,
+      "insuff": 0,
+      "meanFixedPool": 21.601927130382414,
+      "stat": {
+        "0": {
+          "pairN": 3321,
+          "firstDifferent": 0,
+          "orderDifferent": 0,
+          "topChangedVersusCurrent": 2703,
+          "clubN": 6642
+        },
+        "1": {
+          "pairN": 3321,
+          "firstDifferent": 1755,
+          "orderDifferent": 3034,
+          "topChangedVersusCurrent": 0,
+          "clubN": 6642
+        },
+        "2": {
+          "pairN": 3321,
+          "firstDifferent": 2169,
+          "orderDifferent": 3186,
+          "topChangedVersusCurrent": 1354,
+          "clubN": 6642
+        },
+        "4": {
+          "pairN": 3321,
+          "firstDifferent": 2489,
+          "orderDifferent": 3199,
+          "topChangedVersusCurrent": 2459,
+          "clubN": 6642
+        }
+      }
+    },
+    {
+      "role": "Left Winger",
+      "pool": 24,
+      "insuff": 0,
+      "meanFixedPool": 10.75609756097561,
+      "stat": {
+        "0": {
+          "pairN": 3321,
+          "firstDifferent": 0,
+          "orderDifferent": 0,
+          "topChangedVersusCurrent": 2,
+          "clubN": 6642
+        },
+        "1": {
+          "pairN": 3321,
+          "firstDifferent": 2,
+          "orderDifferent": 2112,
+          "topChangedVersusCurrent": 0,
+          "clubN": 6642
+        },
+        "2": {
+          "pairN": 3321,
+          "firstDifferent": 521,
+          "orderDifferent": 2910,
+          "topChangedVersusCurrent": 563,
+          "clubN": 6642
+        },
+        "4": {
+          "pairN": 3321,
+          "firstDifferent": 1149,
+          "orderDifferent": 3193,
+          "topChangedVersusCurrent": 1455,
+          "clubN": 6642
+        }
+      }
+    },
+    {
+      "role": "Right Winger",
+      "pool": 25,
+      "insuff": 0,
+      "meanFixedPool": 12.682926829268293,
+      "stat": {
+        "0": {
+          "pairN": 3321,
+          "firstDifferent": 0,
+          "orderDifferent": 0,
+          "topChangedVersusCurrent": 193,
+          "clubN": 6642
+        },
+        "1": {
+          "pairN": 3321,
+          "firstDifferent": 192,
+          "orderDifferent": 2779,
+          "topChangedVersusCurrent": 0,
+          "clubN": 6642
+        },
+        "2": {
+          "pairN": 3321,
+          "firstDifferent": 1595,
+          "orderDifferent": 3105,
+          "topChangedVersusCurrent": 1913,
+          "clubN": 6642
+        },
+        "4": {
+          "pairN": 3321,
+          "firstDifferent": 2303,
+          "orderDifferent": 3061,
+          "topChangedVersusCurrent": 4140,
+          "clubN": 6642
+        }
+      }
+    },
+    {
+      "role": "Central Midfield",
+      "pool": 30,
+      "insuff": 0,
+      "meanFixedPool": 10.731707317073171,
+      "stat": {
+        "0": {
+          "pairN": 3321,
+          "firstDifferent": 0,
+          "orderDifferent": 0,
+          "topChangedVersusCurrent": 1270,
+          "clubN": 6642
+        },
+        "1": {
+          "pairN": 3321,
+          "firstDifferent": 1030,
+          "orderDifferent": 2864,
+          "topChangedVersusCurrent": 0,
+          "clubN": 6642
+        },
+        "2": {
+          "pairN": 3321,
+          "firstDifferent": 1454,
+          "orderDifferent": 3039,
+          "topChangedVersusCurrent": 888,
+          "clubN": 6642
+        },
+        "4": {
+          "pairN": 3321,
+          "firstDifferent": 1621,
+          "orderDifferent": 3186,
+          "topChangedVersusCurrent": 1687,
+          "clubN": 6642
+        }
+      }
+    },
+    {
+      "role": "Defensive Midfield",
+      "pool": 40,
+      "insuff": 0,
+      "meanFixedPool": 10.731707317073171,
+      "stat": {
+        "0": {
+          "pairN": 3321,
+          "firstDifferent": 0,
+          "orderDifferent": 0,
+          "topChangedVersusCurrent": 34,
+          "clubN": 6642
+        },
+        "1": {
+          "pairN": 3321,
+          "firstDifferent": 34,
+          "orderDifferent": 2519,
+          "topChangedVersusCurrent": 0,
+          "clubN": 6642
+        },
+        "2": {
+          "pairN": 3321,
+          "firstDifferent": 36,
+          "orderDifferent": 3005,
+          "topChangedVersusCurrent": 4,
+          "clubN": 6642
+        },
+        "4": {
+          "pairN": 3321,
+          "firstDifferent": 492,
+          "orderDifferent": 3126,
+          "topChangedVersusCurrent": 486,
+          "clubN": 6642
+        }
+      }
+    },
+    {
+      "role": "Centre-Back",
+      "pool": 63,
+      "insuff": 0,
+      "meanFixedPool": 19.51219512195122,
+      "stat": {
+        "0": {
+          "pairN": 3321,
+          "firstDifferent": 0,
+          "orderDifferent": 0,
+          "topChangedVersusCurrent": 20,
+          "clubN": 6642
+        },
+        "1": {
+          "pairN": 3321,
+          "firstDifferent": 19,
+          "orderDifferent": 2869,
+          "topChangedVersusCurrent": 0,
+          "clubN": 6642
+        },
+        "2": {
+          "pairN": 3321,
+          "firstDifferent": 727,
+          "orderDifferent": 3200,
+          "topChangedVersusCurrent": 798,
+          "clubN": 6642
+        },
+        "4": {
+          "pairN": 3321,
+          "firstDifferent": 2077,
+          "orderDifferent": 3257,
+          "topChangedVersusCurrent": 2961,
+          "clubN": 6642
+        }
+      }
+    },
+    {
+      "role": "Left-Back",
+      "pool": 36,
+      "insuff": 0,
+      "meanFixedPool": 13.562180066245107,
+      "stat": {
+        "0": {
+          "pairN": 3321,
+          "firstDifferent": 0,
+          "orderDifferent": 0,
+          "topChangedVersusCurrent": 36,
+          "clubN": 6642
+        },
+        "1": {
+          "pairN": 3321,
+          "firstDifferent": 36,
+          "orderDifferent": 2315,
+          "topChangedVersusCurrent": 0,
+          "clubN": 6642
+        },
+        "2": {
+          "pairN": 3321,
+          "firstDifferent": 41,
+          "orderDifferent": 2807,
+          "topChangedVersusCurrent": 5,
+          "clubN": 6642
+        },
+        "4": {
+          "pairN": 3321,
+          "firstDifferent": 457,
+          "orderDifferent": 3181,
+          "topChangedVersusCurrent": 488,
+          "clubN": 6642
+        }
+      }
+    },
+    {
+      "role": "Right-Back",
+      "pool": 41,
+      "insuff": 0,
+      "meanFixedPool": 14.214092140921409,
+      "stat": {
+        "0": {
+          "pairN": 3321,
+          "firstDifferent": 0,
+          "orderDifferent": 0,
+          "topChangedVersusCurrent": 2,
+          "clubN": 6642
+        },
+        "1": {
+          "pairN": 3321,
+          "firstDifferent": 0,
+          "orderDifferent": 2794,
+          "topChangedVersusCurrent": 0,
+          "clubN": 6642
+        },
+        "2": {
+          "pairN": 3321,
+          "firstDifferent": 240,
+          "orderDifferent": 3046,
+          "topChangedVersusCurrent": 246,
+          "clubN": 6642
+        },
+        "4": {
+          "pairN": 3321,
+          "firstDifferent": 1188,
+          "orderDifferent": 3131,
+          "topChangedVersusCurrent": 1376,
+          "clubN": 6642
+        }
+      }
+    },
+    {
+      "role": "Goalkeeper",
+      "pool": 20,
+      "insuff": 0,
+      "meanFixedPool": 12.682926829268293,
+      "stat": {
+        "0": {
+          "pairN": 3321,
+          "firstDifferent": 0,
+          "orderDifferent": 0,
+          "topChangedVersusCurrent": 43,
+          "clubN": 6642
+        },
+        "1": {
+          "pairN": 3321,
+          "firstDifferent": 43,
+          "orderDifferent": 2539,
+          "topChangedVersusCurrent": 0,
+          "clubN": 6642
+        },
+        "2": {
+          "pairN": 3321,
+          "firstDifferent": 760,
+          "orderDifferent": 2930,
+          "topChangedVersusCurrent": 811,
+          "clubN": 6642
+        },
+        "4": {
+          "pairN": 3321,
+          "firstDifferent": 1285,
+          "orderDifferent": 2989,
+          "topChangedVersusCurrent": 1639,
+          "clubN": 6642
+        }
+      }
+    }
+  ]
+}
