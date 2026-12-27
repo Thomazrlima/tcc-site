@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "method": "V77 identity gate by sourceFile/ordinal, all sports fields, unique provider ID; cross-source DOB + senior league/club/calendar exposure. Price rebuilt from historical valuation snapshots.",
+  "rows": 13087,
+  "files": [
+    {
+      "path": "BOL1-2021-espn-partidas.json.gz",
+      "sha256": "311256958b82b5b649a841431a5971db2040f5ff0e8885ff59a148d8b180b473",
+      "bytes": 17798
+    },
+    {
+      "path": "COL1-2020-espn-partidas.json.gz",
+      "sha256": "36b218214e14dacb6a8163b812e17bea6d2ef876add98fef8c7578b7b516b8b1",
+      "bytes": 27707
+    },
+    {
+      "path": "COL1-2021-espn-partidas.json.gz",
+      "sha256": "a57256557858eb0fa00b8cd98394b35d45ab1b7d4f7dad4ecdc04f7d1b5a6b55",
+      "bytes": 37087
+    },
+    {
+      "path": "COL1-2022-espn-partidas.json.gz",
+      "sha256": "4682d6f62a08e7da85c948c8c1310daee264e57e22bfa6ad334690516a2a5186",
+      "bytes": 35990
+    },
+    {
+      "path": "COL1-2023-espn-partidas.json.gz",
+      "sha256": "d49c766ac51a9b1d18497623eede5abc5cd99993f1c71d2dbf665196b61fb4ca",
+      "bytes": 38916
+    },
+    {
+      "path": "COL1-2024-espn-partidas.json.gz",
+      "sha256": "d7e600022a272ed4fb4358311882a6d6d966491813c69496ce8475c1e3b88752",
+      "bytes": 37517
+    },
+    {
+      "path": "COL1-2025-espn-partidas.json.gz",
+      "sha256": "3b2d69987fc2ac03e17f19970da7996d629c09294d53d514d6cb7826af38339c",
+      "bytes": 34889
+    },
+    {
+      "path": "ECU1-2021-espn-partidas.json.gz",
+      "sha256": "b3ba2913c364475c7ce8fa6b0dee1462ba0d04cc9bf343da7b62b4c7ea3ca135",
+      "bytes": 24672
+    },
+    {
+      "path": "ECU1-2022-espn-partidas.json.gz",
+      "sha256": "cf0f9f1b8d8e793c42cb1fd2731877443b3232df454207c70c1a56d4168c6e15",
+      "bytes": 23204
+    },
+    {
+      "path": "ECU1-2023-espn-partidas.json.gz",
+      "sha256": "63165ca7c636dcf23661396e26c1e8278ceba0184c257ae6eede44499602a614",
+      "bytes": 25393
+    },
+    {
+      "path": "ECU1-2024-espn-partidas.json.gz",
+      "sha256": "cb55f0e7541d39947f00f76e0edd199ca0f321a6525f0e2189818fa058207362",
+      "bytes": 25542
+    },
+    {
+      "path": "ECU1-2025-espn-partidas.json.gz",
+      "sha256": "7794d649d61012b2aa1872379c39b2c45d5191698712e55a77d77c803bf9cda1",
+      "bytes": 26791
+    },
+    {
+      "path": "MEX1-2020-espn-partidas.json.gz",
+      "sha256": "a3625cc9fdbba5c2beb4523dcffee35fad3716dd4391006d32341fb61ef07cc1",
+      "bytes": 35515
+    },
+    {
+      "path": "MEX1-2021-espn-partidas.json.gz",
+      "sha256": "d011a45e3e48811875d7d72e216dd2be5eaf055c20e529561703fcda64e2245f",
+      "bytes": 36467
+    },
+    {
+      "path": "MEX1-2022-espn-partidas.json.gz",
+      "sha256": "da7ec4c573d867cc72cd8e0b79c1fae677489fb19029863bf68c0a769841d94d",
+      "bytes": 35684
+    },
+    {
+      "path": "MEX1-2023-espn-partidas.json.gz",
+      "sha256": "d782ec9332322853b265e38fcaaf4e2797e8528e1022cbef4163df0dabc6ecdb",
+      "bytes": 38682
+    },
+    {
+      "path": "MEX1-2024-espn-partidas.json.gz",
+      "sha256": "c8ca974d5064b69aee6ec97fa433a664081bdecd4a0af5304f45913545350302",
+      "bytes": 36335
+    },
+    {
+      "path": "MEX1-2025-espn-partidas.json.gz",
+      "sha256": "35d5dcec6ffd350d5f9293027f29ca6952d342ac7832c7e9c6d78c7bc56d858d",
+      "bytes": 37300
+    },
+    {
+      "path": "profiles/0.json.gz",
+      "sha256": "fcec48deb955ecaacd9c4bedc1fd535a7a16fbf276990d2df5072ddceab687a7",
+      "bytes": 5509
+    },
+    {
+      "path": "profiles/1.json.gz",
+      "sha256": "ce42de9ac6f4fbddbdcdc2c3eb4944e372a69143b519eae1e4a9d62bcbeac1b0",
+      "bytes": 5594
+    },
+    {
+      "path": "profiles/2.json.gz",
+      "sha256": "1c1c5f64fd25eba6e6496f5592fa3b4387cb5b7128581e5c4b359a12ab939932",
+      "bytes": 5654
+    },
+    {
+      "path": "profiles/3.json.gz",
+      "sha256": "a40896eb22fbcdf0d1232146ce31d2874a0bf9de93ae8b29f8d94972408a7f5d",
+      "bytes": 5738
+    },
+    {
+      "path": "profiles/4.json.gz",
+      "sha256": "95b63ef359c919817ebd942ce0dedca9d3719921202c5db041942055104f813b",
+      "bytes": 5464
+    },
+    {
+      "path": "profiles/5.json.gz",
+      "sha256": "9e7e081404cd1c58959d5965ab1cae269a095f3be949ed209c40d55a824aa265",
+      "bytes": 5611
+    },
+    {
+      "path": "profiles/6.json.gz",
+      "sha256": "a755a8a06b01ffc005ab94a7c39ad293ea5c9f5bacb65ac56e6c234a5aa66ec5",
+      "bytes": 5670
+    },
+    {
+      "path": "profiles/7.json.gz",
+      "sha256": "fe22517a3e6ab9eda262a81bee336395a19b6bfcac38a9d446eb804671c86d37",
+      "bytes": 5821
+    },
+    {
+      "path": "profiles/8.json.gz",
+      "sha256": "ad7196ee78c11f54b98fb8445370801900ee87165e8b0e9018af83279cac58e5",
+      "bytes": 5731
+    },
+    {
+      "path": "profiles/9.json.gz",
+      "sha256": "475988a882ba76a07b1d9b122e8122312d7d88d7f2b0224791411e12162dfdfb",
+      "bytes": 5749
+    },
+    {
+      "path": "profiles/a.json.gz",
+      "sha256": "96ddac71dfedab7415b1971512fa97539343cb6a94c833f8724a8c051b844f46",
+      "bytes": 5588
+    },
+    {
+      "path": "profiles/b.json.gz",
+      "sha256": "ff7b3efeaed3bf1b293e1942e77ac55c15ddc6219e9261063ffb700a7bc57f9a",
+      "bytes": 5665
+    },
+    {
+      "path": "profiles/c.json.gz",
+      "sha256": "b85c56e2fae278744091d20ddf399be16451403139aeef4ac6a3149c7913304a",
+      "bytes": 5561
+    },
+    {
+      "path": "profiles/d.json.gz",
+      "sha256": "b3daf54f252076415c3eba88d7a884d34297e61be566c1af7f078a5b2b381f82",
+      "bytes": 5632
+    },
+    {
+      "path": "profiles/e.json.gz",
+      "sha256": "f0ceae57cccd777fd414e2b542d46c11fd65fee9530efd58e6857930ee62cb94",
+      "bytes": 5502
+    },
+    {
+      "path": "profiles/f.json.gz",
+      "sha256": "4426ccf1dda51fecc312a1d0e79d43a95ac1390ff73fa55a04bcec9d9b4343e5",
+      "bytes": 5790
+    },
+    {
+      "path": "rosters/CLPD-2022.json.gz",
+      "sha256": "8f98466b3651aafd6dc094883673d5ad3a90790cfad9156c3b29e520ca32bf39",
+      "bytes": 189
+    },
+    {
+      "path": "rosters/COL1-2020.json.gz",
+      "sha256": "6a854a7edee9d774764e17a4c99b9b7348f1f279af0744fdf38287370495a84a",
+      "bytes": 34413
+    },
+    {
+      "path": "rosters/COL1-2021.json.gz",
+      "sha256": "9d17e7b21c7570677f7074fbe97624adfcb571d752c3ca0f4a5face5744790d6",
+      "bytes": 45590
+    },
+    {
+      "path": "rosters/COL1-2022.json.gz",
+      "sha256": "91f0a4492834e4b89469a287e55ce92cb9a26876df1340e27d72a8294bf06f1d",
+      "bytes": 44475
+    },
+    {
+      "path": "rosters/COL1-2023.json.gz",
+      "sha256": "5a60ec5d143c2deab8311d6dba9fa98b04e0769cef298baf5f7428a10a5c1e92",
+      "bytes": 48254
+    },
+    {
+      "path": "rosters/COL1-2024.json.gz",
+      "sha256": "0c0b4cde057377797b93ef8cf50b67af341fd8ee8722ff146d03abc702b3c00a",
+      "bytes": 182
+    },
+    {
+      "path": "rosters/ECU1-2020.json.gz",
+      "sha256": "a765dac63d5c14b5f4cb8919fc6afdbf40c07eca26e824676354d2a4bf5a7330",
+      "bytes": 173
+    },
+    {
+      "path": "rosters/ECU1-2021.json.gz",
+      "sha256": "2a6044aa7ad7a868d1ef5d50861cdfbc3fe28d4000192694d7a434238c229f0b",
+      "bytes": 30743
+    },
+    {
+      "path": "rosters/ECU1-2022.json.gz",
+      "sha256": "5a0c8e50e946db7e14248a170f82de09e04f8e72b6ecb0e2da35b7520f449078",
+      "bytes": 29275
+    },
+    {
+      "path": "rosters/ECU1-2023.json.gz",
+      "sha256": "8baac6bab72b882477e03d346d0691a897a4213df50016ef43e69d834ce94450",
+      "bytes": 31761
+    },
+    {
+      "path": "rosters/ECU1-2024.json.gz",
+      "sha256": "43d57702346bacb9e3dff98ff979afd888bbf165b45b2a7fc146ac0317bf53c6",
+      "bytes": 32076
+    },
+    {
+      "path": "rosters/ECU1-2025.json.gz",
+      "sha256": "ac6359620987c1e155f158ba42c20c5321ea58c12703711a7019a5111a22465e",
+      "bytes": 33966
+    },
+    {
+      "path": "rosters/MEX1-2020.json.gz",
+      "sha256": "66df2f973e89a2d32a456f815898b219e07bb721ca1bf24f5f954d6e834b78c6",
+      "bytes": 42551
+    },
+    {
+      "path": "rosters/MEX1-2021.json.gz",
+      "sha256": "1a7389530be1672c2cefa229a241c21d16d7e0a74e65bf434bbb9c8cee6bbd05",
+      "bytes": 195
+    },
+    {
+      "path": "rosters/MEX1-2022.json.gz",
+      "sha256": "8b83224881a638124305dff1a43a8042cfe96fc6e4caa8ff5c1a69198c496353",
+      "bytes": 42324
+    },
+    {
+      "path": "rosters/MEX1-2023.json.gz",
+      "sha256": "af29531fa285103f613917b5bc36ce6517a5921fc2e76d14583c44eab314b1dd",
+      "bytes": 179
+    },
+    {
+      "path": "rosters/MEX1-2024.json.gz",
+      "sha256": "2509176bf6580c478cd00d08a3761400863c651c6fefc6db6c38fbc6f6c71f90",
+      "bytes": 43210
+    },
+    {
+      "path": "rosters/MEX1-2025.json.gz",
+      "sha256": "eb5c5af52416589d6c2c6a334040707d1629d8dd5e4aabc4690cef3f09786a96",
+      "bytes": 44434
+    }
+  ],
+  "roster": {
+    "exactRosterGate": 9389,
+    "rosterFailClosed": 5
+  }
+}

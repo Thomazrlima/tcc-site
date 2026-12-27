@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "sourceVersion": "V119 identity-gated derived observations",
+  "stats": [
+    {
+      "league": "COL1",
+      "season": 2024,
+      "rows": 892,
+      "players": 885,
+      "prices": 103,
+      "verified": 104,
+      "minutes": 828,
+      "assists": 828
+    },
+    {
+      "league": "COL1",
+      "season": 2025,
+      "rows": 834,
+      "players": 827,
+      "prices": 86,
+      "verified": 86,
+      "minutes": 771,
+      "assists": 771
+    },
+    {
+      "league": "MEX1",
+      "season": 2021,
+      "rows": 727,
+      "players": 685,
+      "prices": 409,
+      "verified": 431,
+      "minutes": 643,
+      "assists": 643
+    },
+    {
+      "league": "MEX1",
+      "season": 2023,
+      "rows": 770,
+      "players": 720,
+      "prices": 435,
+      "verified": 458,
+      "minutes": 719,
+      "assists": 719
+    }
+  ],
+  "files": [
+    {
+      "path": "COL1-2024.json.gz",
+      "bytes": 55134,
+      "sha256": "52802259c3a54da20429a3ba9ce2d5cde22aa56780e9f3604d5410084c8ac04b"
+    },
+    {
+      "path": "COL1-2025.json.gz",
+      "bytes": 51371,
+      "sha256": "401e1b804e2e7c0f52c9ea9348157c8a52fc3f833226b98baf8646aad7d82f07"
+    },
+    {
+      "path": "MEX1-2021.json.gz",
+      "bytes": 53736,
+      "sha256": "05874861e61f9aff5b031799c26b775cc94fa80e6c1185383ee8c4e8c6cc1c59"
+    },
+    {
+      "path": "MEX1-2023.json.gz",
+      "bytes": 57571,
+      "sha256": "92389565000feba3860e58a651c59c5b2382fd1c09d70d3d08b0a0ab0e7ad31b"
+    },
+    {
+      "path": "profiles/0.json.gz",
+      "bytes": 2897,
+      "sha256": "7d37f47e08b535fbc935113d520bcc98bd7ce6b1e5ec4baedafe914c1b42f333"
+    },
+    {
+      "path": "profiles/1.json.gz",
+      "bytes": 2820,
+      "sha256": "bea63ac276c80496625e50463d748429531ac3bf46d74889fd17921c54568f4e"
+    },
+    {
+      "path": "profiles/2.json.gz",
+      "bytes": 2895,
+      "sha256": "1f33036ae4e56ec268328ff3f4ed66336abf54041b8e4861db20bb4565a3cb49"
+    },
+    {
+      "path": "profiles/3.json.gz",
+      "bytes": 3226,
+      "sha256": "4ba6a0c6684ade91b545f197f471b099b48a7cfc420b08dbf45ddf29b466c3b1"
+    },
+    {
+      "path": "profiles/4.json.gz",
+      "bytes": 2630,
+      "sha256": "48a84cf19c3c536fc80ec12ead352aac4f2ec41e9af7a14f3a59122073ce0189"
+    },
+    {
+      "path": "profiles/5.json.gz",
+      "bytes": 3027,
+      "sha256": "4c2a0fee123d7b0adf688cf9d565544a42d40e32f72797813beb0e9ebb5ba58c"
+    },
+    {
+      "path": "profiles/6.json.gz",
+      "bytes": 2803,
+      "sha256": "856fedc7bfefd6987af91497fb8ed2188e253acd8d15b75a42fafcf9f8ba17d7"
+    },
+    {
+      "path": "profiles/7.json.gz",
+      "bytes": 3003,
+      "sha256": "5277b2c464a77728968404a9c7927144f10b6b2150609ffcf5b25a2583bfb4e8"
+    },
+    {
+      "path": "profiles/8.json.gz",
+      "bytes": 2866,
+      "sha256": "304c33f8ccd2a51f09d47d837a0cbc74877f2b694a1dd64307ed28a1090a7a69"
+    },
+    {
+      "path": "profiles/9.json.gz",
+      "bytes": 2969,
+      "sha256": "51382931794724d710c6d288944e2d85d621d70671a0a3e877f21680415fb744"
+    },
+    {
+      "path": "profiles/a.json.gz",
+      "bytes": 2756,
+      "sha256": "9b0701a1b84c395875d37fd1919e6c51b11897e3d520da2f168b33c91ae2637c"
+    },
+    {
+      "path": "profiles/b.json.gz",
+      "bytes": 2800,
+      "sha256": "7d14714073be5a28aed5ff7e2b0b072cce11a1640fece6ec24cf250ba96c7938"
+    },
+    {
+      "path": "profiles/c.json.gz",
+      "bytes": 2820,
+      "sha256": "712d581a0a492e1430288ef245957774fbaccdeda393983893ac11acc8c0828d"
+    },
+    {
+      "path": "profiles/d.json.gz",
+      "bytes": 2923,
+      "sha256": "2239ad52423d069427aa2ff7412d928475bee8b9059a34fb95cd7fecb930cdc2"
+    },
+    {
+      "path": "profiles/e.json.gz",
+      "bytes": 2565,
+      "sha256": "a519cc4860ecbe15d14d5e7f973e0c5264562edeef07f32f18ea8d801a49cb29"
+    },
+    {
+      "path": "profiles/f.json.gz",
+      "bytes": 3143,
+      "sha256": "9707e0df88a5a839f06aa14d7a1e2fdf667a4640680bc3f781171bafd3923b78"
+    }
+  ]
+}

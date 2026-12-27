@@ -1,0 +1,1558 @@
+{
+  "method": "Exact permanent CBF ID. Official captured profile, reject DOB/full-name conflicts; new TM link requires explicit primary TM evidence, independently equal DOB, no inverse conflicts. Last dated valuation <= cutoff. No role changes. Keep source ID and source name. No score.",
+  "inputFiles": [
+    {
+      "file": "halftime-cbf-2025-alternate-identities.jsonl",
+      "sha256": "11a98b78864ca53df194c130f2b0cc4fc615a322cd0a22902200c6620c5ae05a"
+    },
+    {
+      "file": "halftime-cbf-2025-direct-v67.json",
+      "sha256": "8a00ef273471ee83c509fe50fb67072fd9de0d09c44c2ca7516c1e69d0189242"
+    },
+    {
+      "file": "halftime-cbf-espn-official-2026.json",
+      "sha256": "6ee21bb83cb2dec0bd139e5f0aae14d18efed80f91dd16e013bda42a1813cde8"
+    },
+    {
+      "file": "halftime-cbf-lower-current-profiles.jsonl",
+      "sha256": "052c47419c3062b667658e0900573759c3777e9c8938a7700d4b46460bb4b33c"
+    },
+    {
+      "file": "halftime-cbf-lower-dob-v71.json",
+      "sha256": "b9ac9e2140fbe44820d1194e2cbabf9462290fe381e1c806aa82d007e60de323"
+    },
+    {
+      "file": "halftime-cbf-lower-dob-v71b.json",
+      "sha256": "23219bcafbbf160144f0a802a95ad61509b615815048ba2f88a7800eda5a5742"
+    },
+    {
+      "file": "halftime-cbf-lower-dob-v71c.json",
+      "sha256": "daeb2a90536f10edea08e10982c16e8806bfe001d6ddec22bad688a4d45fe5ba"
+    },
+    {
+      "file": "halftime-cbf-lower-dob-v71d.json",
+      "sha256": "6a62f4c5bc8de14f2f84db15c915f295299fbea06c148ccff19cab3ec14b7732"
+    },
+    {
+      "file": "halftime-cbf-lower-market-v71.json",
+      "sha256": "b6db17d0c196be1fb6d52f1d907d84ba1089ccaf4abc68e90c08db55ee5f502a"
+    },
+    {
+      "file": "halftime-cbf-lower-market-v71c.json",
+      "sha256": "039acbd38494d86b5ad637511c8d747c10590ba138a6a8429f4ff2c75214e36d"
+    },
+    {
+      "file": "halftime-cbf-lower-market-v71d.json",
+      "sha256": "5a5843d4381a9af404a7d6f22451699b18e60ecac17732f2c6a7a5425e88bd6a"
+    },
+    {
+      "file": "halftime-cbf-profiles-2026.jsonl",
+      "sha256": "0a34d71fcca2b0b096970bd977e93d4fd2b2f78674589d8f55d41e5000013857"
+    },
+    {
+      "file": "identity-2026.json",
+      "sha256": "c074e8aee12c579ed0c2ece3cc5c60e1705d37aa8177fc96524a0a479dcc8a7e"
+    },
+    {
+      "file": "player_profiles.csv",
+      "sha256": "7ef9afbacf97577d099f21a0ef0ea0d46381bd4806a119f095b9562762a20096"
+    },
+    {
+      "file": "players.csv.gz",
+      "sha256": "d22e407981d5b51a79bf8ff59835729f3526f7dc3495a6d8ed2f852ed2e86403"
+    },
+    {
+      "file": "player_market_value.csv",
+      "sha256": "e9e1868c883f0f40559127a407f5755c6a7f2e1ded1b4cec842d9185c4edb984"
+    },
+    {
+      "file": "player_valuations.csv.gz",
+      "sha256": "608e32e5ad2231074f3505c469ad727be66d7e6efda6af918afd85379439631d"
+    }
+  ],
+  "metadataIds": 984,
+  "corroboratedExistingLinks": 438,
+  "directPrimaryProofCandidates": 231,
+  "quarantine": [
+    {
+      "cbfId": "443810",
+      "reason": "DOB conflict with observed row",
+      "dates": [
+        "1997-06-04",
+        "1997-07-04"
+      ]
+    },
+    {
+      "cbfId": "604807",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1092001",
+      "dates": []
+    },
+    {
+      "cbfId": "744246",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1362092",
+      "dates": []
+    },
+    {
+      "cbfId": "630365",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "870653",
+      "dates": []
+    },
+    {
+      "cbfId": "500736",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "530413",
+      "dates": []
+    },
+    {
+      "cbfId": "343441",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "349452",
+      "dates": []
+    },
+    {
+      "cbfId": "359001",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "546895",
+      "dates": []
+    },
+    {
+      "cbfId": "593688",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "976293",
+      "dates": []
+    },
+    {
+      "cbfId": "427213",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "642014",
+      "dates": []
+    },
+    {
+      "cbfId": "655825",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1095563",
+      "dates": []
+    },
+    {
+      "cbfId": "327376",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "550651",
+      "dates": []
+    },
+    {
+      "cbfId": "312572",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "383373",
+      "dates": []
+    },
+    {
+      "cbfId": "187301",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "547726",
+      "dates": []
+    },
+    {
+      "cbfId": "562641",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "722615",
+      "dates": []
+    },
+    {
+      "cbfId": "526949",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "676510",
+      "dates": []
+    },
+    {
+      "cbfId": "374572",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "448859",
+      "dates": []
+    },
+    {
+      "cbfId": "421785",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "521498",
+      "dates": []
+    },
+    {
+      "cbfId": "466378",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "978179",
+      "dates": []
+    },
+    {
+      "cbfId": "710515",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1365473",
+      "dates": []
+    },
+    {
+      "cbfId": "530666",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "601030",
+      "dates": []
+    },
+    {
+      "cbfId": "652945",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1141365",
+      "dates": []
+    },
+    {
+      "cbfId": "538592",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "984092",
+      "dates": []
+    },
+    {
+      "cbfId": "366392",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "375688",
+      "dates": []
+    },
+    {
+      "cbfId": "581392",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1094249",
+      "dates": []
+    },
+    {
+      "cbfId": "562612",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "978314",
+      "dates": []
+    },
+    {
+      "cbfId": "615203",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1093554",
+      "dates": []
+    },
+    {
+      "cbfId": "447818",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "551664",
+      "dates": []
+    },
+    {
+      "cbfId": "394353",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "323616",
+      "dates": []
+    },
+    {
+      "cbfId": "398284",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "901160",
+      "dates": []
+    },
+    {
+      "cbfId": "350451",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "550650",
+      "dates": []
+    },
+    {
+      "cbfId": "529031",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1094534",
+      "dates": []
+    },
+    {
+      "cbfId": "517451",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1206598",
+      "dates": []
+    },
+    {
+      "cbfId": "641968",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1082235",
+      "dates": []
+    },
+    {
+      "cbfId": "384666",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "637615",
+      "dates": []
+    },
+    {
+      "cbfId": "632604",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "740376",
+      "dates": []
+    },
+    {
+      "cbfId": "527331",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "730985",
+      "dates": []
+    },
+    {
+      "cbfId": "393916",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "980435",
+      "dates": []
+    },
+    {
+      "cbfId": "317569",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "573108",
+      "dates": []
+    },
+    {
+      "cbfId": "545656",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1005639",
+      "dates": []
+    },
+    {
+      "cbfId": "505081",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "731039",
+      "dates": []
+    },
+    {
+      "cbfId": "699185",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "982336",
+      "dates": []
+    },
+    {
+      "cbfId": "641998",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1100068",
+      "dates": []
+    },
+    {
+      "cbfId": "340808",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "776934",
+      "dates": []
+    },
+    {
+      "cbfId": "463527",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "903050",
+      "dates": []
+    },
+    {
+      "cbfId": "438378",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1116407",
+      "dates": []
+    },
+    {
+      "cbfId": "797741",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1367640",
+      "dates": []
+    },
+    {
+      "cbfId": "622252",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "696243",
+      "dates": []
+    },
+    {
+      "cbfId": "695941",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1368261",
+      "dates": []
+    },
+    {
+      "cbfId": "463587",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "552515",
+      "dates": []
+    },
+    {
+      "cbfId": "620209",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1136457",
+      "dates": []
+    },
+    {
+      "cbfId": "567589",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "868889",
+      "dates": []
+    },
+    {
+      "cbfId": "943514",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "163752",
+      "dates": []
+    },
+    {
+      "cbfId": "695083",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1507879",
+      "dates": []
+    },
+    {
+      "cbfId": "743898",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1362061",
+      "dates": []
+    },
+    {
+      "cbfId": "623445",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1099455",
+      "dates": []
+    },
+    {
+      "cbfId": "547887",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1092019",
+      "dates": []
+    },
+    {
+      "cbfId": "365353",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "665217",
+      "dates": []
+    },
+    {
+      "cbfId": "414510",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "950821",
+      "dates": []
+    },
+    {
+      "cbfId": "691603",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1005579",
+      "dates": []
+    },
+    {
+      "cbfId": "745566",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1095706",
+      "dates": []
+    },
+    {
+      "cbfId": "616466",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "978131",
+      "dates": []
+    },
+    {
+      "cbfId": "434930",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "863052",
+      "dates": []
+    },
+    {
+      "cbfId": "436567",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "787709",
+      "dates": []
+    },
+    {
+      "cbfId": "733297",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1275790",
+      "dates": []
+    },
+    {
+      "cbfId": "678455",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1097028",
+      "dates": []
+    },
+    {
+      "cbfId": "727646",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1221539",
+      "dates": []
+    },
+    {
+      "cbfId": "649731",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1116634",
+      "dates": []
+    },
+    {
+      "cbfId": "316735",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "987610",
+      "dates": []
+    },
+    {
+      "cbfId": "786580",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1219743",
+      "dates": []
+    },
+    {
+      "cbfId": "619948",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1096609",
+      "dates": []
+    },
+    {
+      "cbfId": "597056",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "723176",
+      "dates": []
+    },
+    {
+      "cbfId": "626797",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1116609",
+      "dates": []
+    },
+    {
+      "cbfId": "440865",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "935722",
+      "dates": []
+    },
+    {
+      "cbfId": "308180",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "978163",
+      "dates": []
+    },
+    {
+      "cbfId": "722362",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1092436",
+      "dates": [
+        "2003-12-31"
+      ]
+    },
+    {
+      "cbfId": "318116",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "883612",
+      "dates": []
+    },
+    {
+      "cbfId": "306914",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "646803",
+      "dates": []
+    },
+    {
+      "cbfId": "547550",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "873876",
+      "dates": []
+    },
+    {
+      "cbfId": "537578",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1360794",
+      "dates": []
+    },
+    {
+      "cbfId": "545796",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "731700",
+      "dates": []
+    },
+    {
+      "cbfId": "432210",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "729267",
+      "dates": []
+    },
+    {
+      "cbfId": "667296",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1092863",
+      "dates": []
+    },
+    {
+      "cbfId": "410042",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1175463",
+      "dates": []
+    },
+    {
+      "cbfId": "732888",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1226419",
+      "dates": []
+    },
+    {
+      "cbfId": "408974",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "883724",
+      "dates": []
+    },
+    {
+      "cbfId": "181804",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "680596",
+      "dates": []
+    },
+    {
+      "cbfId": "307144",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "863089",
+      "dates": []
+    },
+    {
+      "cbfId": "597185",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "981134",
+      "dates": []
+    },
+    {
+      "cbfId": "653322",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "975835",
+      "dates": []
+    },
+    {
+      "cbfId": "647138",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "995644",
+      "dates": []
+    },
+    {
+      "cbfId": "408877",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "341120",
+      "dates": []
+    },
+    {
+      "cbfId": "648462",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "980968",
+      "dates": []
+    },
+    {
+      "cbfId": "674809",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "979843",
+      "dates": []
+    },
+    {
+      "cbfId": "532317",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "870408",
+      "dates": []
+    },
+    {
+      "cbfId": "524372",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1098733",
+      "dates": []
+    },
+    {
+      "cbfId": "384905",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "723208",
+      "dates": []
+    },
+    {
+      "cbfId": "764254",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1224987",
+      "dates": []
+    },
+    {
+      "cbfId": "645400",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1096516",
+      "dates": []
+    },
+    {
+      "cbfId": "372643",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "639140",
+      "dates": []
+    },
+    {
+      "cbfId": "812062",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1501455",
+      "dates": []
+    },
+    {
+      "cbfId": "438404",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1261165",
+      "dates": []
+    },
+    {
+      "cbfId": "612758",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1082607",
+      "dates": []
+    },
+    {
+      "cbfId": "613394",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1101943",
+      "dates": []
+    },
+    {
+      "cbfId": "678078",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1087916",
+      "dates": []
+    },
+    {
+      "cbfId": "591828",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "659732",
+      "dates": []
+    },
+    {
+      "cbfId": "317875",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "587600",
+      "dates": []
+    },
+    {
+      "cbfId": "405112",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "874291",
+      "dates": []
+    },
+    {
+      "cbfId": "423055",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "879407",
+      "dates": []
+    },
+    {
+      "cbfId": "384004",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "594549",
+      "dates": []
+    },
+    {
+      "cbfId": "418368",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1277900",
+      "dates": []
+    },
+    {
+      "cbfId": "646352",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1089150",
+      "dates": []
+    },
+    {
+      "cbfId": "715036",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1502302",
+      "dates": []
+    },
+    {
+      "cbfId": "658041",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1223705",
+      "dates": []
+    },
+    {
+      "cbfId": "648642",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1361795",
+      "dates": []
+    },
+    {
+      "cbfId": "727079",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1094915",
+      "dates": []
+    },
+    {
+      "cbfId": "597155",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1048798",
+      "dates": []
+    },
+    {
+      "cbfId": "364100",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "371212",
+      "dates": []
+    },
+    {
+      "cbfId": "322960",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "404306",
+      "dates": []
+    },
+    {
+      "cbfId": "427516",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "671065",
+      "dates": []
+    },
+    {
+      "cbfId": "577384",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "863105",
+      "dates": []
+    },
+    {
+      "cbfId": "305613",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "979481",
+      "dates": []
+    },
+    {
+      "cbfId": "434417",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "643367",
+      "dates": []
+    },
+    {
+      "cbfId": "642984",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "979994",
+      "dates": []
+    },
+    {
+      "cbfId": "442425",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "609028",
+      "dates": []
+    },
+    {
+      "cbfId": "311880",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "376137",
+      "dates": []
+    },
+    {
+      "cbfId": "716657",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1363037",
+      "dates": []
+    },
+    {
+      "cbfId": "703742",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1100086",
+      "dates": []
+    },
+    {
+      "cbfId": "597358",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1091998",
+      "dates": []
+    },
+    {
+      "cbfId": "184506",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "214199",
+      "dates": []
+    },
+    {
+      "cbfId": "311722",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "544423",
+      "dates": []
+    },
+    {
+      "cbfId": "392794",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "935711",
+      "dates": []
+    },
+    {
+      "cbfId": "306468",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "725078",
+      "dates": []
+    },
+    {
+      "cbfId": "563763",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1227910",
+      "dates": []
+    },
+    {
+      "cbfId": "292137",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "145713",
+      "dates": []
+    },
+    {
+      "cbfId": "634184",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1103651",
+      "dates": []
+    },
+    {
+      "cbfId": "758794",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1377736",
+      "dates": []
+    },
+    {
+      "cbfId": "537067",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1022546",
+      "dates": []
+    },
+    {
+      "cbfId": "389845",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "972426",
+      "dates": []
+    },
+    {
+      "cbfId": "463114",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "640202",
+      "dates": []
+    },
+    {
+      "cbfId": "373133",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "697736",
+      "dates": []
+    },
+    {
+      "cbfId": "441885",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "978092",
+      "dates": []
+    },
+    {
+      "cbfId": "171418",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "99487",
+      "dates": []
+    },
+    {
+      "cbfId": "184363",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "108621",
+      "dates": []
+    },
+    {
+      "cbfId": "312818",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "986099",
+      "dates": []
+    },
+    {
+      "cbfId": "546058",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "919549",
+      "dates": []
+    },
+    {
+      "cbfId": "437739",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "742130",
+      "dates": []
+    },
+    {
+      "cbfId": "629613",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1086376",
+      "dates": []
+    },
+    {
+      "cbfId": "689766",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1156561",
+      "dates": []
+    },
+    {
+      "cbfId": "614438",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1111771",
+      "dates": []
+    },
+    {
+      "cbfId": "432204",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "490432",
+      "dates": []
+    },
+    {
+      "cbfId": "511152",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "680603",
+      "dates": []
+    },
+    {
+      "cbfId": "542210",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "659231",
+      "dates": []
+    },
+    {
+      "cbfId": "355536",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "863090",
+      "dates": []
+    },
+    {
+      "cbfId": "671056",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1165479",
+      "dates": []
+    },
+    {
+      "cbfId": "402484",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "797648",
+      "dates": []
+    },
+    {
+      "cbfId": "520789",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "936124",
+      "dates": []
+    },
+    {
+      "cbfId": "551313",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "906773",
+      "dates": []
+    },
+    {
+      "cbfId": "731715",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1100830",
+      "dates": []
+    },
+    {
+      "cbfId": "541093",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "871660",
+      "dates": []
+    },
+    {
+      "cbfId": "438314",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "691315",
+      "dates": []
+    },
+    {
+      "cbfId": "466221",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "978278",
+      "dates": []
+    },
+    {
+      "cbfId": "613249",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1092442",
+      "dates": []
+    },
+    {
+      "cbfId": "608159",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "942557",
+      "dates": []
+    },
+    {
+      "cbfId": "758230",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1220176",
+      "dates": []
+    },
+    {
+      "cbfId": "437184",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "871664",
+      "dates": []
+    },
+    {
+      "cbfId": "552219",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "978561",
+      "dates": []
+    },
+    {
+      "cbfId": "313930",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "197513",
+      "dates": []
+    },
+    {
+      "cbfId": "392116",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "663269",
+      "dates": []
+    },
+    {
+      "cbfId": "418597",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "973729",
+      "dates": []
+    },
+    {
+      "cbfId": "588260",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1003423",
+      "dates": []
+    },
+    {
+      "cbfId": "307928",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "902506",
+      "dates": []
+    },
+    {
+      "cbfId": "546108",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "867996",
+      "dates": []
+    },
+    {
+      "cbfId": "410046",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "976619",
+      "dates": []
+    },
+    {
+      "cbfId": "516783",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "715744",
+      "dates": []
+    },
+    {
+      "cbfId": "714073",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1273516",
+      "dates": []
+    },
+    {
+      "cbfId": "567495",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "687120",
+      "dates": []
+    },
+    {
+      "cbfId": "759439",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1500021",
+      "dates": []
+    },
+    {
+      "cbfId": "358796",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "742304",
+      "dates": []
+    },
+    {
+      "cbfId": "615466",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1366401",
+      "dates": []
+    },
+    {
+      "cbfId": "353952",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1013893",
+      "dates": []
+    },
+    {
+      "cbfId": "704575",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1006975",
+      "dates": []
+    },
+    {
+      "cbfId": "370433",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "731714",
+      "dates": []
+    },
+    {
+      "cbfId": "500479",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1166315",
+      "dates": []
+    },
+    {
+      "cbfId": "639066",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1082605",
+      "dates": []
+    },
+    {
+      "cbfId": "674429",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1102308",
+      "dates": []
+    },
+    {
+      "cbfId": "536476",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "753322",
+      "dates": []
+    },
+    {
+      "cbfId": "644343",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "883280",
+      "dates": []
+    },
+    {
+      "cbfId": "341672",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "307109",
+      "dates": []
+    },
+    {
+      "cbfId": "522951",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "724524",
+      "dates": []
+    },
+    {
+      "cbfId": "535947",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "726100",
+      "dates": []
+    },
+    {
+      "cbfId": "722394",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1097104",
+      "dates": []
+    },
+    {
+      "cbfId": "630345",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1117362",
+      "dates": []
+    },
+    {
+      "cbfId": "307409",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "855565",
+      "dates": []
+    },
+    {
+      "cbfId": "365936",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "852923",
+      "dates": []
+    },
+    {
+      "cbfId": "688145",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1095769",
+      "dates": []
+    },
+    {
+      "cbfId": "563832",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "976321",
+      "dates": []
+    },
+    {
+      "cbfId": "511467",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "980851",
+      "dates": []
+    },
+    {
+      "cbfId": "452699",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "987943",
+      "dates": []
+    },
+    {
+      "cbfId": "455012",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "792508",
+      "dates": []
+    },
+    {
+      "cbfId": "610215",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "988041",
+      "dates": []
+    },
+    {
+      "cbfId": "369687",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "978221",
+      "dates": []
+    },
+    {
+      "cbfId": "349712",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "873695",
+      "dates": []
+    },
+    {
+      "cbfId": "186040",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "155115",
+      "dates": []
+    },
+    {
+      "cbfId": "341787",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "177539",
+      "dates": []
+    },
+    {
+      "cbfId": "319821",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "867523",
+      "dates": []
+    },
+    {
+      "cbfId": "708727",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1227004",
+      "dates": []
+    },
+    {
+      "cbfId": "466133",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "723156",
+      "dates": []
+    },
+    {
+      "cbfId": "710675",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1503275",
+      "dates": []
+    },
+    {
+      "cbfId": "685741",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1039530",
+      "dates": []
+    },
+    {
+      "cbfId": "438632",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "1010297",
+      "dates": []
+    },
+    {
+      "cbfId": "393315",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "681841",
+      "dates": []
+    },
+    {
+      "cbfId": "328561",
+      "reason": "missing/conflicting independent TM DOB",
+      "tmId": "606729",
+      "dates": []
+    }
+  ],
+  "stats": {
+    "BRA3-2020": {
+      "matches": 92,
+      "normalizedNames": 92,
+      "newDOB": 15
+    },
+    "BRA3-2021": {
+      "matches": 111,
+      "normalizedNames": 111,
+      "newDOB": 13
+    },
+    "BRA3-2022": {
+      "matches": 115,
+      "normalizedNames": 115,
+      "newDOB": 21
+    },
+    "BRA3-2023": {
+      "matches": 178,
+      "normalizedNames": 178,
+      "newDOB": 33
+    },
+    "BRA3-2024": {
+      "matches": 170,
+      "normalizedNames": 170,
+      "newDOB": 27
+    },
+    "BRA3-2025": {
+      "matches": 222,
+      "normalizedNames": 222,
+      "newDOB": 38
+    },
+    "BRA4-2020": {
+      "matches": 145,
+      "normalizedNames": 145,
+      "newDOB": 33
+    },
+    "BRA4-2021": {
+      "matches": 161,
+      "normalizedNames": 161,
+      "newDOB": 55
+    },
+    "BRA4-2022": {
+      "matches": 194,
+      "normalizedNames": 194,
+      "newDOB": 50
+    },
+    "BRA4-2023": {
+      "matches": 234,
+      "normalizedNames": 234,
+      "newDOB": 81
+    },
+    "BRA4-2024": {
+      "matches": 257,
+      "normalizedNames": 257,
+      "newDOB": 95
+    },
+    "BRA4-2025": {
+      "matches": 335,
+      "normalizedNames": 335,
+      "newDOB": 129
+    },
+    "BRA3-2026": {
+      "matches": 387,
+      "normalizedNames": 1
+    },
+    "BRA4-2026": {
+      "matches": 447,
+      "normalizedNames": 12
+    }
+  },
+  "examples": [
+    {
+      "cbfId": "371355",
+      "season": 2020,
+      "league": "BRA3",
+      "club": "Boa / MG",
+      "oldName": "Diego Diego Alves Vieira",
+      "newName": "Diego Ceará",
+      "newDOB": "1993-06-10",
+      "newTM": null,
+      "newPrice": null
+    },
+    {
+      "cbfId": "436565",
+      "season": 2020,
+      "league": "BRA3",
+      "club": "Boa / MG",
+      "oldName": "Cesar Cesar Rodrigues de O ...",
+      "newName": "Cesar",
+      "newDOB": "1997-02-28",
+      "newTM": null,
+      "newPrice": null
+    },
+    {
+      "cbfId": "453528",
+      "season": 2020,
+      "league": "BRA3",
+      "club": "Boa / MG",
+      "oldName": "Kaio Cristian Kaio Cristian Gomes  ...",
+      "newName": "Kaio Cristian",
+      "newDOB": "1998-07-18",
+      "newTM": null,
+      "newPrice": null
+    },
+    {
+      "cbfId": "320834",
+      "season": 2020,
+      "league": "BRA3",
+      "club": "Botafogo / PB",
+      "oldName": "Cassinho Cassio Gabriel Vilel ...",
+      "newName": "Cassio Gabriel",
+      "newDOB": "1992-08-29",
+      "newTM": null,
+      "newPrice": null
+    },
+    {
+      "cbfId": "516417",
+      "season": 2020,
+      "league": "BRA3",
+      "club": "Brusque / SC",
+      "oldName": "Daniel Gon ... Daniel Goncalves Batista",
+      "newName": "Daniel Goncalves",
+      "newDOB": "1999-08-05",
+      "newTM": null,
+      "newPrice": null
+    },
+    {
+      "cbfId": "334836",
+      "season": 2020,
+      "league": "BRA3",
+      "club": "Ituano / SP",
+      "oldName": "Edson Edson Oliveira Barreto",
+      "newName": "Edson",
+      "newDOB": "1993-08-31",
+      "newTM": null,
+      "newPrice": null
+    },
+    {
+      "cbfId": "462514",
+      "season": 2020,
+      "league": "BRA3",
+      "club": "Ituano / SP",
+      "oldName": "Mateus Cri ... Mateus Barbosa Santos",
+      "newName": "Mateus Santos",
+      "newDOB": "1999-01-19",
+      "newTM": null,
+      "newPrice": null
+    },
+    {
+      "cbfId": "382393",
+      "season": 2020,
+      "league": "BRA3",
+      "club": "Jacuipense / BA",
+      "oldName": "Luan Luan Meirelles Santo ...",
+      "newName": "Luan",
+      "newDOB": "1995-05-25",
+      "newTM": null,
+      "newPrice": null
+    },
+    {
+      "cbfId": "295793",
+      "season": 2020,
+      "league": "BRA3",
+      "club": "Manaus / AM",
+      "oldName": "Rennan Rennan Fonseca Siqueira",
+      "newName": "Rennan",
+      "newDOB": "1995-03-28",
+      "newTM": null,
+      "newPrice": null
+    },
+    {
+      "cbfId": "439009",
+      "season": 2020,
+      "league": "BRA3",
+      "club": "Remo / PA",
+      "oldName": "Ricardo Lu ... Ricardo Luz Araujo",
+      "newName": "Ricardo Luz Araujo",
+      "newDOB": "1995-02-23",
+      "newTM": null,
+      "newPrice": null
+    },
+    {
+      "cbfId": "184800",
+      "season": 2020,
+      "league": "BRA3",
+      "club": "São José / RS",
+      "oldName": "Tiago Tiago de Souza Nascimento",
+      "newName": "Tiago",
+      "newDOB": "1990-02-09",
+      "newTM": null,
+      "newPrice": null
+    },
+    {
+      "cbfId": "320951",
+      "season": 2020,
+      "league": "BRA3",
+      "club": "Treze / PB",
+      "oldName": "Alisson Alisson Agostinho Ca ...",
+      "newName": "Alisson Cassiano",
+      "newDOB": "1994-05-28",
+      "newTM": null,
+      "newPrice": null
+    }
+  ]
+}

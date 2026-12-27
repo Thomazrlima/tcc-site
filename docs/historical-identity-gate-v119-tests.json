@@ -1,0 +1,119 @@
+{
+  "results": [
+    {
+      "file": "BOL1-2021-espn-partidas.json",
+      "rows": 475,
+      "verified": 10
+    },
+    {
+      "file": "COL1-2020-espn-partidas.json",
+      "rows": 664,
+      "verified": 79
+    },
+    {
+      "file": "COL1-2021-espn-partidas.json",
+      "rows": 893,
+      "verified": 97
+    },
+    {
+      "file": "COL1-2022-espn-partidas.json",
+      "rows": 857,
+      "verified": 93
+    },
+    {
+      "file": "COL1-2023-espn-partidas.json",
+      "rows": 933,
+      "verified": 95
+    },
+    {
+      "file": "COL1-2024-espn-partidas.json",
+      "rows": 892,
+      "verified": 104
+    },
+    {
+      "file": "COL1-2025-espn-partidas.json",
+      "rows": 834,
+      "verified": 86
+    },
+    {
+      "file": "ECU1-2021-espn-partidas.json",
+      "rows": 611,
+      "verified": 52
+    },
+    {
+      "file": "ECU1-2022-espn-partidas.json",
+      "rows": 574,
+      "verified": 56
+    },
+    {
+      "file": "ECU1-2023-espn-partidas.json",
+      "rows": 615,
+      "verified": 67
+    },
+    {
+      "file": "ECU1-2024-espn-partidas.json",
+      "rows": 627,
+      "verified": 55
+    },
+    {
+      "file": "ECU1-2025-espn-partidas.json",
+      "rows": 666,
+      "verified": 48
+    },
+    {
+      "file": "MEX1-2020-espn-partidas.json",
+      "rows": 737,
+      "verified": 401
+    },
+    {
+      "file": "MEX1-2021-espn-partidas.json",
+      "rows": 727,
+      "verified": 431
+    },
+    {
+      "file": "MEX1-2022-espn-partidas.json",
+      "rows": 722,
+      "verified": 417
+    },
+    {
+      "file": "MEX1-2023-espn-partidas.json",
+      "rows": 770,
+      "verified": 458
+    },
+    {
+      "file": "MEX1-2024-espn-partidas.json",
+      "rows": 727,
+      "verified": 416
+    },
+    {
+      "file": "MEX1-2025-espn-partidas.json",
+      "rows": 763,
+      "verified": 391
+    }
+  ],
+  "checked": [
+    {
+      "name": "Jorge Padilla",
+      "oldId": "726030",
+      "newId": "espn-observation:MEX1:2021:177",
+      "provider": "espn:217148",
+      "minutes": 1577
+    },
+    {
+      "name": "Gabriel Torres",
+      "oldId": "712141",
+      "newId": "espn-observation:MEX1:2021:581",
+      "provider": "espn:102091",
+      "minutes": 1021
+    },
+    {
+      "name": "Jonathan Perlaza",
+      "oldId": "973527",
+      "newId": "espn-observation:MEX1:2023:90",
+      "provider": "espn:301280",
+      "minutes": 1193
+    }
+  ],
+  "rCount": 9389,
+  "rBlocked": 7122
+}

@@ -2,7 +2,7 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão do código neste repositório (V117)
+## Versão operacional atual (V119)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
@@ -12,14 +12,14 @@ Aplicação de triagem, não ferramenta de negociação nem recomendação defin
 - **Comparar:** compare atletas, mantendo fonte e temporada explícitas.
 - **Dados:** consulte escopo e informações de auditabilidade.
 
-V117 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.798 atletas vinculados de 2.882 atletas únicos na coorte técnica (62,4%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.427 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
+V119 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.798 atletas vinculados de 2.882 atletas únicos na coorte técnica (62,4%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.427 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
 
 Para executar a cópia do site, sirva o diretório `dist` por HTTP (por exemplo, `python -m http.server 8080 --directory dist`). A integração usa `dist/fotmob-ranking-v108.mjs` e `dist/fotmob-ranking-index-v115.json`; o código está separado dos conjuntos acadêmicos privados. Confira [QA responsivo](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/qa-responsive-v108.html) e [registro V108](docs/QA-V108.md), [universo V115](docs/full-universe-v115.json) e [auditoria de sensibilidade](docs/SENSIBILIDADE-V110.md).
 
 
 ## Fluxo real da aplicação (V119)
 
-Capturas obtidas em 27/12/2026 da aplicação publicada, não protótipos. O site em execução está na V119, com restrições de identidade histórica; a cópia executável neste repositório ainda está na V117 enquanto ocorre a revisão do versionamento da V119. Esta atualização é apenas documental.
+Capturas obtidas em 27/12/2026 da aplicação publicada. Código, arquivos derivados e documentação desta versão foram reunidos na main. A candidata V118 rejeitada não foi integrada.
 
 ### Prancheta e recomendações por clube
 
@@ -96,3 +96,7 @@ As 28 cópias de índices e perfis de V109–V112 já substituídas foram retira
 ### V117 — biblioteca histórica de clubes e identidade
 
 516 recortes clube-temporada de Série C/D (16.291 observações CBF, não censo oficial), consultáveis em Clubes, 2020–2025. Escopo descritivo, sem score, formação presumida ou alteração da prancheta. 841 IDs com nome canônico corrigido em 2.054 observações; preservação de nome fonte. 511 recortes AUF reconcilidados por allowlist de evidência anterior, ambas datas de nascimento preservadas; 3 recortes CBF sem identidade confirmada degradados a ID fonte. Loader histórico tolera falha de uma liga sem tratar como zero registros. V115 continua sendo o índice score vigente. Testes e manifesto em docs/.
+
+### V119 — revisão independente de identidade histórica
+
+A candidata V118 foi rejeitada após identificação de homônimos e dados biográficos financeiros incorretos na origem ESPN V77. A V119 aplica proteção por ID do provedor, DOB independente, clube e recorte a 13.087 observações de partidas ESPN 2020–25 e 9.389 registros históricos de elencos derivados de partidas. 3.356 vínculos antigos foram confirmados e 3.232 avaliações foram reconstruídas de snapshots históricos com data limite; os demais vínculos sem comprovação não recebem preço, retrato ou nota por associação automática. Os dados esportivos observados permanecem inalterados. As consultas México 2021/2023 e Colômbia 2024 usam recortes inteiros ESPN com 409/435/103 avaliações confirmadas; API segue como alternativa independente. Colômbia 2025 oferece ESPN complementar (18 clubes), com 86 avaliações confirmadas. Os testes preservam filtro estrito, observações locais e excluem três associações incorretas. C/D recebem 1.123 nomes adicionais e 590 DOB históricos por ID CBF oficial (sem alterar papéis/performance/nota). Consulte os manifestos e testes em docs/.

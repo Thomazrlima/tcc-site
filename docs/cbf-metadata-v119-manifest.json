@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "method": "CBF official persistent ID; no new score, identity or price substitution",
+  "files": [
+    {
+      "file": "cbf-metadata-v119.json",
+      "bytes": 255392,
+      "sha256": "e91423384a250b59518311064e7289643de51c8ba74f640b1909fd8ba1688f52"
+    },
+    {
+      "file": "cbf-metadata-v119.mjs",
+      "bytes": 1813,
+      "sha256": "e078938162560c1ec110f64be4c6702548e570c37881d253f141d6e7ed0f1afd"
+    },
+    {
+      "file": "historical-overlays-v119.mjs",
+      "bytes": 8666,
+      "sha256": "51a9f2765a24085c1fe1e6e2462183a6c934d6a0ba9a7ce9168b4508adb0b47d"
+    },
+    {
+      "file": "historical-cbf-clubs-v119.mjs",
+      "bytes": 5369,
+      "sha256": "9b280e27ede6264a0118606bdecdb615a6c65c8c371e4dbc859ae46d96427e40"
+    },
+    {
+      "file": "build.py",
+      "bytes": 11123,
+      "sha256": "fbe34b9f47e0a0420966a5459c3f72954d230dfd2eeb6b57edc279959660b24d"
+    },
+    {
+      "file": "apply_v119.py",
+      "bytes": 3405,
+      "sha256": "38ca89610c32a81a82af57eec25389228cd3dfdb265ee3e741071eefcd13731a"
+    },
+    {
+      "file": "test.mjs",
+      "bytes": 2859,
+      "sha256": "0fab5ddeca4d7ca5b3b2fe4f68e041f7a5cca37258849fe33c6e3800f81cd66b"
+    },
+    {
+      "file": "test-integrated.mjs",
+      "bytes": 3104,
+      "sha256": "7c7047f32fd256e6321881de6fd0c7bde88280130a319c2854a88d3562d54135"
+    },
+    {
+      "file": "test-results.json",
+      "bytes": 2810,
+      "sha256": "3632761a3800c2a5ca98c794641992ccd48eb23be406cf1a587ed7118550e47a"
+    },
+    {
+      "file": "test-integrated-results.json",
+      "bytes": 350,
+      "sha256": "18b8294725e21be2f79974e1468395a81a8f2c9361b72c72049055c2c88053ad"
+    },
+    {
+      "file": "audit.json",
+      "bytes": 36871,
+      "sha256": "2d0c0cedee11d8ccba3a64d4b3b90cf2af4a2784d51f0116f82ac4d0c526c950"
+    },
+    {
+      "file": "README.md",
+      "bytes": 4578,
+      "sha256": "681bfc1f3653f219ffa3b6181d21e69b0d57a1f552ad5695b32e26804088c22f"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "competitionNames": 222,
+  "competitionDOB": 38,
+  "budgetQueryBefore": 58,
+  "budgetQueryAfter": 59,
+  "newEligible": [
+    {
+      "name": "Tito",
+      "id": "cbf:537899",
+      "age": 25,
+      "value": 200000,
+      "date": "2025-11-24"
+    }
+  ],
+  "roster": 38,
+  "rosterDOB": 13,
+  "officialAliases": 12,
+  "requests": 1
+}

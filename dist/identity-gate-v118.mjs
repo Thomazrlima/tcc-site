@@ -1,0 +1,28 @@
+// Fail closed on historical match rows. Applicable to 2020–2025 *-espn-partidas.json only.
+const ROOT='./historical-identity-gate-v118',RE=/^[A-Z0-9]+-202[0-5]-espn-partidas\.json$/;
+const cache=new Map();
+async function read(path){const r=await fetch(ROOT+'/'+path+'.gz');if(!r.ok)throw Error('Gate de identidade ausente: '+path);const b=new Uint8Array(await r.arrayBuffer());return JSON.parse(b[0]===31&&b[1]===139?await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).text():new TextDecoder().decode(b));}
+function load(path){if(!cache.has(path))cache.set(path,read(path).catch(e=>{cache.delete(path);throw e}));return cache.get(path)}
+const equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+const localRef=(f,i)=>'espn-observation:'+f.split('-espn-')[0].replace('-',':')+':'+i;
+function fallback(f,i,name,club,metrics){return [null,name,club,metrics,localRef(f,i),null,null,null,null,null,false,'gate_pointer_or_asset_missing',null];}
+const objectMetrics=r=>[r.minutes??null,r.games??null,r.starts??null,r.goals??null,r.assists??null];
+function canApply(a,r){return a&&(r.name===a[1]||r.sourceName===a[1])&&r.club===a[2]&&equal(a[3].slice(0,5),objectMetrics(r));}
+export function gateObservation(r,shard){
+ if(!RE.test(r?.sourceFile||'')||!Number.isInteger(r.sourceOrdinal))return r;
+ const f=r.sourceFile,i=r.sourceOrdinal,a=shard?.rows?.[i],x=canApply(a,r)?a:fallback(f,i,r.name,r.club,objectMetrics(r));const m=x[8];
+ return {...r,id:x[4],sourceId:x[5]||x[4],providerEspnId:x[5],identityVerified:x[10],identityQuarantined:!x[10],dateOfBirth:x[6],age:x[7],birthEvidence:x[12],photo:x[9],marketReference:m,marketReferenceAsOf:m,value:m?.value??null,valuationDate:m?.date??null,canonicalTmId:x[10]?x[4]:null,identityGate:x[11]};
+}
+export async function gateHistoricalList(rows){const files=[...new Set(rows.filter(r=>RE.test(r?.sourceFile||'')).map(r=>r.sourceFile))];const maps=new Map(await Promise.all(files.map(async f=>[f,await load(f).catch(()=>null)])));return rows.map(r=>gateObservation(r,maps.get(r.sourceFile)))}
+export async function gateCompetitionRows(rows,file){if(!RE.test(file||''))return rows;const shard=await load(file).catch(()=>null);return rows.map((r,i)=>{const a=shard?.rows?.[i],ok=a&&String(r[0])===a[0]&&r[1]===a[1]&&r[2]===a[2]&&equal(r.slice(3,8),a[3].slice(0,5))&&equal(r.slice(9,11),a[3].slice(6,8)),x=ok?a:fallback(file,i,r[1],r[2],r.slice(3,11)),p=[...r];while(p.length<22)p.push(null);p[0]=x[4];p[12]=x[9];p[13]=x[8]?.value??null;p[14]=x[8]?.date??null;p[16]=x[10]?x[4]:null;p[18]=x[6];p[20]=x[8];p[21]={identityQuarantined:!x[10],identityGate:x[11],espnId:x[5]};return p})}
+const bucket=id=>{let h=2166136261;for(const c of new TextEncoder().encode(String(id))){h=Math.imul(h^c,16777619)>>>0}return(h%16).toString(16)};
+export async function gatedProfileReferences(id){return (await load('profiles/'+bucket(id)+'.json').catch(()=>null))?.players?.[String(id)]||[]}
+const bad=new Set(['espn:217148','espn:301280','espn:102091']);
+export async function gateHistoricalRoster(r){if(!r||r.season>=2026||!r.players||(!r.matchDerived&&!r.players.some(p=>bad.has(String(p.sourceId))||bad.has('espn:'+p.espnHistoricalMatchEvidence?.espnId))))return r;const entries=(await load('rosters/'+r.league+'-'+r.season+'.json').catch(()=>null))?.rows||{};const out=r.players.map((p,i)=>{const sid=p.espnHistoricalMatchEvidence?.espnId?'espn:'+p.espnHistoricalMatchEvidence.espnId:String(p.sourceId);if(!sid.startsWith('espn:')||(!r.matchDerived&&!bad.has(sid)))return p;const a=entries[r.clubId+'|'+r.season+'|'+r.league+'|'+i],valid=a&&String(p.id)===a[0]&&String(p.sourceId)===a[1]&&p.name===a[2]&&equal([p.minutes??null,p.games??null,p.starts??null,p.goals??null,p.assists??null],a[3]),x=valid?a[4]:[null,p.name,null,null,'espn-roster:'+r.clubId+':'+r.season+':'+i,sid,null,null,null,null,false,'gate_roster_pointer_missing',null];return {...p,id:x[4],sourceId:x[5]||sid,canonicalTmId:x[10]?x[4]:null,profileBirth:x[6],dateOfBirth:x[6],age:x[7],photo:x[9],latestMarket:x[8],marketReferenceAsOf:x[8],identityVerified:x[10],identityQuarantined:!x[10],identityGate:x[11],tccLinked:x[10]&&String(p.id)===String(x[4])&&!!p.tccLinked,profilePosition:x[10]?p.profilePosition:null,historicalMacro:x[10]?p.historicalMacro:null,identitySource:x[10]?'DOB ESPN/TM + clube/liga/ano':'Identidade financeira não confirmada',marketReference:x[8]};});return {...r,players:out,linkedCount:out.filter(p=>p.tccLinked).length,identityCount:out.filter(p=>p.identityVerified).length,marketCount:out.filter(p=>p.latestMarket).length,photoCount:out.filter(p=>p.photo).length}}
+
+// Pull only the existing source rows matching the audited pointer and then gate. Callbacks return players or a {players} object.
+export async function loadGatedProfileObservations(id,{loadOriginal,loadPreferred}){
+ const refs=await gatedProfileReferences(id),groups=new Map();for(const [f,i,l,y] of refs){const k=l+'|'+y;const list=groups.get(k)||[];list.push([f,i,l,y]);groups.set(k,list)}
+ const found=[];await Promise.all([...groups.values()].map(async refs=>{const [,,l,y]=refs[0];const bases=await Promise.allSettled([loadOriginal(l,y),loadPreferred?loadPreferred(l,y):null]);const rows=bases.flatMap(b=>b.status==='fulfilled'?(Array.isArray(b.value)?b.value:b.value?.players||[]):[]);for(const [f,i]of refs){const r=rows.find(a=>a.sourceFile===f&&a.sourceOrdinal===i);if(r)found.push(r)}}));
+ const gated=await gateHistoricalList(found),seen=new Set();return gated.filter(r=>String(r.id)===String(id)&&!seen.has(r.sourceFile+'|'+r.sourceOrdinal)&&seen.add(r.sourceFile+'|'+r.sourceOrdinal));
+}
