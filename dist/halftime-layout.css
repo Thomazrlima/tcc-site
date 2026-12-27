@@ -249,3 +249,8 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
 .budget-presets button{padding:5px 8px;font-size:11px;min-height:34px;border:1px solid #46505d;border-radius:5px;background:#202630;color:#d9e2eb;white-space:nowrap}
 .budget-presets button[aria-pressed=true]{background:#482a24;color:#fff;border-color:#ff714f}
 #boardBudget[aria-invalid=true],#budget[aria-invalid=true]{outline:1px solid #ff714f}
+
+/* Captioned action photos: the central subject remains identifiable. */
+.club-row .avatar.portrait-upper,.player-hero .avatar.portrait-upper{object-position:50% 8%}
+.club-row .avatar.portrait-action{object-fit:cover;object-position:50% 20%}
+#board .slot.filled img.portrait-action{object-position:50% 8%!important;transform:scale(2);transform-origin:50% 25%}
