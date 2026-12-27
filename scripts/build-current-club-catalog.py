@@ -23,7 +23,7 @@ with cf.ThreadPoolExecutor(max_workers=3) as ex:
 clubs={};index={};cov=json.loads((D/'latam-data/index.json').read_text())['coverage']
 for lg,ts in teams.items():
  c=next(x for x in cov if x['league']==lg and x['year']==2026)
- file=c['file'];data=json.loads((D/'latam-data'/file).read_text())
+ file=c.get('clubFile',c['file']);data=json.loads((D/'latam-data'/file).read_text())
  for tid,name in ts.items():
   id=mapping.get(lg,{}).get(tid,'espnclub:'+lg+':'+tid);members=[r for r in data if r[2]==name]
   if not members:continue
@@ -31,7 +31,7 @@ for lg,ts in teams.items():
   index[id+'|2026|'+lg]={'clubId':id,'season':2026,'league':lg,'relatedCount':len(members),'playedCount':sum((r[4]or 0)>0 for r in members),'minutesCount':sum(r[3] is not None for r in members),'primary':True,'supplemental':True,'source':'ESPN','expectedMatches':None,'observedMatches':None}
 def norm(n):return re.sub('[^a-z0-9]+','-',unicodedata.normalize('NFKD',n).encode('ascii','ignore').decode().lower()).strip('-')
 for lg in ['BRA3','BRA4']:
- c=next(x for x in cov if x['league']==lg and x['year']==2026);file=c['file'];data=json.loads((D/'latam-data'/file).read_text());group=collections.defaultdict(list)
+ c=next(x for x in cov if x['league']==lg and x['year']==2026);file=c.get('clubFile',c['file']);data=json.loads((D/'latam-data'/file).read_text());group=collections.defaultdict(list)
  for r in data:group[r[2]].append(r)
  for name,members in group.items():
   id='cbfclub:'+lg+':'+norm(name)

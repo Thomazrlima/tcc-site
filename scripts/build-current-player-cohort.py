@@ -20,7 +20,7 @@ for file in (D/'historical-rosters').glob('*.json'):
     dt=datetime.date.fromisoformat(str(birth)[:10]);ref=datetime.date(2026,12,26);age=ref.year-dt.year-((ref.month,ref.day)<(dt.month,dt.day))
    except:age=None
    record=espn.get(key+'|'+id);matched=record and record['games']==p.get('games') and (p.get('goals') is None or record['goals']==p.get('goals'))
-   match=line.get(str(p['sourceId']));role=roles.get(match.get('slot')) if match else None
+   match=line.get(str(p['sourceId']));observedRole=roles.get(match.get('slot')) if match else None;role=observedRole
    role=role or (link.get('profilePosition') or {}).get('role') or bio.get('profile2026') or rolemap.get(id)
    if role not in roles.values():role=None
    m=(link.get('profilePosition') or {}).get('macro') or p.get('positionMacro') or (link.get('historicalMacro') or {}).get('macro')
@@ -29,7 +29,7 @@ for file in (D/'historical-rosters').glob('*.json'):
    vals=[p.get('latestMarket'),current.get(id),market.get(id,{}).get('latestObserved'),market_enrichment.get(id),web_markets.get(id)]
    v=max([v for v in vals if v and v.get('date','').startswith('2026') and isinstance(v.get('value'),(int,float)) and v['value']>0],key=lambda x:x['date'],default=None)
    if cw.get('conflict'):v=None;age=None;role=roles.get(match.get('slot')) if match else None
-   q={**p,'id':id,'clubId':club,'club':clubs.get(club,club),'name':link.get('name') or bio.get('name') or o.get('alias') or p['name'],'photo':link.get('photo') or bio.get('photo'),'role':role,'macro':macro.get(m),'age':age,'dateOfBirth':birth,'roleEvidence':'observed' if match and role else 'registered' if role else 'unknown','goals':p.get('goals') if p.get('goals') is not None else record['goals'] if matched else None,'goalsSource':'CBF' if p.get('goals') is not None else 'ESPN' if matched else None,'assists':record['assists'] if matched else None,'espn':record if matched else None,'market':v}
+   q={**p,'id':id,'clubId':club,'club':clubs.get(club,club),'name':link.get('name') or bio.get('name') or o.get('alias') or p['name'],'photo':link.get('photo') or bio.get('photo'),'role':role,'macro':macro.get(m),'age':age,'dateOfBirth':birth,'roleEvidence':'observed' if observedRole and observedRole==role else 'registered' if role else 'unknown','goals':p.get('goals') if p.get('goals') is not None else record['goals'] if matched else None,'goalsSource':'CBF' if p.get('goals') is not None else 'ESPN' if matched else None,'assists':record['assists'] if matched else None,'espn':record if matched else None,'market':v}
    groups[(id,lg)].append(q)
 out=[]
 for (id,lg),rows in groups.items():

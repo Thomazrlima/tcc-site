@@ -1,3 +1,4 @@
+import {rankCurrentContext} from './current-context-rank.mjs';
 import {productionRows,completeTotal,observedTotal,career2026,rateSegments} from './career-series.mjs';
 import {historicalValuation} from './historical-market.mjs';
 import {shortClub} from './club-display.mjs';
@@ -103,12 +104,7 @@ function q(role,market=false){const club=$('boardClub').value,hard=$('excludeClu
 function candidateRows(query){const eligible=data.players.filter(r=>!query.excludeClub||!(r.clubIds||[]).includes(query.excludeClub));return rank(eligible,query)}
 function currentCandidateRows(query,team,order='calibrated'){
  const ranked=filterByMarketYear(currentPlayers.filter(r=>r.minutes>=query.minutes&&Number.isFinite(r.age)&&r.age>=query.minAge&&r.age<=query.maxAge&&query.leagues.includes(r.league)&&(!query.role||r.role===query.role)&&(!query.historical||r.roleEvidence==='observed')&&(!query.excludeClub||!r.clubIds.includes(query.excludeClub))&&(!query.search||r.name.toLowerCase().includes(query.search.toLowerCase()))),2026,query.budget,currentMarket.players);
- const weights=query.weights,base=adjustedOrder(ranked,currentCalIndex,weights);const scarce=(team?.metrics?.bigChances?.percentile??team?.metrics?.shots?.percentile);
- const contextual=['clubfit','pareto'].includes(order)&&Number.isFinite(scarce)&&['Centre-Forward','Second Striker','Left Winger','Right Winger'].includes(query.role);
- for(const r of base){r.currentContext=contextual?(scarce<50?'conversion':'production'):null;r.contextValue=contextual?(scarce<50&&r.shots>=10?r.goals/r.shots:scarce>=50&&r.assists!=null&&r.minutes>0?90*(r.goals+r.assists)/r.minutes:null):null;}
- if(order==='price')base.sort((a,b)=>a.marketReference.value-b.marketReference.value||b.minutes-a.minutes);
- else if(contextual)base.sort((a,b)=>Number(Number.isFinite(b.contextValue))-Number(Number.isFinite(a.contextValue))||(b.contextValue??-1)-(a.contextValue??-1)||(b.calibrated?.score??-1)-(a.calibrated?.score??-1)||b.minutes-a.minutes);
- return distinctClubCandidates(base);
+ return rankCurrentContext(ranked,currentCalIndex,query.weights,team,query.role,order);
 }
 
 const roleName=r=>roleLabels[r.role]||r.role||r.macro||'—',defense=r=>macroOf(r)==='defensor'||r==='Goalkeeper';
@@ -265,6 +261,14 @@ function renderClubLegacy(){syncPickers();const id=$('clubSelect').value,season=
 $('clubPanel').innerHTML=head+(Number.isFinite(+season)&&selectTeamStyle(teamStyle?.profiles,id,+season)?'<button type="button" class="club-library-style" data-team-style data-club="'+esc(id)+'" data-year="'+esc(season)+'">Perfil de jogo · '+esc(season)+' '+icon('chevron-right')+'</button>':'')+(Object.keys(groups).length?'<div class="club-grid">'+Object.entries(groups).map(([k,rs])=>'<article class="club-card"><h3>'+esc(k.charAt(0).toUpperCase()+k.slice(1))+' <span class="pill">'+rs.length+'</span></h3>'+rs.map(r=>'<div class="club-row">'+avatar(r.id,r.name,r.photo)+'<div class="club-row-name">'+(Boolean(archive.people[r.id]||records.has(r.id))?'<button data-profile="'+r.id+'">'+esc(r.name)+'</button>':esc(r.name))+'<small>'+esc(r.league?leagues[r.league]||r.league:r.role?roleLabels[r.role]||r.role:'')+(r.expectedReturn?'Retorno previsto · ':'' )+(r.multipleClubs?' · totais de vários clubes':'')+'</small></div><div class="club-numbers">'+(r.minutes!=null?fmt(r.goals)+' G · '+fmt(r.assists)+' A<br>'+fmt(r.minutes)+' min':r.value?money(r.value):'')+'</div></div>').join('')+'</article>').join('')+'</div>':'<div class="panel empty-result">Sem dados no recorte escolhido.</div>')}
 let rosterRequest=0;
 async function openRosterProfile(r,m){if(!r)return;try{await details()}catch{}const id=String(r.id),b=person(id),cc=currentPlayers.filter(x=>String(x.id)===id||x.sourceIds?.some(k=>String(k)===String(r.sourceId))),val=latestObservedValue(r),h={season:m.season,league:m.league,clubs:[m.clubId],club:archive.clubs[m.clubId],macro:r.macro,role:r.profilePosition?.role||r.positionObserved||null,profilePosition:r.profilePosition,positionObserved:r.positionObserved,positionObservedDate:r.positionObservedDate,games:r.games,starts:r.starts,minutes:r.minutes,goals:r.goals,assists:r.assists,yellows:r.yellows??r.espnStats?.yellows??null,reds:r.reds??r.espnStats?.reds??null,value:val?.value??null,valuationDate:val?.date??null,scope:r.source+' · '+(currentClubCatalog.clubs[m.clubId]?.scope||m.sourceScope||'recorte observado'),observed2026:m.season===2026,espnStats:r.espnStats};
+ if(m.season===2026&&r.source==='ESPN'&&['ARG','PER1'].includes(m.league)){
+  const coverage=competitionCatalog?.coverage?.find(c=>c.league===m.league&&c.year===2026&&c.regularPhaseTotals);
+  if(coverage){try{
+   if(!supplementalLeagueCache.has(coverage.file))supplementalLeagueCache.set(coverage.file,fetch('./latam-data/'+coverage.file).then(v=>{if(!v.ok)throw Error('Recorte indisponível');return v.json()}));
+   const rr=(await supplementalLeagueCache.get(coverage.file)).find(v=>String(v[0])===String(r.sourceId)&&v[19]==='regular_league_complete');
+   if(rr){h.clubObservation={games:h.games,starts:h.starts,minutes:h.minutes,goals:h.goals,assists:h.assists,scope:h.scope};Object.assign(h,{minutes:rr[3],games:rr[4],starts:rr[5],goals:rr[6],assists:rr[7],scope:'ESPN · duas fases regulares; total do atleta na liga, não apenas no clube cadastrado'})}
+  }catch{}}
+ }
  const historical=(b.history||[]).filter(x=>!(x.season===h.season&&x.league===h.league&&(x.clubs||[]).includes(m.clubId)));
  const hist=career2026([...historical,h],cc);const ownMarket=market?.players[id]||{market:val?[val]:[],latestObserved:val};
  state.profile={id,name:r.displayName||r.name,photo:r.photo||b.photo,history:hist,bio:{...b,dateOfBirth:r.profileBirth||b.dateOfBirth},role:h.role,market:ownMarket};state.profileSeason=Math.max(0,hist.findIndex(x=>x.season===h.season&&x.league===h.league));state.profileTab='overview';nav('profile');renderProfile()}
