@@ -4,3 +4,11 @@
 .coverage-bar{display:block;height:5px!important;max-height:5px;line-height:0}.coverage-bar i{height:5px!important;max-height:5px}
 @media(min-width:761px){.athlete:has(.athlete-stat:nth-child(7)){grid-template-columns:minmax(180px,2fr) repeat(6,minmax(68px,1fr))}}
 .coeffs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0}.coeffs>div{display:grid;gap:5px;padding:14px;background:#252b34;border-radius:8px;min-width:0}.coeffs span{font-size:13px;color:#c6d1df}.coeffs strong{font-size:30px;line-height:1.15}.coeffs i{height:5px;width:var(--w);background:#ff714f;border-radius:3px}.coeffs small{color:#b2bdce}.international{grid-template-columns:repeat(5,minmax(0,1fr))}.international strong{font-size:23px}@media(max-width:760px){.coeffs,.international{grid-template-columns:repeat(2,minmax(0,1fr))}.coeffs strong{font-size:24px}.international strong{font-size:19px}}
+
+/* Player identity: a compact crop, no invented portrait or layout shift. */
+.athlete-name{display:flex;align-items:center;gap:10px;min-width:0}
+.athlete-text{min-width:0;flex:1}
+.latam-photo{position:relative;overflow:hidden;flex:0 0 48px;width:48px;height:48px;background:#303844;border-radius:5px;display:grid;place-items:center;color:#aeb8c8;font-size:17px}
+.latam-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;background:#303844}
+.latam-photo.missing img{display:none}
+@media(min-width:761px){.metrics{grid-template-columns:repeat(5,minmax(0,1fr))}}

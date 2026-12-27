@@ -244,3 +244,8 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
 
 /* Verified full-torso portraits, crop only within the existing portrait frame. */
 #board .slot.filled img.portrait-upper{object-position:50% 0!important;transform:scale(1.85);transform-origin:50% 3%}
+
+.budget-presets{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 10px}
+.budget-presets button{padding:5px 8px;font-size:11px;min-height:34px;border:1px solid #46505d;border-radius:5px;background:#202630;color:#d9e2eb;white-space:nowrap}
+.budget-presets button[aria-pressed=true]{background:#482a24;color:#fff;border-color:#ff714f}
+#boardBudget[aria-invalid=true],#budget[aria-invalid=true]{outline:1px solid #ff714f}
