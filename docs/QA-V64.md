@@ -1,0 +1,6 @@
+# V64 — Elencos históricos no fluxo de Clubes e Prancheta
+- 559 novos recortes clube-temporada onde não existia roster primário; 14.600 relações atleta-clube-temporada, 5.607 com avaliação datada no próprio ano. 52 novos clubes históricos (51 escudos ESPN confirmados, São Bernardo já tem ID TM). Não substituir recorte CBF/antigo não vazio por um recorte parcial.
+- Indexação por IDs ESPN↔clubes atuais, normalização única de nome dentro do país para antigos, e ID ESPN estável quando não houver associação segura. Nenhuma junção de atleta apenas por nome. Os cinco conflitos de DOB seguem sem data.
+- Elenco histórico consultável com perfil individual e valor registrado do ano selecionado; corrigida obtenção de valor que antes aceitava apenas 2026. Prancheta usa exclusivamente posições e participação observadas/cadastradas no recorte e sinaliza formação esquemática, nunca inventa XI observado.
+- Em fontes parciais, minutos ausentes permanecem null. Nomes TM sem sufixo de ID; macroposição cadastral distinguida. Quantidade de atletas únicos separada de registros de clubes (transferências na temporada).
+- 18 testes passaram; 559 rosters, 14.600 registros e 5.607 avaliações verificados; sem duplicidade de clube-ano no índice.

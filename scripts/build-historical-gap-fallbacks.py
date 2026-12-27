@@ -2,7 +2,7 @@
 TM observed phases in missing team-year gaps. Existing nonempty derived historical views
 are left intact until equivalent evidence is validated. Price must be dated in the same year.
 """
-import json,collections
+import json,collections,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];D=ROOT/'dist/latam-data';p=D/'index.json';idx=json.loads(p.read_text())
 valuations=json.load(open('/tmp/halftime-historical-espn-tm-values.json'))
@@ -22,16 +22,16 @@ for a in rosters:
   by[lg,y].append(['espn:'+r['id'],r['name'],a['team'],None,s.get('appearances'),None,s.get('totalGoals'),s.get('goalAssists'),macro if macro in ['D','M','F','G'] else None,None,None,None,None,price.get('value'),price.get('date'),None,obs.get('tmId'),None,r.get('dob'),'ESPN · '+a.get('phase',{}).get('name','recorte de elenco')])
 for a in rescue:
  for r in a.get('players',[]):
-  person=r.get('profile')or {};name=person.get('player_name')
+  person=r.get('profile')or {};name=re.sub(r'\s*\(\d+\)$','',person.get('player_name')or '')
   if not name:continue
-  phases=r['phases'];price=r.get('market')or {}
+  phases=r['phases'];price=r.get('market')or {};role=(person.get('position')or '').lower();macro='G' if role.startswith('goalkeeper')else 'D'if role.startswith(('defence','defense'))else 'M'if role.startswith('midfield')else 'F'if role.startswith('attack')else None
   def total(k):
    vals=[p[k]for p in phases]
    return sum(vals)if all(isinstance(v,(int,float))for v in vals)and len({p['competition']for p in phases})==len(phases) else None
-  by[a['league'],a['year']].append([r['tmId'],name,a['team'],total('minutes'),total('games'),None,total('goals'),total('assists'),None,None,None,None,person.get('player_image_url')or None,price.get('value'),price.get('date'),None,r['tmId'],None,person.get('date_of_birth'),'Transfermarkt · fases observadas: '+', '.join(p['competitionName']for p in phases)])
+  by[a['league'],a['year']].append([r['tmId'],name,a['team'],total('minutes'),total('games'),None,total('goals'),total('assists'),macro,None,None,None,person.get('player_image_url')or None,price.get('value'),price.get('date'),None,r['tmId'],None,person.get('date_of_birth'),'Transfermarkt · fases observadas: '+', '.join(p['competitionName']for p in phases)])
 summary=[]
 for c in idx['coverage']:
- if c.get('rows',0)>0:continue
+ if c.get('rows',0)>0 and c.get('source')!='ESPN+TM':continue
  lg,y=c['league'],c['year'];rs=by.get((lg,y),[])
  if not rs:continue
  file=f'{lg}-{y}-historical-partial.json';(D/file).write_text(json.dumps(rs,ensure_ascii=False,separators=(',',':'))+'\n')
