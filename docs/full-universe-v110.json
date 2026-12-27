@@ -1,0 +1,59 @@
+{
+  "coreRows": 2651,
+  "coreUnique": 2600,
+  "descriptiveRows": 3666,
+  "descriptiveUnique": 3605,
+  "allRows": 6317,
+  "allUnique": 6145,
+  "scored": 1445,
+  "byLeague": {
+    "ARG": {
+      "unique": 298,
+      "score": 167
+    },
+    "BOL1": {
+      "unique": 129,
+      "score": 129
+    },
+    "BRA1": {
+      "unique": 750,
+      "score": 292
+    },
+    "BRA2": {
+      "unique": 774,
+      "score": 235
+    },
+    "BRA3": {
+      "unique": 655,
+      "score": 0
+    },
+    "BRA4": {
+      "unique": 2648,
+      "score": 0
+    },
+    "CLPD": {
+      "unique": 169,
+      "score": 162
+    },
+    "COL1": {
+      "unique": 134,
+      "score": 113
+    },
+    "ECU1": {
+      "unique": 101,
+      "score": 101
+    },
+    "MEX1": {
+      "unique": 151,
+      "score": 123
+    },
+    "PER1": {
+      "unique": 145,
+      "score": 123
+    },
+    "URU1": {
+      "unique": 363,
+      "score": 0
+    }
+  }
+}
