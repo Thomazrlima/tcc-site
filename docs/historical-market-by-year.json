@@ -1,0 +1,152 @@
+{
+  "PER1|2025": {
+    "rows": 331,
+    "originalSameYear": 331,
+    "presentSameYear": 331
+  },
+  "PER1|2024": {
+    "rows": 302,
+    "originalSameYear": 302,
+    "presentSameYear": 302
+  },
+  "BRA1|2022": {
+    "rows": 399,
+    "originalSameYear": 399,
+    "presentSameYear": 399
+  },
+  "BRA1|2021": {
+    "rows": 387,
+    "originalSameYear": 387,
+    "presentSameYear": 387
+  },
+  "BRA1|2020": {
+    "rows": 382,
+    "originalSameYear": 15,
+    "presentSameYear": 241
+  },
+  "BRA2|2021": {
+    "rows": 372,
+    "originalSameYear": 372,
+    "presentSameYear": 372
+  },
+  "ARG|2021": {
+    "rows": 504,
+    "originalSameYear": 504,
+    "presentSameYear": 504
+  },
+  "ARG|2020": {
+    "rows": 356,
+    "originalSameYear": 338,
+    "presentSameYear": 352
+  },
+  "CLPD|2020": {
+    "rows": 311,
+    "originalSameYear": 305,
+    "presentSameYear": 311
+  },
+  "ARG|2022": {
+    "rows": 554,
+    "originalSameYear": 554,
+    "presentSameYear": 554
+  },
+  "BRA1|2025": {
+    "rows": 407,
+    "originalSameYear": 407,
+    "presentSameYear": 407
+  },
+  "BRA1|2024": {
+    "rows": 398,
+    "originalSameYear": 398,
+    "presentSameYear": 398
+  },
+  "ARG|2025": {
+    "rows": 540,
+    "originalSameYear": 540,
+    "presentSameYear": 540
+  },
+  "ARG|2024": {
+    "rows": 573,
+    "originalSameYear": 573,
+    "presentSameYear": 573
+  },
+  "BRA1|2023": {
+    "rows": 372,
+    "originalSameYear": 372,
+    "presentSameYear": 372
+  },
+  "BRA2|2020": {
+    "rows": 180,
+    "originalSameYear": 145,
+    "presentSameYear": 151
+  },
+  "BRA2|2024": {
+    "rows": 379,
+    "originalSameYear": 379,
+    "presentSameYear": 379
+  },
+  "BRA2|2023": {
+    "rows": 395,
+    "originalSameYear": 395,
+    "presentSameYear": 395
+  },
+  "BRA2|2022": {
+    "rows": 377,
+    "originalSameYear": 377,
+    "presentSameYear": 377
+  },
+  "CLPD|2022": {
+    "rows": 272,
+    "originalSameYear": 272,
+    "presentSameYear": 272
+  },
+  "CLPD|2021": {
+    "rows": 292,
+    "originalSameYear": 292,
+    "presentSameYear": 292
+  },
+  "ARG|2023": {
+    "rows": 536,
+    "originalSameYear": 536,
+    "presentSameYear": 536
+  },
+  "PER1|2023": {
+    "rows": 332,
+    "originalSameYear": 332,
+    "presentSameYear": 332
+  },
+  "PER1|2022": {
+    "rows": 331,
+    "originalSameYear": 331,
+    "presentSameYear": 331
+  },
+  "PER1|2021": {
+    "rows": 292,
+    "originalSameYear": 292,
+    "presentSameYear": 292
+  },
+  "PER1|2020": {
+    "rows": 328,
+    "originalSameYear": 328,
+    "presentSameYear": 328
+  },
+  "CLPD|2025": {
+    "rows": 265,
+    "originalSameYear": 265,
+    "presentSameYear": 265
+  },
+  "CLPD|2024": {
+    "rows": 277,
+    "originalSameYear": 277,
+    "presentSameYear": 277
+  },
+  "CLPD|2023": {
+    "rows": 263,
+    "originalSameYear": 263,
+    "presentSameYear": 263
+  },
+  "BRA2|2025": {
+    "rows": 383,
+    "originalSameYear": 383,
+    "presentSameYear": 383
+  }
+}

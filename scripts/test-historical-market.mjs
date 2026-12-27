@@ -1,0 +1,8 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {historicalValuation} from '../dist/historical-market.mjs';
+test('never display a 2021 valuation in 2020',()=>{assert.equal(historicalValuation({value:100000,valuationDate:'2021-01-03'},2020,[]),null);assert.equal(historicalValuation({value:100000,valuationDate:'2021-01-03'},2020,[{value:80000,date:'2020-10-02'}]).value,80000)});
+test('preserve recorded historical TCC price within the year, no model-target substitution',()=>{assert.equal(historicalValuation({value:100000,valuationDate:'2025-06-03'},2025,[{value:80000,date:'2025-11-02'}]).value,100000)});
+test('no conflicting or missing data imputed',()=>{assert.equal(historicalValuation({},2020,[{value:80000,date:'2020-10-02',conflict:true}]),null)});
+const bios=JSON.parse(fs.readFileSync(new URL('../dist/biographies.json',import.meta.url))).players,market=JSON.parse(fs.readFileSync(new URL('../dist/market_injury.json',import.meta.url))).players,coverage={};
+for(const [id,p]of Object.entries(bios))for(const h of p.history){const k=h.league+'|'+h.season,c=coverage[k]??={rows:0,originalSameYear:0,presentSameYear:0};c.rows++;c.originalSameYear+=Number(!!h.value&&String(h.valuationDate||'').startsWith(String(h.season)));const v=historicalValuation(h,h.season,market[id]?.market||[]);if(v){assert(v.date.startsWith(String(h.season)));c.presentSameYear++}}
+fs.writeFileSync(new URL('../docs/historical-market-by-year.json',import.meta.url),JSON.stringify(coverage,null,2)+'\n');
+console.log('2020 coverage',Object.fromEntries(Object.entries(coverage).filter(([k])=>k.endsWith('|2020'))));
