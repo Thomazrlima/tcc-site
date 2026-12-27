@@ -1,0 +1,175 @@
+{
+  "removedCopies": 28,
+  "bytesReduced": 32922673,
+  "reason": "Generated datasets from inactive V109\u2013V112, retained in source Git history; active V108 research base, V113/V114 compatibility and V115 preserved. No performance source or primary record removed.",
+  "files": [
+    {
+      "path": "dist/fotmob-latam-candidates-v109.json",
+      "bytes": 1429657,
+      "sha256": "de1a9daa55fac8f5004d03b060d32ec6f7e03226e3c8ccc2464b67086d75345f",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-clpd-v111.json",
+      "bytes": 670517,
+      "sha256": "5c9d98b95ea4bfd96131035501361c4a06ca30c23a84fa0a0f4eb05e992114a3",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-bra2-v112.json",
+      "bytes": 773851,
+      "sha256": "17747401b3049a78a4215c7615ebcacf63967f5bb1ed3418dd1732aadae5a023",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-evidence-v109.json",
+      "bytes": 3660372,
+      "sha256": "632361246c1dcc269c88b45ce1d8b5e63eac155966ed0a43c90d35c16f6ffa97",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-arg-v112.json",
+      "bytes": 270855,
+      "sha256": "0f61fdbcaad4242624465042cdf8a15f359e7902e874188712a6d97a9dc801b7",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-col1-v111.json",
+      "bytes": 207742,
+      "sha256": "622a730e997d34b72a4c9bb385c199e18e0ae137c90d78fe34d73dd5822905e9",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-col1-v112.json",
+      "bytes": 207742,
+      "sha256": "622a730e997d34b72a4c9bb385c199e18e0ae137c90d78fe34d73dd5822905e9",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-ranking-index-v112.json",
+      "bytes": 2263158,
+      "sha256": "abe3a92668ee241e33bf69f24c69db536c645f2ce497357d74476705a65d791e",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-arg-v111.json",
+      "bytes": 270855,
+      "sha256": "0f61fdbcaad4242624465042cdf8a15f359e7902e874188712a6d97a9dc801b7",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-bra2-v111.json",
+      "bytes": 773851,
+      "sha256": "17747401b3049a78a4215c7615ebcacf63967f5bb1ed3418dd1732aadae5a023",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-evidence-v110.json",
+      "bytes": 4493336,
+      "sha256": "ebc265773674e3cd342d2ef8fd5bcc890d677413ae4d9978ac4e8cd5290ef3d2",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-ecu1-v111.json",
+      "bytes": 698162,
+      "sha256": "95ed3615a433af7db04d0c1d1505da402efbc67c42b5fc6e6c3fed4b633998c3",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-bol1-v112.json",
+      "bytes": 642666,
+      "sha256": "2c9ee14a1a834ccac0413c5d2d8a6a38dcb01cf6fdee7ac8b27f4107f0b5bb8d",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-latam-candidates-v110.json",
+      "bytes": 1475086,
+      "sha256": "1e45af6fe88d18ae0bbc9ca512e19d00a517ea79db612aa2d0f78ca73bb02584",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-ranking-index-v109.json",
+      "bytes": 1832977,
+      "sha256": "868ae1fad116abced26b4eabe7d4dc40f65e9d21c3b740cacbd645250532cdb9",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-ranking-index-v111.json",
+      "bytes": 2130213,
+      "sha256": "1fe0622bb7be1a0112821ec8b291464eefd1c83f8c228081d604939e8a0aed5d",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-ranking-index-v110.json",
+      "bytes": 1919239,
+      "sha256": "90d7a4497765edf538a118fbda4a7a7d657f34e7d15d92aa60c3f6f88b07bf00",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-latam-candidates-v111.json",
+      "bytes": 1652619,
+      "sha256": "2ca7ea6d7b23185cb6b48f426c4dd9bc0c00f66f65769799d0330e7c8c07f84e",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-mex1-v111.json",
+      "bytes": 245748,
+      "sha256": "bcdd59de02d379a62faf34c3beff297c3a56597df63dd09fa6cd4913b94cc3fb",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-per1-v111.json",
+      "bytes": 712413,
+      "sha256": "d3dabaad0706f73b7a973f6c7aa10cc8cb08069db1b9a87d4ae187ca02dacec2",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-latam-candidates-v112.json",
+      "bytes": 1814355,
+      "sha256": "d38acc7d09e825d92b00ede39fedbc8b0808f115613e581590c7d7745ab01eb8",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-bra1-v111.json",
+      "bytes": 737153,
+      "sha256": "3fa210a5ef0e67ba86bdd7af876ae83c37735773d2704c4ced6955963aed51ba",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-bra1-v112.json",
+      "bytes": 737153,
+      "sha256": "3fa210a5ef0e67ba86bdd7af876ae83c37735773d2704c4ced6955963aed51ba",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-per1-v112.json",
+      "bytes": 866743,
+      "sha256": "55740ad50fd77918953ad005c150315fca898b9b4f5b393da4771b47649d9f52",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-clpd-v112.json",
+      "bytes": 670517,
+      "sha256": "5c9d98b95ea4bfd96131035501361c4a06ca30c23a84fa0a0f4eb05e992114a3",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-bol1-v111.json",
+      "bytes": 642666,
+      "sha256": "2c9ee14a1a834ccac0413c5d2d8a6a38dcb01cf6fdee7ac8b27f4107f0b5bb8d",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-ecu1-v112.json",
+      "bytes": 877279,
+      "sha256": "537a18fbbe0034ba99aaf04b8a8f85bbaadbe816a77373b37220b284921a6706",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    },
+    {
+      "path": "dist/fotmob-profile-mex1-v112.json",
+      "bytes": 245748,
+      "sha256": "bcdd59de02d379a62faf34c3beff297c3a56597df63dd09fa6cd4913b94cc3fb",
+      "retainedAtCommit": "c0fbfcdeccefdccfa0e55ad686364970a886194e"
+    }
+  ]
+}

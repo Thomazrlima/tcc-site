@@ -2,7 +2,7 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V114)
+## Versão operacional atual (V115)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
@@ -12,9 +12,9 @@ Aplicação de triagem, não ferramenta de negociação nem recomendação defin
 - **Comparar:** compare atletas, mantendo fonte e temporada explícitas.
 - **Dados:** consulte escopo e informações de auditabilidade.
 
-V114 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.766 atletas vinculados de 2.861 atletas únicos na coorte técnica (61,7%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.406 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
+V115 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.798 atletas vinculados de 2.882 atletas únicos na coorte técnica (62,4%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.427 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
 
-Para executar a cópia do site, sirva o diretório `dist` por HTTP (por exemplo, `python -m http.server 8080 --directory dist`). A integração usa `dist/fotmob-ranking-v108.mjs` e `dist/fotmob-ranking-index-v114.json`; o código está separado dos conjuntos acadêmicos privados. Confira [QA responsivo](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/qa-responsive-v108.html) e [registro V108](docs/QA-V108.md), [universo V114](docs/full-universe-v114.json) e [auditoria de sensibilidade](docs/SENSIBILIDADE-V110.md).
+Para executar a cópia do site, sirva o diretório `dist` por HTTP (por exemplo, `python -m http.server 8080 --directory dist`). A integração usa `dist/fotmob-ranking-v108.mjs` e `dist/fotmob-ranking-index-v115.json`; o código está separado dos conjuntos acadêmicos privados. Confira [QA responsivo](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/qa-responsive-v108.html) e [registro V108](docs/QA-V108.md), [universo V115](docs/full-universe-v115.json) e [auditoria de sensibilidade](docs/SENSIBILIDADE-V110.md).
 
 ## Reproduzir (linha de base histórica)
 
@@ -52,3 +52,6 @@ A proposta 04 foi aprovada pelo autor em 26/12/2026. A assinatura vetorial, o s�
 ## V65 — Dados e rastreabilidade
 
 [Acessar Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site). A versão utiliza CBF, ESPN e Transfermarkt com prioridade de fonte por métrica, ano e escopo. A nota exploratória não representa preço real nem previsão financeira validada. A estimativa financeira fica indisponível até validação. Consulte [auditoria V65](docs/QA-V65.md) para cobertura e testes; os dados de reprodução e fontes detalhadas permanecem versionados no repositório acadêmico privado. Os registros históricos anteriores são preservados para reprodução, não como fonte ativa.
+
+## Organização dos dados de publicação
+As 28 cópias de índices e perfis de V109–V112 já substituídas foram retiradas da árvore ativa; os commits anteriores preservam as versões e o manifesto de hashes. A base experimental V108 usada na reprodução, o fallback V114 e os dados atuais permanecem disponíveis. Não houve remoção de fonte primária.
