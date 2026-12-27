@@ -114,3 +114,7 @@ A proposta 04 foi aprovada pelo autor em 26/12/2026. A assinatura vetorial, o s�
 ### V50 — dados esportivos de 2026
 
 [Auditoria e testes](docs/QA-V50.md). Ano de desempenho e de avaliação alinhados; três casos conferidos, dois anos revisitados na interface. A cobertura de preço e o teste de personalização ainda não atendem aos critérios de promoção. A base completa e os resultados estão versionados no repositório acadêmico privado.
+
+### V51 — complemento ESPN e mercado
+
+[Auditoria de cobertura e sensibilidade](docs/QA-V51.md). Aplicação publicada com os dados esportivos adicionais; confirmação de encaixe preditivo ainda pendente.

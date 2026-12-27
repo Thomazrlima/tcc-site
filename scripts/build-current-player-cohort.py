@@ -3,9 +3,10 @@ import collections,json,datetime,math
 from pathlib import Path
 D=Path(__file__).resolve().parents[1]/'dist'
 def read(s):return json.loads((D/s).read_text())
-identity=read('identity-2026.json'); links=identity['links'];official=identity.get('officialProfiles',{});bios=read('biographies.json')['players']; market=read('market_injury.json')['players'];current=read('current-market-index.json')['players'];espn=read('espn-observations-2026.json');clubs=read('clubs.json')['clubs'];pos=read('lineup-positions-2026.json')['lineups'];old=read('data.json')['players'];rolemap={r['id']:r.get('profile2026') for r in old}
+identity=read('identity-2026.json'); links=identity['links'];official=identity.get('officialProfiles',{});bios=read('biographies.json')['players']; market=read('market_injury.json')['players'];current=read('current-market-index.json')['players'];espn=read('espn-observations-2026-verified.json');clubs=read('clubs.json')['clubs'];pos=read('lineup-positions-2026.json')['lineups'];old=read('data.json')['players'];rolemap={r['id']:r.get('profile2026') for r in old}
 macro={'G':'goleiro','D':'defensor','M':'meio-campista','F':'atacante'}
 roles={'GOL':'Goalkeeper','CA':'Centre-Forward','SA':'Second Striker','PE':'Left Winger','PD':'Right Winger','LE':'Left-Back','LD':'Right-Back','ZE':'Centre-Back','ZD':'Centre-Back','ZC':'Centre-Back','ME':'Left Midfield','MD':'Right Midfield','MC':'Central Midfield','MO':'Attacking Midfield','VOL':'Defensive Midfield','MC-E':'Central Midfield','MC-D':'Central Midfield','VOL-E':'Defensive Midfield','VOL-D':'Defensive Midfield'}
+market_enrichment={p['currentId']:p['observed'] for p in json.loads((D.parent/'docs/dcaribou-2026-market-enrichment.json').read_text())['updates']}
 groups=collections.defaultdict(list)
 for file in (D/'historical-rosters').glob('*.json'):
  for key,r in json.loads(file.read_text()).items():
@@ -17,16 +18,16 @@ for file in (D/'historical-rosters').glob('*.json'):
    try:
     dt=datetime.date.fromisoformat(str(birth)[:10]);ref=datetime.date(2026,12,26);age=ref.year-dt.year-((ref.month,ref.day)<(dt.month,dt.day))
    except:age=None
-   record=espn.get(key+'|'+id);matched=record and record['games']==p.get('games') and record['goals']==p.get('goals')
+   record=espn.get(key+'|'+id);matched=record and record['games']==p.get('games') and (p.get('goals') is None or record['goals']==p.get('goals'))
    match=line.get(str(p['sourceId']));role=roles.get(match.get('slot')) if match else None
    role=role or (link.get('profilePosition') or {}).get('role') or bio.get('profile2026') or rolemap.get(id)
    if role not in roles.values():role=None
    m=(link.get('profilePosition') or {}).get('macro') or p.get('positionMacro') or (link.get('historicalMacro') or {}).get('macro')
    if role:
     m='G' if role=='Goalkeeper' else 'D' if 'Back' in role else 'F' if role in ['Centre-Forward','Second Striker','Left Winger','Right Winger'] else 'M'
-   vals=[p.get('latestMarket'),current.get(id),market.get(id,{}).get('latestObserved')]
+   vals=[p.get('latestMarket'),current.get(id),market.get(id,{}).get('latestObserved'),market_enrichment.get(id)]
    v=max([v for v in vals if v and v.get('date','').startswith('2026') and isinstance(v.get('value'),(int,float)) and v['value']>0],key=lambda x:x['date'],default=None)
-   q={**p,'id':id,'clubId':club,'club':clubs.get(club,club),'name':link.get('name') or bio.get('name') or o.get('alias') or p['name'],'photo':link.get('photo') or bio.get('photo'),'role':role,'macro':macro.get(m),'age':age,'dateOfBirth':birth,'roleEvidence':'observed' if match and role else 'registered' if role else 'unknown','assists':record['assists'] if matched else None,'espn':record if matched else None,'market':v}
+   q={**p,'id':id,'clubId':club,'club':clubs.get(club,club),'name':link.get('name') or bio.get('name') or o.get('alias') or p['name'],'photo':link.get('photo') or bio.get('photo'),'role':role,'macro':macro.get(m),'age':age,'dateOfBirth':birth,'roleEvidence':'observed' if match and role else 'registered' if role else 'unknown','goals':p.get('goals') if p.get('goals') is not None else record['goals'] if matched else None,'goalsSource':'CBF' if p.get('goals') is not None else 'ESPN' if matched else None,'assists':record['assists'] if matched else None,'espn':record if matched else None,'market':v}
    groups[(id,lg)].append(q)
 out=[]
 for (id,lg),rows in groups.items():
@@ -35,9 +36,9 @@ for (id,lg),rows in groups.items():
  def total(key):return sum(r[key] for r in rows) if all(isinstance(r.get(key),(int,float)) for r in rows) else None
  vals=[r['market'] for r in rows if r.get('market')];price=max(vals,key=lambda x:x['date'],default=None)
  espn_all=all(r['espn'] for r in rows if r.get('games',0)>0)
- shots=sum(r['espn'].get('shots') or 0 for r in rows if r.get('espn')) if espn_all else None
- shots_on=sum(r['espn'].get('shotsOnTarget') or 0 for r in rows if r.get('espn')) if espn_all else None
- out.append({'id':id,'name':best['name'],'league':lg,'club':'; '.join(dict.fromkeys(r['club'] for r in rows)),'clubIds':list(dict.fromkeys(r['clubId'] for r in rows)),'macro':best['macro'],'role':role,'source':'current2026','season':2026,'roleEvidence':best['roleEvidence'],'age':age,'games':total('games'),'minutes':total('minutes'),'starts':total('starts'),'goals':total('goals'),'assists':total('assists'),'shots':shots,'shotsOnTarget':shots_on,'value':price['value'] if price else None,'valuationDate':price['date'] if price else None,'marketReference':price,'photo':best['photo'],'sourceIds':[r['sourceId'] for r in rows],'valid':True,'scores':None,'estimate':None,'fit':None,'current':True,'days':0,'scope':'CBF 2026; ESPN matched assists when available; no 2025 performance'})
+ shots=sum(r['espn']['shots'] for r in rows) if espn_all and all(isinstance(r['espn'].get('shots'),(int,float)) for r in rows) else None
+ shots_on=sum(r['espn']['shotsOnTarget'] for r in rows) if espn_all and all(isinstance(r['espn'].get('shotsOnTarget'),(int,float)) for r in rows) else None
+ out.append({'id':id,'name':best['name'],'league':lg,'club':'; '.join(dict.fromkeys(r['club'] for r in rows)),'clubIds':list(dict.fromkeys(r['clubId'] for r in rows)),'macro':best['macro'],'role':role,'source':'current2026','season':2026,'roleEvidence':best['roleEvidence'],'age':age,'games':total('games'),'minutes':total('minutes'),'starts':total('starts'),'goals':total('goals'),'goalSources':list(dict.fromkeys(r['goalsSource'] for r in rows)),'assists':total('assists'),'shots':shots,'shotsOnTarget':shots_on,'value':price['value'] if price else None,'valuationDate':price['date'] if price else None,'marketReference':price,'photo':best['photo'],'sourceIds':[r['sourceId'] for r in rows],'valid':True,'scores':None,'estimate':None,'fit':None,'current':True,'days':0,'scope':'CBF 2026; ESPN matched assists when available; no 2025 performance'})
 # Baseline comparable local percentile on confirmed current macroposition and sufficient minutes, no imputation.
 # This is not the newly proposed model or cross-league calibration.
 peer=collections.defaultdict(list)
