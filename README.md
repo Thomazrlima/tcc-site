@@ -2,7 +2,7 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V122)
+## Versão operacional atual (V123)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
@@ -12,7 +12,7 @@ Aplicação de triagem, não ferramenta de negociação nem recomendação defin
 - **Comparar:** compare atletas, mantendo fonte e temporada explícitas.
 - **Dados:** consulte escopo e informações de auditabilidade.
 
-V122 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.798 atletas vinculados de 2.882 atletas únicos na coorte técnica (62,4%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.427 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
+V123 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.798 atletas vinculados de 2.882 atletas únicos na coorte técnica (62,4%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.427 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
 
 Para executar a cópia do site, sirva o diretório `dist` por HTTP (por exemplo, `python -m http.server 8080 --directory dist`). A integração usa `dist/fotmob-ranking-v108.mjs` e `dist/fotmob-ranking-index-v115.json`; o código está separado dos conjuntos acadêmicos privados. Confira [QA responsivo](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/qa-responsive-v108.html) e [registro V108](docs/QA-V108.md), [universo V115](docs/full-universe-v115.json) e [auditoria de sensibilidade](docs/SENSIBILIDADE-V110.md).
 
@@ -110,3 +110,11 @@ Preserva o score V115 e o gate V119, o elenco oficial Atual do Sport e a seleç�
 ![Mercado do jogador no site](docs/screenshots/v122/07-david-lista-publicada.jpg)
 
 ![Ficha com explicação e intervalo](docs/screenshots/v122/08-david-ficha-publicada.jpg)
+
+### V123 — recuperação financeira e robustez de carregamento
+
+213 projeções adicionais (139 Série A,74 Série B), 711 cumulativas no modelo complementar, preservando 498 anteriores e 807 chaves V98; 1.471 atletas / 1.518 chaves. Sete referências financeiras recuperadas com prova CBF/ESPN, TM e preço datado: cinco 2025–26 elegíveis ao orçamento, duas antigas somente histórico. Score, jogos e minutos intactos. Nova carga de projeções possui verificação do índice e tentativas limitadas, não converte falha transitória em zero.
+
+![Lucas Marques no mercado](docs/screenshots/v123/03-lucas-producao.jpg)
+
+![Homônimos mantidos separados](docs/screenshots/v123/04-douglas-producao.jpg)

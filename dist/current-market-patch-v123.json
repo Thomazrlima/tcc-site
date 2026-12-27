@@ -1,0 +1,122 @@
+{
+  "status": "candidate_verified_sources",
+  "rows": [
+    {
+      "id": "cbf:338506",
+      "tmId": "375025",
+      "league": "BRA2",
+      "name": "Lucas Marques",
+      "club": "Londrina Esporte Clube (PR)",
+      "dob": "1995-05-24",
+      "value": 250000,
+      "date": "2026-05-19",
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/atletas/campeonato-brasileiro/serie-b/2026/338506",
+        "https://www.transfermarkt.com.br/lucas-marques/profil/spieler/375025"
+      ],
+      "evidence": "Full name, DOB, club and dated market exact CBF/TM",
+      "budgetEligible": true
+    },
+    {
+      "id": "cbf:540989",
+      "tmId": "977463",
+      "league": "BRA2",
+      "name": "Rodriguinho",
+      "club": "Fortaleza Esporte Clube",
+      "dob": "2003-06-05",
+      "value": 900000,
+      "date": "2026-05-19",
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/atletas/undefined/america-saf-x-gremio-novorizontino-saf/826895/540989",
+        "https://www.transfermarkt.com.br/rodriguinho/profil/spieler/977463"
+      ],
+      "evidence": "Full name, DOB, club and dated market exact CBF/TM",
+      "budgetEligible": true
+    },
+    {
+      "id": "cbf:526646",
+      "tmId": "973499",
+      "league": "BRA2",
+      "name": "Douglas Silva",
+      "club": "Avaí FC",
+      "dob": "2001-03-29",
+      "value": 50000,
+      "date": "2025-06-26",
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/atletas/campeonato-brasileiro/serie-d/2026/526646",
+        "https://www.transfermarkt.com.br/avai-fc/kader/verein/2035/saison_id/2025/plus/1",
+        "Transfermarkt via salimt snapshot outubro/2025; player_market_value.csv"
+      ],
+      "evidence": "Full name and DOB match TM independent snapshot; Avaí official current club and TM roster DOB confirm; exact dated snapshot, no new date inferred from roster",
+      "budgetEligible": true
+    },
+    {
+      "id": "cbf:519385",
+      "tmId": "740294",
+      "league": "BRA3",
+      "name": "Bernardo L ... Bernardo Marcos Lemes",
+      "club": "Brusque / SC",
+      "dob": "2002-01-08",
+      "value": 500000,
+      "date": "2025-06-26",
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/atletas/campeonato-brasileiro/serie-b/2023/519385",
+        "https://www.transfermarkt.com.br/bernardo/profil/spieler/740294",
+        "Transfermarkt via salimt snapshot outubro/2025; player_market_value.csv"
+      ],
+      "evidence": "Full name, DOB, club exact CBF/TM; market dated snapshot; current profile has no fresh appraisal",
+      "budgetEligible": true
+    },
+    {
+      "id": "espn:206308",
+      "tmId": "422914",
+      "league": "PER1",
+      "name": "Nicolás Silva",
+      "club": "Cusco FC",
+      "dob": "1990-01-24",
+      "value": 125000,
+      "date": "2025-06-11",
+      "sources": [
+        "https://www.transfermarkt.com.br/nicolas-silva/profil/spieler/422914",
+        "V119 exact ESPN previous provider ID/DOB gate",
+        "Transfermarkt via salimt snapshot outubro/2025; player_market_value.csv"
+      ],
+      "evidence": "Persistent verified ESPN ID + DOB same as TM profile with Cusco; last dated snapshot, undated recent roster value not used",
+      "budgetEligible": true
+    },
+    {
+      "id": "cbf:170370",
+      "tmId": "68442",
+      "league": "BRA2",
+      "name": "Vagner",
+      "club": "Operário Ferroviário Esporte Clube (PR)",
+      "dob": "1986-06-06",
+      "value": 50000,
+      "date": "2024-06-19",
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/atletas/copa-do-brasil/masculino/2026/170370",
+        "https://www.transfermarkt.com.br/vagner/profil/spieler/68442",
+        "Transfermarkt via salimt snapshot outubro/2025; player_market_value.csv"
+      ],
+      "evidence": "Full name, DOB, club exact; old last positive assessment, source later zero/unavailable; exclude from current budget",
+      "budgetEligible": false
+    },
+    {
+      "id": "cbf:309584",
+      "tmId": "349161",
+      "league": "BRA4",
+      "name": "Tomas Bastos",
+      "club": "Uberlândia / MG",
+      "dob": "1992-04-30",
+      "value": 300000,
+      "date": "2023-11-26",
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/atletas/campeonato-brasileiro/serie-d/2026/309584",
+        "https://www.transfermarkt.com.br/uberlandia-ec/startseite/verein/8825",
+        "Transfermarkt via salimt snapshot outubro/2025; player_market_value.csv"
+      ],
+      "evidence": "Exact full name/DOB from canonical TM pinned profile and official club registration; TM club roster confirms current; older historical price only; exclude current budget",
+      "budgetEligible": false
+    }
+  ]
+}
