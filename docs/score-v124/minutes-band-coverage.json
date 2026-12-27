@@ -1,0 +1,117 @@
+{
+  "method": "Observed experimental composites in 300\u2013899 using 900+ peer references and same role groups. No score published, identity linkage separate. Phase rows not unique annual athletes.",
+  "summary": {
+    "ARG-A": {
+      "roleRows300_899": 519,
+      "players300_899": 304,
+      "roleRowsWithObservedComposite": 355,
+      "playersWithObservedComposite": 192,
+      "roleRows900plus": 397,
+      "players900plus": 239
+    },
+    "ARG-C": {
+      "roleRows300_899": 482,
+      "players300_899": 297,
+      "roleRowsWithObservedComposite": 307,
+      "playersWithObservedComposite": 174,
+      "roleRows900plus": 407,
+      "players900plus": 239
+    },
+    "BOL1": {
+      "roleRows300_899": 192,
+      "players300_899": 152,
+      "roleRowsWithObservedComposite": 15,
+      "playersWithObservedComposite": 12,
+      "roleRows900plus": 413,
+      "players900plus": 232
+    },
+    "BRA1": {
+      "roleRows300_899": 272,
+      "players300_899": 167,
+      "roleRowsWithObservedComposite": 37,
+      "playersWithObservedComposite": 23,
+      "roleRows900plus": 610,
+      "players900plus": 349
+    },
+    "BRA2": {
+      "roleRows300_899": 286,
+      "players300_899": 213,
+      "roleRowsWithObservedComposite": 39,
+      "playersWithObservedComposite": 29,
+      "roleRows900plus": 576,
+      "players900plus": 330
+    },
+    "BRA3": {
+      "roleRows300_899": 158,
+      "players300_899": 148,
+      "roleRowsWithObservedComposite": 0,
+      "playersWithObservedComposite": 0,
+      "roleRows900plus": 172,
+      "players900plus": 160
+    },
+    "BRA4": {
+      "roleRows300_899": 355,
+      "players300_899": 324,
+      "roleRowsWithObservedComposite": 0,
+      "playersWithObservedComposite": 0,
+      "roleRows900plus": 175,
+      "players900plus": 167
+    },
+    "CLPD": {
+      "roleRows300_899": 184,
+      "players300_899": 116,
+      "roleRowsWithObservedComposite": 42,
+      "playersWithObservedComposite": 30,
+      "roleRows900plus": 467,
+      "players900plus": 234
+    },
+    "COL1-A": {
+      "roleRows300_899": 326,
+      "players300_899": 199,
+      "roleRowsWithObservedComposite": 185,
+      "playersWithObservedComposite": 93,
+      "roleRows900plus": 386,
+      "players900plus": 207
+    },
+    "COL1-C": {
+      "roleRows300_899": 302,
+      "players300_899": 181,
+      "roleRowsWithObservedComposite": 127,
+      "playersWithObservedComposite": 64,
+      "roleRows900plus": 419,
+      "players900plus": 222
+    },
+    "ECU1": {
+      "roleRows300_899": 148,
+      "players300_899": 114,
+      "roleRowsWithObservedComposite": 14,
+      "playersWithObservedComposite": 12,
+      "roleRows900plus": 483,
+      "players900plus": 275
+    },
+    "MEX1-A": {
+      "roleRows300_899": 310,
+      "players300_899": 167,
+      "roleRowsWithObservedComposite": 204,
+      "playersWithObservedComposite": 100,
+      "roleRows900plus": 312,
+      "players900plus": 166
+    },
+    "MEX1-C": {
+      "roleRows300_899": 238,
+      "players300_899": 139,
+      "roleRowsWithObservedComposite": 164,
+      "playersWithObservedComposite": 90,
+      "roleRows900plus": 354,
+      "players900plus": 182
+    },
+    "PER1": {
+      "roleRows300_899": 169,
+      "players300_899": 121,
+      "roleRowsWithObservedComposite": 26,
+      "playersWithObservedComposite": 17,
+      "roleRows900plus": 502,
+      "players900plus": 282
+    }
+  }
+}

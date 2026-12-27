@@ -118,3 +118,7 @@ Preserva o score V115 e o gate V119, o elenco oficial Atual do Sport e a seleç�
 ![Lucas Marques no mercado](docs/screenshots/v123/03-lucas-producao.jpg)
 
 ![Homônimos mantidos separados](docs/screenshots/v123/04-douglas-producao.jpg)
+
+### V124 — recuperação de vínculos e cobertura financeira
+
+Lucas Marques (Londrina) e Rodriguinho (Fortaleza) recuperaram as notas técnicas já existentes no laboratório, por ID persistente, clube e data de nascimento. Nenhuma nota anterior foi recalculada. A previsão financeira experimental é ampliada para Colômbia e Uruguai (273 novas chaves, 1.791 chaves no total; não equivale ao preço real). O limiar mínimo de amostra financeira por liga passou de 60 a 50 em análise de sensibilidade retrospectiva, não validação independente. O limiar esportivo não foi alterado nesta etapa: a análise de amostras curtas ainda não justifica uma redução indiscriminada. Ver [testes e cobertura](docs/score-v124/).

@@ -1,0 +1,68 @@
+{
+  "method": "Within-year phase-to-phase holdout, exact V105 base group weights and essential coverage with peer reference >=900, 300\u2013899 predictor, >=900 outcome, same role provider ID, no phase sum; k=1200 fixed from independent historical dev; no age, price, fit or competition normalization. Transfer success not observed.",
+  "results": {
+    "ARG-A\u2192ARG-C": {
+      "n": 66,
+      "uniquePlayers": 36,
+      "sameClub": 64,
+      "variants": {
+        "0": {
+          "mae": 10.104289771024003,
+          "rmse": 13.001657882311427,
+          "spearman": 0.6266360505166476
+        },
+        "1200": {
+          "mae": 10.740449037206753,
+          "rmse": 13.009120859247506,
+          "spearman": 0.6149879970775494
+        }
+      },
+      "coverageEarlier": {
+        "roleRows300_899": 519,
+        "scored300_899": 355
+      }
+    },
+    "COL1-A\u2192COL1-C": {
+      "n": 64,
+      "uniquePlayers": 27,
+      "sameClub": 59,
+      "variants": {
+        "0": {
+          "mae": 10.05722813245202,
+          "rmse": 12.07804913810177,
+          "spearman": 0.6992216117216117
+        },
+        "1200": {
+          "mae": 9.51845900604009,
+          "rmse": 12.013909093916693,
+          "spearman": 0.7137362637362636
+        }
+      },
+      "coverageEarlier": {
+        "roleRows300_899": 326,
+        "scored300_899": 185
+      }
+    },
+    "MEX1-C\u2192MEX1-A": {
+      "n": 37,
+      "uniquePlayers": 16,
+      "sameClub": 27,
+      "variants": {
+        "0": {
+          "mae": 9.103668873140782,
+          "rmse": 11.07306944132121,
+          "spearman": 0.6344238975817923
+        },
+        "1200": {
+          "mae": 6.731216259400486,
+          "rmse": 8.897477056175175,
+          "spearman": 0.6244665718349928
+        }
+      },
+      "coverageEarlier": {
+        "roleRows300_899": 238,
+        "scored300_899": 164
+      }
+    }
+  }
+}
