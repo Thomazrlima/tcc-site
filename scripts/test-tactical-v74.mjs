@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';
-import {tacticalWeights,tacticalFit,buildTacticalIndex,roleGroup} from '../dist/current-tactical-v74.mjs';
+import {tacticalWeights,tacticalFit,buildTacticalIndex,roleGroup,rankTacticalCandidates} from '../dist/current-tactical-v74.mjs';
 import {currentMicro} from '../dist/current-observations.mjs';
 const team=(shot=20,pos=30)=>({clubId:'clubA',season:2026,metrics:Object.fromEntries(Object.entries({possession:pos,shots:shot,finishing:40,shotsAgainst:60,passAccuracy:50}).map(([k,v])=>[k,{percentile:v}]))});
 test('positions use distinct axes; continuous weights sum to one and follow evidence',()=>{
@@ -31,4 +31,11 @@ test('no micro score from constant field or insufficient peer count',()=>{
  const verified=Object.fromEntries(rows.map(r=>['x|2026|BRA1|'+r.id,{games:r.games,minutes:1100,goals:r.goals,assists:r.assists,shots:20,shotsOnTarget:5,passes:100+i(r.id),accuratePasses:80,touches:0}]));
  function i(s){return +s;}
  const ix=buildTacticalIndex(rows,verified,null);assert(ix.get('BRA1|0'));assert.equal(ix.get('BRA1|0').scores.touches,undefined);assert(ix.get('BRA1|0').scores.passes);
+});
+
+test('rank and displayed evidence use the same conservative score; insufficient remains unscored',()=>{
+ const a={id:'a',league:'BRA2',role:'Centre-Forward',minutes:1000},b={...a,id:'b',minutes:1500},c={...a,id:'c',minutes:2000};
+ const rich=p=>({role:'forward',scores:Object.fromEntries(Object.keys(tacticalWeights(team(),a.role)).map(k=>[k,{p}]))});
+ const ix=new Map([['BRA2|a',rich(75)],['BRA2|b',rich(65)]]);const rs=rankTacticalCandidates([c,b,a],team(),ix);
+ assert.deepEqual(rs.map(r=>r.id),['a','b','c']);assert(rs[0].tacticalFit.sufficient);assert.equal(rs[2].tacticalFit,null);assert(rs.every(r=>r.tacticalRequested));
 });

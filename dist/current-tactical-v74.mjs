@@ -83,3 +83,7 @@ export function tacticalFit(r,team,index,perturb=1,incumbent=null){
  const sufficient=coverage>=.7&&essential.every(k=>fin(item.scores[k]?.p));
  return {rows,coverage,lower,upper,sufficient,role:item.role,clubId:team.clubId,season:2026,incumbent:matched?{id:incumbent.id,role:incumbent.role}:null};
 }
+export function rankTacticalCandidates(candidates,team,index,incumbent=null){
+ const benchmark=incumbent?tacticalFit(incumbent,team,index,1,incumbent):null;
+ return candidates.map(r=>({...r,tacticalRequested:true,tacticalFit:tacticalFit(r,team,index,1,incumbent),tacticalBenchmark:benchmark?.sufficient?{id:incumbent.id,name:incumbent.name,lower:benchmark.lower,upper:benchmark.upper}:null})).sort((a,b)=>Number(!!b.tacticalFit?.sufficient)-Number(!!a.tacticalFit?.sufficient)||((b.tacticalFit?.sufficient?b.tacticalFit.lower:-1)-(a.tacticalFit?.sufficient?a.tacticalFit.lower:-1))||b.minutes-a.minutes||String(a.id).localeCompare(String(b.id)));
+}
