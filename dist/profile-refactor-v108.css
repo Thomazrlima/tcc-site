@@ -1,0 +1,21 @@
+/* Shared statistics component and consistent layout. */
+.profile-tech{background:var(--surface,#1b1e24)!important;min-width:0;box-sizing:border-box}
+.profile-tech [hidden],.chart-readout[hidden]{display:none!important}
+.tech-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.profile-grid .tech-head h3{margin:0!important}.tech-info{width:29px;height:29px;border-radius:50%;border:1px solid #697382;background:transparent;color:#d1dae4;font-size:14px;font-weight:700;cursor:pointer;flex:none}.tech-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;border:1px solid #3e454f;border-radius:8px;background:#242830;margin-bottom:13px}.tech-modes button{font:inherit;font-size:13px;font-weight:650;line-height:1.25;border:0;border-radius:5px;min-height:38px;padding:7px 5px;white-space:normal;background:transparent;cursor:pointer;color:#c2cbd3}.tech-modes button[aria-pressed=true]{color:#131518;background:#ff7657}.tech-source-meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11px;color:#adb6c4;margin-bottom:6px}.tech-stat-group{margin:13px 0 8px}.tech-stat-group h4{font-size:13px;margin:0;padding:7px 0;border-bottom:1px solid #414955;color:#f5f5f4}.tech-stat-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(52px,auto);align-items:center;gap:16px;border-bottom:1px solid #363d47;padding:9px 0;min-height:39px;box-sizing:border-box}.tech-stat-row span{color:#c7d0da;font-size:13px;line-height:1.35;overflow-wrap:anywhere}.tech-stat-row b{font-size:16px;letter-spacing:-.015em;color:#f4f7fa;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}.tech-stat-list .tech-stat-row:last-child{border-bottom:0}.tech-source-info{border:1px solid #3b434e;background:#232830;padding:10px;margin:8px 0;border-radius:8px}.tech-source-info p{font-size:12px;margin:0 0 8px;color:#aeb8c6}.tech-source-options{display:flex;flex-wrap:wrap;gap:6px}.tech-source-options button{font:inherit;font-size:11px;color:#c8d2db;border-radius:6px;background:#1b2027;border:1px solid #424a55;padding:7px;cursor:pointer}.tech-source-options button[aria-pressed=true]{color:#f9f7f6;border-color:#ff7657}.tech-source-link{font-size:11px;margin-top:10px;color:#adb6c4}.tech-source-link a{color:#a6c8f3}
+/* Preserve desktop layout; only change the statistics control and narrow screens. */
+.profile-history-cards{display:none}
+.tech-modes{position:relative;isolation:isolate;grid-template-columns:repeat(2,minmax(0,1fr))}
+.tech-modes::before{content:"";position:absolute;inset:4px auto 4px 4px;width:calc(50% - 6px);border-radius:5px;background:#ff7657;transition:transform .22s ease;z-index:-1}
+.tech-modes[data-active="advanced"]::before{transform:translateX(calc(100% + 4px))}
+.tech-modes button[aria-pressed=true]{background:transparent;color:#131518}
+@media(max-width:760px){
+#profile,#profileContent,#profileContent .profile-grid{width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important}
+#profileContent .profile-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;align-items:stretch!important;justify-items:stretch!important}
+#profileContent .profile-primary,#profileContent .profile-secondary,#profileContent .finance-profile-group{display:contents!important}
+#profileContent .profile-grid .panel{grid-column:1/-1!important;width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important;justify-self:stretch!important;align-self:stretch!important;margin-inline:0!important}
+#profileContent .history-table{max-width:100%;min-width:0;overflow-x:auto}
+#profileContent .chart-scroll{max-width:100%;min-width:0;overflow-x:auto}
+#profileContent .profile-tabs{max-width:100%;min-width:0}
+.tech-modes button{font-size:12px;min-height:40px}
+}
+@media(prefers-reduced-motion:reduce){.tech-modes::before{transition:none}}
