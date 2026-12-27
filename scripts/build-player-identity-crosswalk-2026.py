@@ -7,9 +7,14 @@ ids=json.loads((D/'identity-2026.json').read_text());obs=json.loads((D/'espn-obs
 for key,r in obs.items():by[str(r['cbfId'])].append(r)
 alts=json.loads((ROOT/'docs/current-alternate-espn-2026.json').read_text());
 for key,r in alts.items():by[str(r['cbfId'])].append(r)
+independent=collections.defaultdict(set)
+extra=ROOT/'docs/official-cbf-espn-identity-2026.json'
+if extra.exists():
+ for r in json.loads(extra.read_text())['records']:
+  if not r['conflict']:independent[str(r['cbfId'])].add(str(r['espnId']))
 rows=[];e2cbf=collections.defaultdict(set);tm2cbf=collections.defaultdict(set)
-for cbf in sorted(set(ids['links'])|set(ids['officialProfiles'])|set(by)):
- link=ids['links'].get(cbf,{});official=ids['officialProfiles'].get(cbf,{});rec=by.get(cbf,[]);tm=str(link['tm']) if link.get('tm') else None;espns=sorted({str(r['espnId'])for r in rec});other_tm={str(r['tmId'])for r in rec if r.get('tmId')};conflict=bool(official.get('dobConflict') or len(espns)>1 or len(other_tm)>1 or tm and other_tm and tm not in other_tm)
+for cbf in sorted(set(ids['links'])|set(ids['officialProfiles'])|set(by)|set(independent)):
+ link=ids['links'].get(cbf,{});official=ids['officialProfiles'].get(cbf,{});rec=by.get(cbf,[]);tm=str(link['tm']) if link.get('tm') else None;espns=sorted({str(r['espnId'])for r in rec}|independent[cbf]);other_tm={str(r['tmId'])for r in rec if r.get('tmId')};conflict=bool(official.get('dobConflict') or len(espns)>1 or len(other_tm)>1 or tm and other_tm and tm not in other_tm)
  if not tm and len(other_tm)==1:tm=next(iter(other_tm))
  for espn in espns:e2cbf[espn].add(cbf)
  if tm:tm2cbf[tm].add(cbf)
