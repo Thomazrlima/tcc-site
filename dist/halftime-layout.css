@@ -541,3 +541,13 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
 .compact-forecast>.ui-help>summary{position:absolute;right:4px;top:3px}
 .compact-forecast>.ui-help>.ui-help-body{margin-top:8px;margin-right:-34px}
 :is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .score-trigger>span:first-child>small,:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .score-trigger>span:first-child>.score-help{display:inline!important;vertical-align:middle;margin-right:2px}
+
+/* V97: signed projected market difference, without creating another card. */
+.integrated-candidate .money-line.difference{border-top:1px solid #39434f}
+.integrated-candidate .money-line.difference>span{color:var(--ink);font-weight:700}
+.money-line.difference.up>strong,.forecast-difference.up{color:#77d6a8}
+.money-line.difference.down>strong,.forecast-difference.down{color:#ff9b87}
+.money-line.difference.neutral>strong,.forecast-difference.neutral{color:var(--muted)}
+.forecast-difference{display:block;font-weight:700;font-size:12px;white-space:nowrap;margin-top:3px}
+.compact-forecast .money-line.difference{display:flex;justify-content:space-between;gap:8px;border-top:1px solid #39434f;margin-top:6px;padding:6px 0;align-items:baseline;font-size:13px}
+.compact-forecast .money-line.difference>strong{white-space:nowrap}
