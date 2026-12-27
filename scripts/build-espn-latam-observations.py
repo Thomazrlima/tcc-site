@@ -16,18 +16,23 @@ pilot=json.loads((D/'espn-latam-minutes-pilot-2026.json').read_text())
 for r in pilot['rows']:
  if r.get('validated') and (r['league'],r['id']) not in minutes:
   minutes[r['league'],r['id']]={'minutes':r['core']['minutes'],'starts':r['core']['starts'],'games':r['games'],'goals':r['goals'],'assists':r['assists'],'teamId':r['teamId']}
-photos={}
+photos={};roles={};allowed={'Goalkeeper','Centre-Back','Centre-Forward','Central Midfield','Defensive Midfield','Right-Back','Left-Back','Attacking Midfield','Left Winger','Right Winger','Left Midfield','Right Midfield','Second Striker'}
 with gzip.open('/tmp/halftime-salimt-v30.csv.gz','rt',encoding='utf8') as f:
  for r in csv.DictReader(f):
   if r['player_image_url'].startswith('https://'):photos[r['player_id']]=r['player_image_url']
+  role=r['position'].split(' - ')[-1]
+  if role in allowed:roles[r['player_id']]=(role,'Transfermarkt · cadastro out/2025')
 with gzip.open('/tmp/tcc-scouting-data/players.csv.gz','rt',encoding='utf8') as f:
  for r in csv.DictReader(f):
   if r['image_url'].startswith('https://'):photos[r['player_id']]=r['image_url']
+  if r['sub_position'] in allowed:roles[r['player_id']]=(r['sub_position'],'Transfermarkt · cadastro jul/2026')
 for r in roster:
  lg=r['league'];key=lg,r['id'];m=match.get(key,{});v=m.get('market');mm=minutes.get(key)
  if mm and mm.get('teamId')!=r['teamId']:mm=None
  macro={'G':'G','GK':'G','D':'D','M':'M','F':'F'}.get(r['macro'])
- photo=photos.get(m.get('tmId'));rows[lg].append(['espn:'+r['id'],r['name'],r['club'],mm['minutes'] if mm else None,r['games'],mm.get('starts') if mm else None,r['goals'],r['assists'],macro,None,None,None,photo,v['value'] if v else None,v['date'] if v else None])
+ photo=photos.get(m.get('tmId'));role,roleSource=roles.get(m.get('tmId'),(None,None));rm='G' if role=='Goalkeeper' else 'D' if role and 'Back' in role else 'F' if role in ['Centre-Forward','Second Striker','Left Winger','Right Winger'] else 'M' if role else None
+ if macro and rm and macro!=rm:role=roleSource=None
+ rows[lg].append(['espn:'+r['id'],r['name'],r['club'],mm['minutes'] if mm else None,r['games'],mm.get('starts') if mm else None,r['goals'],r['assists'],macro,None,None,None,photo,v['value'] if v else None,v['date'] if v else None,role,m.get('tmId'),roleSource])
 idx=json.loads((OUT/'index.json').read_text());idx['leagues'].update({'ARG':'Argentina · Primera División','CLPD':'Chile · Primera División','PER1':'Peru · Liga 1'})
 report=[]
 for lg,rs in rows.items():

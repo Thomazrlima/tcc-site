@@ -488,3 +488,18 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
 @media(max-width:600px){.candidate-person .club-line .crest{width:16px;height:16px}.candidate-person .club-line{gap:4px}.candidate-person .club-line .club-label{min-width:0;font-size:12px}}
 #boardClubLabel,#clubLibraryLabel{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;min-width:0;max-width:100%}
 .club-head>div,.club-pick>span,.club-selector>span{min-width:0;max-width:100%}
+
+/* V54: score explanation and single valuation card. */
+.current-score-dialog .current-score-row{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:16px;align-items:center;border-bottom:1px solid #414b56;padding:12px 0}
+.current-score-dialog .current-score-row>div{min-width:0;display:flex;flex-direction:column;gap:3px}
+.current-score-dialog .current-score-row>div:last-child{text-align:right;align-items:flex-end}
+.current-score-dialog .current-score-row b{font-size:15px;line-height:1.25;color:var(--ink);font-weight:700;white-space:normal;overflow-wrap:anywhere}
+.current-score-dialog .current-score-row>div:last-child b{font-size:20px;font-variant-numeric:tabular-nums;color:#c4efaf}
+.current-score-dialog .current-score-row small{font-size:11px;line-height:1.2;color:var(--muted)}
+.current-score-dialog{width:min(460px,calc(100vw - 24px));max-height:calc(100dvh - 32px);overflow:auto;padding:15px}
+.current-score-dialog .dialog-head h2{min-width:0;overflow-wrap:anywhere}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance.single-current{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:6px!important;padding:12px!important;position:relative}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance.single-current .candidate-price{padding:0!important;min-width:0}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance.single-current .value-history-help{align-self:start;justify-self:end;position:static}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance.single-current .value-history-help .ui-help-body{position:absolute;top:100%;right:0;left:0;z-index:30;max-width:100%;box-shadow:0 4px 20px #0006}
+@media(max-width:400px){.current-score-dialog .current-score-row{gap:8px;padding:9px 0}.current-score-dialog p{font-size:13px;line-height:1.4}.current-score-dialog .dialog-head h2{font-size:20px}}

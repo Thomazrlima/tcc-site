@@ -118,3 +118,7 @@ A proposta 04 foi aprovada pelo autor em 26/12/2026. A assinatura vetorial, o s�
 ### V51 — complemento ESPN e mercado
 
 [Auditoria de cobertura e sensibilidade](docs/QA-V51.md). Aplicação publicada com os dados esportivos adicionais; confirmação de encaixe preditivo ainda pendente.
+
+### V54 — seleção e ficha
+
+[Auditoria de interface e gráficos](docs/QA-V54.md): 12 competições, 266 clubes adicionais, 2026 visível nos gráficos mesmo com métricas incompletas. Prancheta esquemática com cargos cadastrados; não constitui XI confirmado. Dados congelados e auditorias do acervo permanecem no repositório acadêmico privado.
