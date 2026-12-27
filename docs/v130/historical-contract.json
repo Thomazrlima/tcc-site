@@ -1,0 +1,63 @@
+{
+  "counts": {
+    "fileViews": 92,
+    "rows": 62086,
+    "priced": 12989,
+    "priorPrice": 1233,
+    "futurePrice": 0,
+    "invalidDate": 0,
+    "noExposure": 7583,
+    "negativeMinutes": 0,
+    "negativeGames": 0,
+    "negativeScoreField": 0,
+    "duplicateSourceRows": 0,
+    "invalidIds": 7,
+    "rowCountMismatch": 0
+  },
+  "active": {
+    "rows": 59254,
+    "invalidIds": 0
+  },
+  "rc": {
+    "rosters": 1217,
+    "observational": 563,
+    "rows": 19656,
+    "priced": 6792,
+    "priorPrice": 194,
+    "futurePrice": 0,
+    "invalidDate": 0,
+    "duplicateID": 0,
+    "invalidScope": 0,
+    "missingFile": 0,
+    "countsMismatch": 0,
+    "duplicateClubSeason": 0
+  },
+  "budget": [
+    {
+      "cap": 1,
+      "count": 0,
+      "carriedForward2025": 0
+    },
+    {
+      "cap": 300000,
+      "count": 263,
+      "carriedForward2025": 12
+    },
+    {
+      "cap": 1000000,
+      "count": 686,
+      "carriedForward2025": 21
+    },
+    {
+      "cap": 3000000,
+      "count": 900,
+      "carriedForward2025": 21
+    },
+    {
+      "cap": 20000000,
+      "count": 1103,
+      "carriedForward2025": 21
+    }
+  ],
+  "findings": []
+}

@@ -1,0 +1,63 @@
+{
+  "competitions": 12,
+  "remoteLogos": [],
+  "formations": 11,
+  "identityLinks": 1695,
+  "tmUnlinked": 418,
+  "officialProfiles": 574,
+  "xiRegistered": 440,
+  "photoUrlsOnXI": 440,
+  "registeredPortraitsCoverage": 1815,
+  "rosterBrazil": 1815,
+  "sport": [
+    {
+      "year": 2020,
+      "players": 42,
+      "registeredPortraits": 42,
+      "unique": 42,
+      "invalid": 0
+    },
+    {
+      "year": 2021,
+      "players": 44,
+      "registeredPortraits": 44,
+      "unique": 44,
+      "invalid": 0
+    },
+    {
+      "year": 2022,
+      "players": 42,
+      "registeredPortraits": 42,
+      "unique": 42,
+      "invalid": 0
+    },
+    {
+      "year": 2023,
+      "players": 44,
+      "registeredPortraits": 44,
+      "unique": 44,
+      "invalid": 0
+    },
+    {
+      "year": 2024,
+      "players": 40,
+      "registeredPortraits": 40,
+      "unique": 40,
+      "invalid": 0
+    },
+    {
+      "year": 2025,
+      "players": 52,
+      "registeredPortraits": 52,
+      "unique": 52,
+      "invalid": 0
+    },
+    {
+      "year": 2026,
+      "players": 49,
+      "registeredPortraits": 49,
+      "unique": 49,
+      "invalid": 0
+    }
+  ]
+}

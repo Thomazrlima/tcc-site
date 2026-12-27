@@ -1,0 +1,119 @@
+{
+  "BRA1": {
+    "name": "Brasileirão Série A",
+    "source": "https://tmssl.akamaized.net/images/logo/header/bra1.png",
+    "provider": "Transfermarkt CDN",
+    "file": "BRA1.webp",
+    "sha256": "0b79e58dcb33cf52239468fd8028450ccc65d7306d6f884afded3a1f40b97d02",
+    "note": "Marca de identificação da competição, não garante a identidade visual histórica de cada temporada. Uso acadêmico privado."
+  },
+  "BRA2": {
+    "name": "Brasileirão Série B",
+    "source": "https://tmssl.akamaized.net/images/logo/header/bra2.png",
+    "provider": "Transfermarkt CDN",
+    "file": "BRA2.webp",
+    "sha256": "533e7d0d05839b739b77b3845026dc215ca5925e01988cd99f921fbbefefc5f4",
+    "note": "Marca de identificação da competição, não garante a identidade visual histórica de cada temporada. Uso acadêmico privado."
+  },
+  "ARG": {
+    "name": "Liga Profesional de Fútbol (Argentina)",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_LPF_AFA.svg",
+    "provider": "Wikimedia Commons; AFA, PD-textlogo",
+    "file": "ARG.webp",
+    "sha256": "972e1057774097db331617a674cd876d22ecfd0d070d113b6e6a0df9cf6484b9",
+    "note": "Marca de identificação da competição, não garante a identidade visual histórica de cada temporada. Uso acadêmico privado."
+  },
+  "CLPD": {
+    "name": "Primera División (Chile)",
+    "source": "https://tmssl.akamaized.net/images/logo/header/clpd.png",
+    "provider": "Transfermarkt CDN",
+    "file": "CLPD.webp",
+    "sha256": "29135f8599b454c2fa120dc1f0e1427f744928460da377a8c05bcbcb91ae4743",
+    "note": "Marca de identificação da competição, não garante a identidade visual histórica de cada temporada. Uso acadêmico privado."
+  },
+  "PER1": {
+    "name": "Liga 1 (Peru)",
+    "source": "https://commons.wikimedia.org/wiki/File:Liga_1_(Peru)_logo.svg",
+    "provider": "Wikimedia Commons; Federación Peruana de Fútbol, PD-textlogo",
+    "file": "PER1.webp",
+    "sha256": "fd2365e21384e4f215483bbd31c03dee2816663ab46fcdf074d8b0691d617f27",
+    "note": "Marca de identificação da competição, não garante a identidade visual histórica de cada temporada. Uso acadêmico privado."
+  },
+  "BRA3": {
+    "name": "Brasileirão Série C",
+    "source": "https://media.api-sports.io/football/leagues/75.png",
+    "provider": "API-Sports · imagem de identificação antes usada via URL remota",
+    "file": "BRA3.webp",
+    "sha256": "223221a06f3e34f63fce701ab676d76e80c972a91c34286e474eb3e0a49f6c0b",
+    "width": 150,
+    "height": 150,
+    "alpha": true,
+    "note": "Conversão WebP sem perda, preservando transparência. Identificação visual da competição; não é marca histórica específica."
+  },
+  "BRA4": {
+    "name": "Brasileirão Série D",
+    "source": "https://media.api-sports.io/football/leagues/76.png",
+    "provider": "API-Sports · imagem de identificação antes usada via URL remota",
+    "file": "BRA4.webp",
+    "sha256": "ca43ae13e340550abf47a5941617934d414550d75ed17011062468a7c91ca202",
+    "width": 150,
+    "height": 150,
+    "alpha": true,
+    "note": "Conversão WebP sem perda, preservando transparência. Identificação visual da competição; não é marca histórica específica."
+  },
+  "MEX1": {
+    "name": "Liga MX",
+    "source": "https://media.api-sports.io/football/leagues/262.png",
+    "provider": "API-Sports · imagem de identificação antes usada via URL remota",
+    "file": "MEX1.webp",
+    "sha256": "37678b39001806f44f823bef03b3059dd4d422eac8dad8013423b370130466ff",
+    "width": 190,
+    "height": 150,
+    "alpha": true,
+    "note": "Conversão WebP sem perda, preservando transparência. Identificação visual da competição; não é marca histórica específica."
+  },
+  "COL1": {
+    "name": "Primera A (Colômbia)",
+    "source": "https://media.api-sports.io/football/leagues/239.png",
+    "provider": "API-Sports · imagem de identificação antes usada via URL remota",
+    "file": "COL1.webp",
+    "sha256": "4f7886af516ba23267ff588d3ea163d97cc50a6abb4fc09f458a070a95496e3b",
+    "width": 109,
+    "height": 150,
+    "alpha": true,
+    "note": "Conversão WebP sem perda, preservando transparência. Identificação visual da competição; não é marca histórica específica."
+  },
+  "ECU1": {
+    "name": "LigaPro (Equador)",
+    "source": "https://media.api-sports.io/football/leagues/242.png",
+    "provider": "API-Sports · imagem de identificação antes usada via URL remota",
+    "file": "ECU1.webp",
+    "sha256": "410e184bb76c2b78afe92d33f1d5cb61ddcc5148ca087c979ce88b1275d65286",
+    "width": 150,
+    "height": 150,
+    "alpha": true,
+    "note": "Conversão WebP sem perda, preservando transparência. Identificação visual da competição; não é marca histórica específica."
+  },
+  "BOL1": {
+    "name": "Primera División (Bolívia)",
+    "source": "https://media.api-sports.io/football/leagues/344.png",
+    "provider": "API-Sports · imagem de identificação antes usada via URL remota",
+    "file": "BOL1.webp",
+    "sha256": "e50e55e3c74f99c12674f3f79788bc08263865d1e72eb77b39cbe046a5304bcb",
+    "width": 150,
+    "height": 150,
+    "alpha": true,
+    "note": "Conversão WebP sem perda, preservando transparência. Identificação visual da competição; não é marca histórica específica."
+  },
+  "URU1": {
+    "name": "Primera División (Uruguai)",
+    "source": "https://media.api-sports.io/football/leagues/268.png",
+    "provider": "API-Sports · imagem de identificação antes usada via URL remota",
+    "file": "URU1.webp",
+    "sha256": "a1c7b026279447e646b8485e0319bf006150390267000a87a2705402ef186f4e",
+    "width": 310,
+    "height": 150,
+    "alpha": true,
+    "note": "Conversão WebP sem perda, preservando transparência. Identificação visual da competição; não é marca histórica específica."
+  }
+}
