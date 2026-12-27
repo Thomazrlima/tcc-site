@@ -2,7 +2,22 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V123)
+## Versão operacional atual (V134)
+
+[Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
+
+**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.054 valores de mercado, 2.884 projeções (94,43% dos preços), 2.167 scores. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
+
+- Campo tático, jogadores, clubes, comparação e dados; seletor visual com escudos, temporadas e orçamento.
+- Score geral e encaixe por função e clube, com ponderação de liga; preço e projeção separados do score.
+- Ficha com métricas resumidas e avançadas no mesmo painel. Recuperação verificável de 437 recortes técnicos e enriquecimento de 63; dados detalhados carregados por fragmentos.
+- Fontes: FotMob, ESPN, CBF e Transfermarkt. Nenhum dado ausente é inventado. Projeção até junho de 2027 condicionada à qualidade da referência disponível.
+
+O código é público; bases derivadas extensas e arquivos detalhados permanecem no acervo acadêmico/artefato publicado. Veja [V133](docs/v133/README.md) e [V134](docs/v134/README.md).
+
+## Histórico de releases
+
+### V123 (arquivado)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 

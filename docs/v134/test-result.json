@@ -1,0 +1,205 @@
+{
+  "prevCount": 2876,
+  "np": 2884,
+  "bg": 3012,
+  "nb": 3014,
+  "priced": 3054,
+  "added": 8,
+  "diff": [
+    {
+      "name": "Kevin",
+      "league": "BRA2",
+      "previous": {
+        "date": "2025-06-26",
+        "value": 50000,
+        "source": "Transfermarkt via salimt · snapshot outubro/2025",
+        "sources": [
+          "Transfermarkt via salimt · snapshot outubro/2025",
+          "Transfermarkt via salimt, frozen Oct 2025"
+        ],
+        "referenceYear": 2026,
+        "carriedForward": true
+      },
+      "current": {
+        "date": "2026-05-19",
+        "value": 150000,
+        "transfermarktId": "520430",
+        "sourceUrl": "https://www.transfermarkt.pt/kevin/profil/spieler/520430",
+        "source": "Transfermarkt · avaliação datada no perfil do atleta",
+        "referenceYear": 2026,
+        "carriedForward": false
+      },
+      "forecast": 138000
+    },
+    {
+      "name": "Léo Naldi",
+      "league": "BRA2",
+      "previous": {
+        "date": "2025-11-24",
+        "value": 600000,
+        "source": "base",
+        "clubId": null,
+        "sources": [
+          "base"
+        ],
+        "referenceYear": 2026,
+        "carriedForward": true
+      },
+      "current": {
+        "date": "2026-05-19",
+        "value": 600000,
+        "transfermarktId": "859135",
+        "sourceUrl": "https://www.transfermarkt.us/leo-naldi/profil/spieler/859135",
+        "source": "Transfermarkt · avaliação datada no perfil do atleta",
+        "referenceYear": 2026,
+        "carriedForward": false
+      },
+      "forecast": 591000
+    },
+    {
+      "name": "Aylon",
+      "league": "BRA2",
+      "previous": {
+        "date": "2025-12-10",
+        "value": 250000,
+        "source": "base",
+        "clubId": null,
+        "sources": [
+          "base"
+        ],
+        "referenceYear": 2026,
+        "carriedForward": true
+      },
+      "current": {
+        "date": "2026-05-19",
+        "value": 225000,
+        "transfermarktId": "329845",
+        "sourceUrl": "https://www.transfermarkt.us/aylon/profil/spieler/329845",
+        "source": "Transfermarkt · avaliação datada no perfil do atleta",
+        "referenceYear": 2026,
+        "carriedForward": false
+      },
+      "forecast": 191000
+    },
+    {
+      "name": "Sergio Palacios",
+      "league": "BRA2",
+      "previous": {
+        "value": 900000,
+        "date": "2024-12-08",
+        "source": "Transfermarkt · avaliação datada com ID conferido",
+        "sourceUrl": "https://github.com/Salimt/football-datasets",
+        "transfermarktId": "1174214",
+        "referenceYear": 2026,
+        "carriedForward": true
+      },
+      "current": {
+        "date": "2026-05-19",
+        "value": 900000,
+        "transfermarktId": "1174214",
+        "sourceUrl": "https://www.transfermarkt.com.br/sergio-palacios/profil/spieler/1174214",
+        "source": "Transfermarkt · avaliação datada no perfil do atleta",
+        "referenceYear": 2026,
+        "carriedForward": false
+      },
+      "forecast": 927000
+    },
+    {
+      "name": "Gustavo Daniel",
+      "league": "BRA2",
+      "previous": {
+        "date": "2024-12-08",
+        "value": 50000,
+        "source": "Transfermarkt via salimt · snapshot outubro/2025",
+        "sources": [
+          "Transfermarkt via salimt · snapshot outubro/2025"
+        ],
+        "referenceYear": 2026,
+        "carriedForward": true
+      },
+      "current": {
+        "date": "2026-05-19",
+        "value": 50000,
+        "transfermarktId": "1096866",
+        "sourceUrl": "https://www.transfermarkt.de/gustavo-daniel/profil/spieler/1096866",
+        "source": "Transfermarkt · avaliação datada no perfil do atleta",
+        "referenceYear": 2026,
+        "carriedForward": false
+      },
+      "forecast": 87000
+    },
+    {
+      "name": "Fernando Zuqui",
+      "league": "CLPD",
+      "previous": {
+        "date": "2025-12-10",
+        "value": 400000,
+        "source": "base",
+        "clubId": null,
+        "sources": [
+          "base"
+        ],
+        "referenceYear": 2026,
+        "carriedForward": true
+      },
+      "current": {
+        "date": "2026-06-08",
+        "value": 300000,
+        "transfermarktId": "248763",
+        "sourceUrl": "https://www.transfermarkt.de/fernando-zuqui/profil/spieler/248763",
+        "source": "Transfermarkt · avaliação datada no perfil do atleta",
+        "referenceYear": 2026,
+        "carriedForward": false
+      },
+      "forecast": 250000
+    },
+    {
+      "name": "Fernando León",
+      "league": "ECU1",
+      "previous": {
+        "value": 500000,
+        "date": "2025-12-22",
+        "source": "Transfermarkt player profile · dated public observation",
+        "sourceUrl": "https://www.transfermarkt.co.uk/fernando-leon/profil/spieler/242992",
+        "name": "Fernando León",
+        "transfermarktId": "242992",
+        "identityEvidence": "TM full name/display name, exact DOB and club; source confirmed",
+        "referenceYear": 2026,
+        "carriedForward": true
+      },
+      "current": {
+        "date": "2026-06-03",
+        "value": 400000,
+        "transfermarktId": "242992",
+        "sourceUrl": "https://www.transfermarkt.es/fernando-leon/profil/spieler/242992",
+        "source": "Transfermarkt · avaliação datada no perfil do atleta",
+        "referenceYear": 2026,
+        "carriedForward": false
+      },
+      "forecast": 333000
+    },
+    {
+      "name": "Juan Ruíz",
+      "league": "ECU1",
+      "previous": {
+        "value": 400000,
+        "date": "2025-06-15",
+        "source": "Transfermarkt · avaliação datada, vínculo canônico verificado",
+        "sourceUrl": "https://www.transfermarkt.com/spieler/profil/spieler/441856",
+        "name": "Juan Ruiz Gómez",
+        "referenceYear": 2026,
+        "carriedForward": true
+      },
+      "current": {
+        "date": "2026-06-03",
+        "value": 250000,
+        "transfermarktId": "441856",
+        "sourceUrl": "https://www.transfermarkt.com/juan-pablo-ruiz/profil/spieler/441856",
+        "source": "Transfermarkt · avaliação datada no perfil do atleta",
+        "referenceYear": 2026,
+        "carriedForward": false
+      },
+      "forecast": 214000
+    }
+  ]
+}
