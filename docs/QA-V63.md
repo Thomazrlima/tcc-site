@@ -1,0 +1,11 @@
+# V63 — Fechamento de lacunas históricas observáveis e contexto Boca
+## Diagnóstico
+- Censo 2020–2025: 1.132/1.132 clubes-temporada ESPN consultados por Team ID e ano Core; 1.001 com elenco não vazio (88,4%). 131 lacunas. Em 2026 a enumeração Core confirma 190/190 elencos ESPN das dez ligas; C/D brasileiros têm CBF separadamente.
+- Três rotas de ESPN foram testadas para amostras vazias: roster/team athletes/boxscore. Jogos existem, mas escalações/athletes ausentes nos recortes antigos; alguns anos (Equador 2020, Bolívia 2021, Uruguai 2020) têm zero atletas no endpoint anual; outros têm atletas no endpoint anual, merecendo investigação adicional.
+- Alternativa Transfermarkt via snapshot salimt fixado por SHA e identidade de clubes revisada: 119/131 lacunas com observações parciais, 603 atletas-clube, 538 avaliações do ano e 373 com alguma minutagem por fase. Não implica elenco completo.
+- Censo de preços ESPN/TM: 34.248 registros atleta-clube-temporada, 16.020 vínculos em 5.642 IDs únicos, 13.055 avaliações do próprio ano (38,1% dos registros). Entre 21.731 participações observadas, 9.943 com preço (45,8%). Sem usar valores futuros ou anteriores como atuais. Dados completos privados no TCC.
+- Dez recortes vazios agora disponíveis em Todas as competições: BOL 2020–22, ECU 2020–22, URU 2020–23. 2.214 registros, 704 avaliações datadas, 174 com minutos. Fases observadas rotuladas por fonte; não são totais anuais. Os recortes antigos não vazios permanecem provisoriamente até equivalência da substituição.
+## Clube e score
+- Argentina: 480/480 boxscores (240+240 fases regulares), 30/30 clubes com 32 jogos cada. Perfil Boca 2026 posse 60,653%, passes certos 84,318%, 13,75 chutes/jogo. Percentis intraliga e denominadores por jogo. Sem recuperar automaticamente estatísticas ausentes.
+- Experimento existente de pesos por estilo com métricas atuais coerentes, 28 cenários (mesmo pool externo, sem clube próprio). Centroavantes até €3M: duas opções com cobertura ≥70%; Sport/Boca priorizam Gustavo Coutinho, Flamengo Miritello. Intervalos se cruzam; não prova superioridade nem nota definitiva. Não promover este experimento a ranking atual.
+- Comparação 2026 usa rótulo de finalizações ESR total (não "não bloqueadas"). 17 testes passaram.
