@@ -422,3 +422,17 @@ main{max-width:1580px;padding-top:28px}.head{border-bottom:1px solid var(--edge)
 .keeper-observed-stats{grid-template-columns:repeat(auto-fit,minmax(85px,1fr));gap:8px 10px}
 .keeper-observed-stats>div{border-right:0;border-left:2px solid #395762;padding:0 4px 0 7px}
 .keeper-observed-stats b{font-size:clamp(14px,1.2vw,19px);letter-spacing:-.035em}
+
+/* Research projection, visually subordinate to the observed market price. */
+.research-forecast{position:relative;padding:9px 10px;margin:5px 0 3px;border:1px solid #405766;border-radius:7px;background:rgba(57,85,101,.12);min-width:0}
+.forecast-top{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.forecast-top span{font-size:10px;font-weight:750;letter-spacing:.04em;color:var(--muted,#b7c8d5)}
+.forecast-top strong{font-family:var(--data-font);font-size:clamp(16px,2vw,22px);font-weight:800;white-space:nowrap}
+.forecast-range{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;padding-right:19px;margin-top:4px;color:var(--muted,#b7c8d5);font-size:11px}
+.forecast-range b{font-size:12px;white-space:nowrap;color:inherit}
+.forecast-help{position:absolute;right:6px;bottom:6px}
+.forecast-table-range{display:block;font-size:11px;white-space:normal}
+.forecast-cell{min-width:115px}
+.projection-profile{padding:10px!important}
+.projection-profile .research-forecast{margin:0;border:none;background:none;padding:3px 4px}
+@media(max-width:400px){.research-forecast{padding:8px}.forecast-range{font-size:10px}.forecast-top strong{font-size:16px}}

@@ -10,6 +10,7 @@ ap=argparse.ArgumentParser()
 ap.add_argument('--root',type=Path,required=True)
 ap.add_argument('--output',type=Path,required=True)
 ap.add_argument('--sources',type=Path,default=Path('/tmp'))
+ap.add_argument('--manual',type=Path,default=None)
 ap.add_argument('--cutoff',default='2026-12-27')
 args=ap.parse_args(); D=args.root/'dist'; P=args.root/'docs'; T=args.sources; O=args.output; O.mkdir(parents=True,exist_ok=True)
 cutoff=dt.date.fromisoformat(args.cutoff)
@@ -109,6 +110,11 @@ for c in read(D/'latam-data/index.json')['coverage']:
  for r in read(D/'latam-data'/c['file']):
   if len(r)>18 and tm(r[16]) and dob(r[18]) and dob(r[18]) in profile[tm(r[16])]:
    add_link('cbf:'+str(r[0]),r[16],r[18],'Explicit CBF/TM verified canonical ID and consistent DOB in V90 historical observation')
+manual=read(args.manual) if args.manual else {'observations':[],'limits':[]}
+for p in manual['observations']:
+ s='cbf:'+p['cbfId'];i=p['tmId'];b=p['dob']
+ if p['sourceUrl'].endswith('/'+i) and p['cbfSource']:
+  add_link(s,i,b,p['cbfSource']+'; '+p['sourceUrl']+' · exact full name/DOB and club as observed in official primary profiles')
 amb={s for s,c in links.items() if len(c)!=1 or len(bdates[s])>1}
 def identity(s,known=None,ns=(),birth=None):
  # Dataset-explicit registered TM ID only (not any numeric provider ID).
@@ -174,19 +180,24 @@ mkt=read(D/'current-market-index.json');ids.update(i for i in mkt['players']if t
 # Values from real source observations, dates preserved. Same-day disagreements
 # are removed unless the original row's existing verified observation is kept.
 values=collections.defaultdict(dict);conflicts=set()
-def add_value(i,date,v,source):
+def add_value(i,date,v,source,sourceUrl=None):
  i=tm(i);v=positive(v);date=dob(date)
  if not i or i not in ids or not date or not v or date>args.cutoff:return
  k=(i,date);old=values[i].get(date)
  if old and old['value']!=v:conflicts.add(k);return
- if old:old['sources']=sorted(set(old['sources']+[source]))
+ if old:
+  old['sources']=sorted(set(old['sources']+[source]))
+  if sourceUrl:old['sourceUrl']=sourceUrl
  else:
-  url='https://github.com/dcaribou/transfermarkt-datasets' if 'dcaribou' in source else None
+  url=sourceUrl or ('https://github.com/dcaribou/transfermarkt-datasets' if 'dcaribou' in source else None)
   values[i][date]={'date':date,'value':v,'source':source,'sources':[source],**({'sourceUrl':url}if url else {})}
 for src,dkey,vkey,label in [('dcaribou_valuations','date','market_value_in_eur','Transfermarkt via dcaribou · snapshot julho/2026'),('salimt_valuations','date_unix','value','Transfermarkt via salimt · snapshot outubro/2025')]:
  f=sourcefiles[src]
  with (gzip.open(f,'rt')if f.suffix=='.gz'else f.open())as fp:
   for p in csv.DictReader(fp):add_value(p['player_id'],p[dkey],p[vkey],label)
+for p in manual['observations']:
+ if 'cbf:'+p['cbfId'] not in amb:
+  add_value(p['tmId'],p['date'],p['value'],'Transfermarkt · perfil primário indexado',p['sourceUrl'])
 # Explicit published dated observations already verified and indexed.
 for i,p in mkt['players'].items():add_value(i,p.get('date'),p.get('value'),p.get('source')or'Transfermarkt · índice validado anterior')
 for a in refs.values():
@@ -240,6 +251,7 @@ for f,rs in refs.items():
      r[20]={'source':new.get('source'),'sourceUrl':new.get('sourceUrl'),'tmId':i,'identityEvidence':m['identity'],'date':new['date'],'referenceDate':min(cutoff,dt.date(y,12,31)).isoformat(),'days':(min(cutoff,dt.date(y,12,31))-dt.date.fromisoformat(new['date'])).days,'carryForward':int(new['date'][:4])<y,'stale':int(new['date'][:4])<y-1}
      # This is explicit canonical TM ID, not replacing source athlete ID.
      if i and not r[16]:r[16]=i
+     if not r[18] and m['sourceId'] and len(bdates[m['sourceId']])==1:r[18]=next(iter(bdates[m['sourceId']]))
     else:
      if m['view']=='cohort':r['marketReference']=new;r['value']=new['value'];r['valuationDate']=new['date']
      else:r['latestMarket']=new
@@ -267,7 +279,10 @@ for c in idx['coverage']:
 write(Path('dist/latam-data/index.json'),idx)
 summary=[{'league':l,'year':y,'view':v,**dict(c)}for(l,y,v),c in sorted(counts.items())]
 report={'method':'Persistent verified CBF/ESPN/TM IDs, or unique exact name+DOB in two frozen TM profile snapshots. API identity-quarantined views untouched. Only positive externally observed valuation dated ≤ selected reference. Existing latest value remains if newer. No imputation; same-day conflicting source observations marked in the index; do not fall back to an earlier price when the latest observation date conflicts. Prices from previous years explicitly distinguish carry-forward; a dated appraisal does not guarantee transfer fee or current value.','cutoff':args.cutoff,'canonicalIds':len(ids),'idsWithValuations':len(obs),'ambiguousIdentitySources':len(amb),'sameDayConflicts':len(conflicts),'sourceSHA256':{k:hashlib.sha256(f.read_bytes()).hexdigest()for k,f in sourcefiles.items()},'coverage':summary,'filesChanged':dict(changes)}
+report['manualPrimaryObservations']=len(manual['observations']);report['manualSourceAudit']=manual['limits'];
+if args.manual:report['sourceSHA256']['direct_primary_manual']=hashlib.sha256(args.manual.read_bytes()).hexdigest()
 write(Path('docs/market-asof-coverage-v91.json'),report)
+write(Path('docs/market-direct-v91.json'),manual)
 write(Path('private-identity-price-audit-v91.json'),audit)
 for x in summary:
  if x['year']==2026 and x['view']in ('primary','cohort'):print(x)

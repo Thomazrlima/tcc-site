@@ -1,6 +1,10 @@
 # Halftime — scouting e análise de mercado
 
-**[Acessar a aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site)** · versão de produção 85 (protocolo V90).
+**[Acessar a aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site)** · versão de produção 89 (protocolo V94).
+
+### V91–V94 — avaliações datadas e projeção experimental
+- [Cobertura financeira e fontes](docs/RESULTADOS_MARKET_ASOF_V91.md) · [validação temporal da projeção H1/2027](docs/RESULTADOS_VALOR_V91.md) · [matriz por liga e ano](docs/market-asof-coverage-v91.csv). 7.217 IDs com avaliações, 713 projeções experimentais em cinco ligas, 46 testes direcionados aprovados. A referência financeira é a última avaliação registrada até a data da temporada, mantendo a data original. Projeção não é valor intrínseco nem taxa de transferência; não determina teto ou nota esportiva. A interface pública mantém o modelo antigo apenas como pesquisa documentada, não como oportunidade. As fontes brutas e o alvo acadêmico congelado permanecem separados.
+
 ### Atualização V90
 
 - [Caso Sport: ponta esquerda até €300 mil, correção de formação e continuidade ausente (V89–90)](docs/RESULTADOS_V89.md). Resultados exploratórios, sem transformar ausência de dado em zero.
