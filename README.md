@@ -1,6 +1,10 @@
 # Halftime — scouting e análise de mercado
 
-**[Acessar a aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site)** · versão de produção 89 (protocolo V94).
+**[Acessar a aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site)** · versão de produção 90 (protocolo V95).
+
+
+### V95 — novas avaliações datadas
+[Relatório, fontes e cobertura](docs/RESULTADOS_MERCADO_V95.md) · [matriz](docs/market-coverage-v95-summary.json). Série A: 690/773 (89,3%) com avaliação 2025–26; Série B: 526/797 (66,0%); Uruguai: 288/680 (42,4%) entre vínculos ativos. 49 testes direcionados aprovados. Preço do ano anterior mantém data original; projeção permanece separada. Meta de 95% no total da Série A ainda não atingida.
 
 ### V91–V94 — avaliações datadas e projeção experimental
 - [Cobertura financeira e fontes](docs/RESULTADOS_MARKET_ASOF_V91.md) · [validação temporal da projeção H1/2027](docs/RESULTADOS_VALOR_V91.md) · [matriz por liga e ano](docs/market-asof-coverage-v91.csv). 7.217 IDs com avaliações, 713 projeções experimentais em cinco ligas, 46 testes direcionados aprovados. A referência financeira é a última avaliação registrada até a data da temporada, mantendo a data original. Projeção não é valor intrínseco nem taxa de transferência; não determina teto ou nota esportiva. A interface pública mantém o modelo antigo apenas como pesquisa documentada, não como oportunidade. As fontes brutas e o alvo acadêmico congelado permanecem separados.

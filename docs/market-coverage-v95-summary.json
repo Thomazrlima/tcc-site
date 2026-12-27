@@ -1,0 +1,144 @@
+{
+  "method": "Source-specific persistent ID and corroborated identity; actual date and value only; aliases separate from canonical TM data; no model-target mutation",
+  "coverage": {
+    "BRA1-2026.json": {
+      "before": {
+        "active": 773,
+        "any": 673,
+        "recent": 671,
+        "sameYear": 661,
+        "min900": 343,
+        "min900Recent": 333
+      },
+      "after": {
+        "active": 773,
+        "any": 692,
+        "recent": 690,
+        "sameYear": 679,
+        "min900": 343,
+        "min900Recent": 339
+      }
+    },
+    "BRA2-2026.json": {
+      "before": {
+        "active": 797,
+        "any": 532,
+        "recent": 494,
+        "sameYear": 467,
+        "min900": 319,
+        "min900Recent": 258
+      },
+      "after": {
+        "active": 797,
+        "any": 562,
+        "recent": 526,
+        "sameYear": 487,
+        "min900": 319,
+        "min900Recent": 279
+      }
+    },
+    "BRA3-2026.json": {
+      "before": {
+        "active": 665,
+        "any": 154,
+        "recent": 72,
+        "sameYear": 10,
+        "min900": 187,
+        "min900Recent": 25
+      },
+      "after": {
+        "active": 665,
+        "any": 156,
+        "recent": 74,
+        "sameYear": 10,
+        "min900": 187,
+        "min900Recent": 25
+      }
+    },
+    "BRA4-2026.json": {
+      "before": {
+        "active": 2729,
+        "any": 114,
+        "recent": 21,
+        "sameYear": 3,
+        "min900": 353,
+        "min900Recent": 11
+      },
+      "after": {
+        "active": 2729,
+        "any": 115,
+        "recent": 22,
+        "sameYear": 3,
+        "min900": 353,
+        "min900Recent": 12
+      }
+    },
+    "URU1-2026-auf-observado.json": {
+      "before": {
+        "active": 680,
+        "any": 279,
+        "recent": 277,
+        "sameYear": 274,
+        "min900": 264,
+        "min900Recent": 147
+      },
+      "after": {
+        "active": 680,
+        "any": 290,
+        "recent": 288,
+        "sameYear": 285,
+        "min900": 264,
+        "min900Recent": 157
+      }
+    },
+    "COL1-2026-espn-observado.json": {
+      "before": {
+        "active": 462,
+        "any": 305,
+        "recent": 305,
+        "sameYear": 302,
+        "min900": 254,
+        "min900Recent": 219
+      },
+      "after": {
+        "active": 462,
+        "any": 307,
+        "recent": 307,
+        "sameYear": 304,
+        "min900": 254,
+        "min900Recent": 221
+      }
+    },
+    "ECU1-2026-espn-observado.json": {
+      "before": {
+        "active": 447,
+        "any": 297,
+        "recent": 296,
+        "sameYear": 294,
+        "min900": 232,
+        "min900Recent": 180
+      },
+      "after": {
+        "active": 447,
+        "any": 298,
+        "recent": 297,
+        "sameYear": 295,
+        "min900": 232,
+        "min900Recent": 181
+      }
+    }
+  },
+  "canonicalIdsWithHistory": 7246,
+  "aliasCount": 64,
+  "rostersChanged": 51,
+  "acceptedSourceRowUpdates": 72,
+  "rejectedCount": 0,
+  "sourceSHA256": {
+    "/tmp/tcc-scouting-data/players.csv.gz": "d22e407981d5b51a79bf8ff59835729f3526f7dc3495a6d8ed2f852ed2e86403",
+    "/tmp/tcc-scouting-data/player_valuations.csv.gz": "608e32e5ad2231074f3505c469ad727be66d7e6efda6af918afd85379439631d",
+    "/tmp/halftime-tm-historical/player_profiles.csv": "7ef9afbacf97577d099f21a0ef0ea0d46381bd4806a119f095b9562762a20096",
+    "/tmp/halftime-tm-historical/player_market_value.csv": "e9e1868c883f0f40559127a407f5755c6a7f2e1ded1b4cec842d9185c4edb984",
+    "/tmp/halftime-salimt-latest-market.csv": "d3dd61797538d19deb13553841bb3025acb1814f96b4e2c2ef1a58ad5f3ba523",
+    "/tmp/halftime-espn-brazil-rosters-2026.jsonl": "d3f5e809947ddfd971ffedfdb8eae58b3a1b5e74ab88e1cb5369d50f66884cee"
+  }
+}
