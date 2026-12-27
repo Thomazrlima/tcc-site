@@ -1,0 +1,85 @@
+{
+  "eligiblePhaseRows": 547,
+  "eligibleUniqueAthletes": 498,
+  "newScores": 365,
+  "athletesWithAnyScore": 442,
+  "pctAthletesWithAnyScore": 88.76,
+  "exactPhaseScoreRate": 66.73,
+  "unresolvedPhaseRows": 58,
+  "unresolvedUnique": 56,
+  "residualCauses": {
+    "current club changed": 31,
+    "identity not closed": 23,
+    "no verified profile": 4
+  },
+  "partition": {
+    "new exact phase": 365,
+    "unresolved": 58,
+    "new same club other phase": 44,
+    "prior same club other phase": 68,
+    "new other club or league": 3,
+    "prior other club or league": 9
+  },
+  "byLeague": {
+    "BRA1": {
+      "new exact phase": 18
+    },
+    "BRA2": {
+      "new exact phase": 24,
+      "unresolved": 1
+    },
+    "ARG": {
+      "new exact phase": 134,
+      "new same club other phase": 24,
+      "prior same club other phase": 37,
+      "unresolved": 20,
+      "new other club or league": 2,
+      "prior other club or league": 1
+    },
+    "CLPD": {
+      "new exact phase": 21,
+      "unresolved": 1
+    },
+    "PER1": {
+      "new exact phase": 10,
+      "unresolved": 3
+    },
+    "COL1": {
+      "new exact phase": 61,
+      "new same club other phase": 9,
+      "prior same club other phase": 20,
+      "unresolved": 17,
+      "prior other club or league": 2
+    },
+    "ECU1": {
+      "new exact phase": 10
+    },
+    "BOL1": {
+      "unresolved": 3,
+      "new exact phase": 8
+    },
+    "MEX1": {
+      "new exact phase": 79,
+      "prior same club other phase": 11,
+      "unresolved": 13,
+      "prior other club or league": 6,
+      "new same club other phase": 11,
+      "new other club or league": 1
+    }
+  },
+  "countsNew": {
+    "previous": 79,
+    "officialRaw": 212,
+    "TMDirect": 54,
+    "verifiedProfiles": 20
+  },
+  "newAppRecords": 256,
+  "relinkedPriorApp": 30,
+  "appRowsWithPrice2026FromThree": 221,
+  "marketDelta": 9,
+  "artifactSha256": {
+    "additional-fragment.json": "f9a6bfb39ba927b09cbf9339ca1417c546cd2467266c6209337a5ed87643a447",
+    "additional-direct-tm-fragment.json": "8dbdb33b84d0c06798c95d22755c8f305ad1b8e5fdd20bd8c870faacc1e9f69f",
+    "additional-public-fragment.json": "7992ea6b9ff433340f743c9a62216e5390cd0f69faf508a9e502e1eb1e7fd45d"
+  }
+}

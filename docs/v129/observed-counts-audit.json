@@ -1,0 +1,177 @@
+{
+  "scope": 256,
+  "patchedRows": 143,
+  "newCounts": {
+    "goals=0": 87,
+    "assists=0": 109
+  },
+  "previouslyPresentAndAgree": {
+    "assists": 98,
+    "goals": 116
+  },
+  "gates": {
+    "ARG-A|goals": {
+      "pass": true,
+      "comparedExactExposure": 262,
+      "conflicts": [],
+      "excludedExposureDifferences": 0,
+      "metric": "expected_goals",
+      "subtitle": "Goals"
+    },
+    "ARG-A|assists": {
+      "pass": true,
+      "comparedExactExposure": 210,
+      "conflicts": [],
+      "excludedExposureDifferences": 0,
+      "metric": "expected_assists",
+      "subtitle": "Assists"
+    },
+    "ARG-C|goals": {
+      "pass": true,
+      "comparedExactExposure": 272,
+      "conflicts": [],
+      "excludedExposureDifferences": 0,
+      "metric": "expected_goals",
+      "subtitle": "Goals"
+    },
+    "ARG-C|assists": {
+      "pass": true,
+      "comparedExactExposure": 255,
+      "conflicts": [],
+      "excludedExposureDifferences": 0,
+      "metric": "expected_assists",
+      "subtitle": "Assists"
+    },
+    "BOL1|goals": {
+      "pass": false,
+      "reason": "missing/unconfirmed metric definition or hash"
+    },
+    "BOL1|assists": {
+      "pass": false,
+      "reason": "missing/unconfirmed metric definition or hash"
+    },
+    "CLPD|goals": {
+      "pass": false,
+      "reason": "missing/unconfirmed metric definition or hash"
+    },
+    "CLPD|assists": {
+      "pass": false,
+      "reason": "missing/unconfirmed metric definition or hash"
+    },
+    "COL1-A|goals": {
+      "pass": true,
+      "comparedExactExposure": 202,
+      "conflicts": [],
+      "excludedExposureDifferences": 0,
+      "metric": "expected_goals",
+      "subtitle": "Goals"
+    },
+    "COL1-A|assists": {
+      "pass": true,
+      "comparedExactExposure": 191,
+      "conflicts": [],
+      "excludedExposureDifferences": 0,
+      "metric": "expected_assists",
+      "subtitle": "Assists"
+    },
+    "COL1-C|goals": {
+      "pass": true,
+      "comparedExactExposure": 215,
+      "conflicts": [],
+      "excludedExposureDifferences": 0,
+      "metric": "expected_goals",
+      "subtitle": "Goals"
+    },
+    "COL1-C|assists": {
+      "pass": true,
+      "comparedExactExposure": 201,
+      "conflicts": [],
+      "excludedExposureDifferences": 0,
+      "metric": "expected_assists",
+      "subtitle": "Assists"
+    },
+    "ECU1|goals": {
+      "pass": false,
+      "reason": "missing/unconfirmed metric definition or hash"
+    },
+    "ECU1|assists": {
+      "pass": false,
+      "reason": "missing/unconfirmed metric definition or hash"
+    },
+    "MEX1-A|goals": {
+      "pass": true,
+      "comparedExactExposure": 176,
+      "conflicts": [],
+      "excludedExposureDifferences": 0,
+      "metric": "expected_goals",
+      "subtitle": "Goals"
+    },
+    "MEX1-A|assists": {
+      "pass": true,
+      "comparedExactExposure": 169,
+      "conflicts": [],
+      "excludedExposureDifferences": 0,
+      "metric": "expected_assists",
+      "subtitle": "Assists"
+    },
+    "MEX1-C|goals": {
+      "pass": true,
+      "comparedExactExposure": 179,
+      "conflicts": [],
+      "excludedExposureDifferences": 0,
+      "metric": "expected_goals",
+      "subtitle": "Goals"
+    },
+    "MEX1-C|assists": {
+      "pass": true,
+      "comparedExactExposure": 169,
+      "conflicts": [],
+      "excludedExposureDifferences": 0,
+      "metric": "expected_assists",
+      "subtitle": "Assists"
+    },
+    "PER1|goals": {
+      "pass": false,
+      "reason": "missing/unconfirmed metric definition or hash"
+    },
+    "PER1|assists": {
+      "pass": false,
+      "reason": "missing/unconfirmed metric definition or hash"
+    }
+  },
+  "overlaps": 2501,
+  "conflicts": 0,
+  "skips": {
+    "individual missing from list": 4,
+    "league/metric gate not passed": 98
+  },
+  "before": {
+    "goals": 151,
+    "assists": 134
+  },
+  "after": {
+    "goals": 238,
+    "assists": 243
+  },
+  "juanVillalba": {
+    "id": "1005800",
+    "league": "ARG",
+    "clubId": "11831",
+    "fotmobPhase": "ARG-C",
+    "fotmobId": "1727696",
+    "fotmobTeamId": "89396",
+    "providerSeason": "2026 - Clausura",
+    "games": 11,
+    "minutes": 617,
+    "goals": 0,
+    "evidence": {
+      "goals": {
+        "snapshotKey": "ARG-C|expected_goals",
+        "field": "SubStatValue",
+        "observedCount": 0,
+        "expectedMetricValueNotUsed": 0.2
+      }
+    }
+  },
+  "patchSha256": "b60b6b3d5812a80784438ea7eb90d8577c50d84ec543505f00f5d802bef18851"
+}
