@@ -2,7 +2,7 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V117)
+## Versão do código neste repositório (V117)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
@@ -15,6 +15,39 @@ Aplicação de triagem, não ferramenta de negociação nem recomendação defin
 V117 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.798 atletas vinculados de 2.882 atletas únicos na coorte técnica (62,4%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.427 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
 
 Para executar a cópia do site, sirva o diretório `dist` por HTTP (por exemplo, `python -m http.server 8080 --directory dist`). A integração usa `dist/fotmob-ranking-v108.mjs` e `dist/fotmob-ranking-index-v115.json`; o código está separado dos conjuntos acadêmicos privados. Confira [QA responsivo](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/qa-responsive-v108.html) e [registro V108](docs/QA-V108.md), [universo V115](docs/full-universe-v115.json) e [auditoria de sensibilidade](docs/SENSIBILIDADE-V110.md).
+
+
+## Fluxo real da aplicação (V119)
+
+Capturas obtidas em 27/12/2026 da aplicação publicada, não protótipos. O site em execução está na V119, com restrições de identidade histórica; a cópia executável neste repositório ainda está na V117 enquanto ocorre a revisão do versionamento da V119. Esta atualização é apenas documental.
+
+### Prancheta e recomendações por clube
+
+![Prancheta e recomendações por clube](docs/screenshots/v119/07-sport-contexto-2026.jpg)
+
+### Explicação da nota contextual
+
+![Explicação da nota contextual](docs/screenshots/v119/08-score-explicado.jpg)
+
+### Comparação com titular
+
+![Comparação com titular](docs/screenshots/v119/09-comparacao-titular.jpg)
+
+### Lista de jogadores
+
+![Lista de jogadores](docs/screenshots/v119/10-jogadores-2026.jpg)
+
+### Ficha de desempenho resumido
+
+![Ficha de desempenho resumido](docs/screenshots/v119/11-ficha-vinicius.jpg)
+
+### Estatísticas avançadas no mesmo card
+
+![Estatísticas avançadas no mesmo card](docs/screenshots/v119/12-avancadas-vinicius.jpg)
+
+### Elenco oficial atual
+
+![Elenco oficial atual](docs/screenshots/v119/13-clubes-sport-2026.jpg)
 
 ## Histórico 2020–2025 (V116)
 
