@@ -92,8 +92,9 @@ ECU1,2025,archive_1,ESPN+TM,Fonte preservada; Elencos históricos de 16 clubes; 
 ECU1,2025,primary,ESPN,"ESPN · 310/312 partidas verificadas no ano civil; minutos observados, sem extrapolação",False,666,514,648,648,640,648,134,88,514,498,514,0,88,0,0,17.1,100.0
 ECU1,2025,secondary,API,recorte do provedor,False,516,516,516,516,420,0,169,0,516,420,0,169,0,0,0,0.0,100.0
 ECU1,2026,primary,ESPN,Recorte de fases ESPN,False,567,447,437,503,566,503,503,312,437,446,447,447,294,437,289,65.8,97.8
-MEX1,2020,primary,API,recorte do provedor,False,619,619,619,619,533,0,0,0,619,533,0,0,0,0,0,0.0,100.0
-MEX1,2020,secondary,ESPN+TM,Elencos históricos de 19 clubes; dados de fase observados e avaliação do ano; sem total anual comparável,False,366,269,0,333,366,333,333,235,0,269,269,269,198,0,0,73.6,0.0
+MEX1,2020,archive_1,ESPN+TM,Fonte preservada; Elencos históricos de 19 clubes; dados de fase observados e avaliação do ano; sem total anual comparável,False,366,269,0,333,366,333,333,235,0,269,269,269,198,0,0,73.6,0.0
+MEX1,2020,primary,ESPN,"ESPN · 250/261 partidas verificadas no ano civil; minutos observados, sem extrapolação",False,737,619,644,644,621,644,644,461,619,578,619,619,431,611,427,69.6,100.0
+MEX1,2020,secondary,API,recorte do provedor,False,619,619,619,619,533,0,0,0,619,533,0,0,0,0,0,0.0,100.0
 MEX1,2021,archive_1,ESPN+TM,Fonte preservada; Elencos históricos de 18 clubes; dados de fase observados e avaliação do ano; sem total anual comparável,False,577,410,0,555,572,555,555,382,0,405,410,410,297,0,0,72.4,0.0
 MEX1,2021,primary,API,recorte do provedor,False,622,622,622,622,514,0,0,0,622,514,0,0,0,0,0,0.0,100.0
 MEX1,2021,secondary,ESPN,"ESPN · 328/341 partidas verificadas no ano civil; minutos observados, sem extrapolação",False,727,619,643,643,660,643,643,464,619,593,619,619,443,613,440,71.6,100.0

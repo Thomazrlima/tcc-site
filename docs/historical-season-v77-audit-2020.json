@@ -1,0 +1,121 @@
+{
+  "summary": [
+    {
+      "schedules_read": 19,
+      "schedules_valid": 19,
+      "fixturesExpected": 261,
+      "fixturesRead": 261,
+      "audit": {
+        "valid": 250,
+        "goals_reconciled": 250,
+        "assists_complete": 250,
+        "substitution order/roster conflict": 9,
+        "appearances disagree": 1,
+        "invalid starting eleven": 1
+      },
+      "clubs": [
+        {
+          "teamId": "222",
+          "expected": 27,
+          "valid": 26
+        },
+        {
+          "teamId": "10125",
+          "expected": 27,
+          "valid": 26
+        },
+        {
+          "teamId": "234",
+          "expected": 30,
+          "valid": 28
+        },
+        {
+          "teamId": "223",
+          "expected": 28,
+          "valid": 26
+        },
+        {
+          "teamId": "229",
+          "expected": 28,
+          "valid": 26
+        },
+        {
+          "teamId": "225",
+          "expected": 28,
+          "valid": 26
+        },
+        {
+          "teamId": "219",
+          "expected": 32,
+          "valid": 30
+        },
+        {
+          "teamId": "17851",
+          "expected": 27,
+          "valid": 26
+        },
+        {
+          "teamId": "218",
+          "expected": 31,
+          "valid": 30
+        },
+        {
+          "teamId": "20702",
+          "expected": 17,
+          "valid": 17
+        },
+        {
+          "teamId": "220",
+          "expected": 28,
+          "valid": 28
+        },
+        {
+          "teamId": "233",
+          "expected": 33,
+          "valid": 31
+        },
+        {
+          "teamId": "231",
+          "expected": 30,
+          "valid": 28
+        },
+        {
+          "teamId": "228",
+          "expected": 33,
+          "valid": 31
+        },
+        {
+          "teamId": "15720",
+          "expected": 27,
+          "valid": 27
+        },
+        {
+          "teamId": "232",
+          "expected": 30,
+          "valid": 30
+        },
+        {
+          "teamId": "227",
+          "expected": 29,
+          "valid": 28
+        },
+        {
+          "teamId": "216",
+          "expected": 27,
+          "valid": 26
+        },
+        {
+          "teamId": "221",
+          "expected": 10,
+          "valid": 10
+        }
+      ],
+      "year": 2020,
+      "league": "MEX1",
+      "schedules_expected": 19,
+      "scheduleCensusComplete": true,
+      "validPct": 95.79
+    }
+  ],
+  "method": "Calendar year, verified ESPN season schedule and match-level substitutes/discipline; minutes clipped to regulation. Goals validated against scoreboard, assists retained only where observed. Never extrapolate missing events or equate partial scope with full season."
+}
