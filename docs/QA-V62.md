@@ -1,0 +1,8 @@
+# V62 — Recortes ESPN coerentes e correção da comparação temporal
+
+- Dos 162 vínculos CBF/ESPN com escopo divergente e atleta em clube único, 156 observações ESPN foram confirmadas pelo Core regular e o elenco ESPN com jogos/gols/assistências consistentes e minutos válidos; 138 Série B e 18 Série A. Nenhuma estatística foi transplantada ao denominador CBF.
+- Cobertura de assistências visualizáveis em 2026 (mesmo recorte do conjunto de jogos/minutos/gols): Série A 462/750 (61,6%), Série B 341/774 (44,1%), **não** todas no escopo primário CBF (444 e 203). Em cartões, lista e comparação, usa-se o recorte ESPN coerente quando faltam as assistências na linha CBF; ficha conserva ambos. O score permanece calculado no recorte principal, não é recalibrado por esse ajuste visual.
+- Comparação: microestatísticas de 2025 não aparecem mais em 2026. Só taxas com numerador/denominador do mesmo recorte ESPN; ausência permanece sem valor.
+- Estilo de clubes: 118 perfis consultados. Chile 16/16 com 30 partidas; incorporado. Argentina Core tinha dados incompletos; Peru/México retornaram agregados duplicados entre fases; Colômbia/Equador incluíam partidas fora do recorte solicitado. Rejeitados, fallback por partidas prevista. Não usar os agregados duplicados.
+- Censo ESPN 2020–2025: 1.132 clubes-ano esperados, 926 consultados no checkpoint, 910 elencos não vazios; 5 conflitos de data de nascimento por ID foram isolados na auditoria. Estas são observações de elenco, não dados anuais validados; esportivas ainda exigem validação do recorte/denominador. Não substituir a base derivada histórica só por haver elenco.
+- 16 testes de regressão passaram.

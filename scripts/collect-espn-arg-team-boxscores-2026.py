@@ -17,10 +17,10 @@ def schedule(tid):
  u=f'https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/teams/{tid}/schedule?season=2026';r={'teamId':tid,'source':u}
  try:
   d=get(u);assert d.get('season',{}).get('year')==2026
-  r['events']=[{'id':str(a['id']),'date':a['date'],'phase':a['seasonType']['id'],'teams':[{'id':str(x['id']),'score':x.get('score')}for x in a['competitions'][0]['competitors']]}for a in d['events']if a.get('seasonType',{}).get('id')in ['1','6'] and a.get('status',{}).get('type',{}).get('completed')]
+  r['events']=[{'id':str(a['id']),'date':a['date'],'phase':a['seasonType']['id'],'teams':[{'id':str(x['id']),'score':x.get('score')}for x in a['competitions'][0]['competitors']]}for a in d['events']if a.get('seasonType',{}).get('id')in ['1','6'] and (a.get('status') or a['competitions'][0].get('status',{})).get('type',{}).get('completed')]
  except Exception as e:r['error']=str(e)
  return r
-got={r['teamId']:r for r in data(idx)if 'events'in r}
+got={r['teamId']:r for r in data(idx)if r.get('events')}
 with idx.open('a')as f,cf.ThreadPoolExecutor(max_workers=4)as e:
  for r in e.map(schedule,[t for t in clubs if t not in got]):
   f.write(json.dumps(r,separators=(',',':'))+'\n');f.flush()
