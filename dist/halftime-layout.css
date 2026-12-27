@@ -473,3 +473,18 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
 .competition-availability{margin-top:10px;border-top:1px solid #434b57;padding-top:10px;color:#c8d1da}.competition-availability summary{font-size:14px;cursor:pointer;font-weight:650;padding:6px 0}.competition-observation{display:flex;gap:10px;align-items:center;padding:10px;color:#d8e0e8;background:#242b34;border:1px solid #46505b;border-radius:8px;text-decoration:none;margin:6px 0}.competition-observation span:nth-child(2){min-width:0;flex:1}.competition-observation b,.competition-observation small{display:block}.competition-observation small{font-size:11px;color:#9eacba}.competition-code{display:grid;place-items:center;flex:0 0 42px;height:34px;border-radius:5px;background:#303e47;color:#c5d7e1;font-size:11px;font-weight:700}.competition-observation .ico{width:18px;height:18px;flex-shrink:0}
 #otherLeagueOptions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.competition-observation{margin:0;padding:8px}.competition-observation b{font-size:12px;line-height:1.3}.competition-observation small{font-size:10px;line-height:1.35}.competition-code{flex-basis:31px;height:29px;font-size:9px}@media(max-width:400px){#otherLeagueOptions{grid-template-columns:1fr}.competition-observation{padding:7px}}
 .competition-league-logo{width:34px;height:34px;object-fit:contain;background:#f7f7f4;border-radius:6px;padding:3px;flex-shrink:0}.current-recorte{font-size:11px;color:#9cabb7;margin-left:4px;margin-top:4px}
+
+/* V52 club names: logos remain alongside a single-line commercial label,
+   full registered title remains accessible (title). */
+.club-label{display:inline-block;min-width:0;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:middle}
+.club-line{display:flex!important;align-items:center;flex-wrap:nowrap!important;min-width:0;max-width:100%;gap:5px}
+.club-line .crest{flex:0 0 auto}
+.club-line .club-label{flex:1 1 auto}
+.club-option{min-width:0;overflow:hidden}
+.club-option .club-label{width:100%;text-align:center}
+.candidate-person{min-width:0}
+.candidate-person .club-line{flex-wrap:nowrap!important}
+#marketResults td .club-label{max-width:100%;vertical-align:middle}
+@media(max-width:600px){.candidate-person .club-line .crest{width:16px;height:16px}.candidate-person .club-line{gap:4px}.candidate-person .club-line .club-label{min-width:0;font-size:12px}}
+#boardClubLabel,#clubLibraryLabel{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;min-width:0;max-width:100%}
+.club-head>div,.club-pick>span,.club-selector>span{min-width:0;max-width:100%}
