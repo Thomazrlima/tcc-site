@@ -1,6 +1,12 @@
 # Halftime — scouting e análise de mercado
 
-**[Acessar a aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site)** · versão de produção 75 (protocolo V76).
+**[Acessar a aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site)** · versão de produção 81 (protocolo V84).
+### Atualização V84 / pesquisa V85–V86
+
+- [Cobertura das 12 ligas por ano](docs/RESULTADOS_V82.md), [matriz de auditoria](docs/data-coverage-matrix-v77.csv) e [consulta histórica](docs/RESULTADOS_V83.md): 41 testes aprovados; preços do ano selecionado; pesquisa por jogador em 2020–2024 sem score fictício.
+- [Testes de encaixe em 82 clubes e de projeção monetária](docs/RESULTADOS_V85.md); [proposta de maior influência do contexto](docs/RESULTADOS_V86.md). Não se promoveu um novo peso empírico nem estimativa de preço porque os testes não sustentam a alegação de superioridade.
+- Dados de produção e fontes de pesquisa permanecem separados; os artefatos acadêmicos ficam no repositório [tcc](https://github.com/Thomazrlima/tcc). A aplicação pública contém dados derivados autorizados, não as bases brutas privadas.
+
 
 Dados de 12 ligas latino-americanas, 2020–2026, com cobertura variável. A consulta por temporada, a prancheta de clubes, a comparação de atletas e a triagem por orçamento utilizam evidência datada. O checkpoint V73 de pesquisa está registrado em [metodologia e resultados](docs/VALIDACAO_HALFTIME_V73.md), [matriz de cobertura](docs/data-coverage-matrix-v73.csv) e [resultados agregados](docs/validation-summary-v73.json). A nova estimativa monetária e o índice tático definitivo **não foram promovidos** à produção. A versão 73 acrescenta 690 observações técnicas ESPN verificadas e uma opção de encaixe explicitamente experimental: [resultados V74](docs/RESULTADOS_TACTICAL_V74.md). Os preços observados não equivalem a taxas de transferência.
 
