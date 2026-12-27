@@ -134,3 +134,11 @@ A consulta passa a sugerir 600 minutos por padrão, com 79 novos recortes verifi
 ### V127 — nota direta
 
 A versão ativa mantém a lógica e o limiar de V126 sem selo separado no cartão. A amostra de 600–899 continua anotada no dado e descrita no botão de ajuda (?), sem uma segunda nota. A V126 ficou salva sem publicação; V127 é a versão com a interface solicitada.
+
+### V128 — integração estrutural de IDs e expansão financeira
+
+- 2.147 chaves esportivas verificadas (+266 em relação a V127; 345 da faixa nova desde V125).
+- 246 atletas incorporados ao pool pelo cruzamento de fontes, 211 com avaliação observada de 2026. Mais 20 notas recuperadas para atletas existentes.
+- Os registros FotMob são por fase e clube; as fases alternativas não são somadas. ID de cada fonte preservado, nascimento e clube corroborados antes de vincular. 349 chaves de métricas técnicas adicionais, 5.471 campos da própria fonte.
+- 2.628 projeções exibíveis para 3.282 avaliações datadas, 80,07% dos recortes com valor; 837 novas e 1.791 anteriores intactas. Modelo financeiro complementar Huber com preço, idade, recência e efeito de liga parcialmente agrupado; não determina o score esportivo. Bolívia e Série D continuam sem evidência suficiente; C residual. Valores anteriores seguem visíveis como referência, mas não são convertidos em projeção automaticamente.
+- [Auditoria e testes](docs/v128/) e [metodologia no site](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/metodologia-v120.html). A cobertura não é um censo universal da liga, e a validação temporal é retrospectiva.
