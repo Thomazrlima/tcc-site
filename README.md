@@ -1,10 +1,12 @@
 # Halftime — scouting e análise de mercado
 
-**[Acessar a aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site)** · versão de produção 74 (protocolo V75).
+**[Acessar a aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site)** · versão de produção 75 (protocolo V76).
 
 Dados de 12 ligas latino-americanas, 2020–2026, com cobertura variável. A consulta por temporada, a prancheta de clubes, a comparação de atletas e a triagem por orçamento utilizam evidência datada. O checkpoint V73 de pesquisa está registrado em [metodologia e resultados](docs/VALIDACAO_HALFTIME_V73.md), [matriz de cobertura](docs/data-coverage-matrix-v73.csv) e [resultados agregados](docs/validation-summary-v73.json). A nova estimativa monetária e o índice tático definitivo **não foram promovidos** à produção. A versão 73 acrescenta 690 observações técnicas ESPN verificadas e uma opção de encaixe explicitamente experimental: [resultados V74](docs/RESULTADOS_TACTICAL_V74.md). Os preços observados não equivalem a taxas de transferência.
 
 A versão 74 acrescenta triagem comparável de Argentina, Chile e Peru, 335 perfis de desempenho conciliados e dados biográficos ESPN para 3.465 atletas. Veja [a metodologia e comparação Sport × Flamengo × Boca](docs/RESULTADOS_V75.md), [auditoria de biografia](docs/espn-biometry-v75-audit.json) e [resultados agregados](docs/tactical-summary-v75.json). Os demais campeonatos permanecem consultáveis sem peso arbitrário. 27 testes automatizados passaram; a opção tática continua experimental.
+
+A produção 75 oferece **Encaixe × mercado**, a fronteira entre evidência esportiva e preço de mercado datado, sem estimativa inventada. [Validação da força continental e crescimento de valor](docs/VALIDACAO_CONTINENTAL_V76.md) registra os resultados positivos e negativos e os limites de cada indicador. 28 testes automatizados e teste desktop da fronteira passaram.
 
 ## Reprodução das versões anteriores
 

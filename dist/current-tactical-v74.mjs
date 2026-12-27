@@ -2,6 +2,7 @@
 // Cohorts, denominator and source requirements declared in docs/TACTICAL_V74.md.
 import {currentMicro,coherentDisplayRecord} from './current-observations.mjs';
 import {calibrationIndex} from './league-calibration.mjs';
+import {priceFitFrontier} from './value-frontier.mjs';
 const fin=Number.isFinite;
 const clamp=x=>Math.max(0,Math.min(1,x));
 const percentile=(a,x)=>100*(a.filter(v=>v<x).length+.5*a.filter(v=>v===x).length)/a.length;
@@ -83,4 +84,9 @@ export function tacticalFit(r,team,index,perturb=1,incumbent=null){
 export function rankTacticalCandidates(candidates,team,index,incumbent=null){
  const benchmark=incumbent?tacticalFit(incumbent,team,index,1,incumbent):null;
  return candidates.map(r=>({...r,tacticalRequested:true,tacticalFit:tacticalFit(r,team,index,1,incumbent),tacticalBenchmark:benchmark?.sufficient?{id:incumbent.id,name:incumbent.name,roleEvidence:incumbent.roleEvidence,lower:benchmark.lower,upper:benchmark.upper}:null})).sort((a,b)=>Number(!!b.tacticalFit?.sufficient)-Number(!!a.tacticalFit?.sufficient)||((b.tacticalFit?.sufficient?b.tacticalFit.lower:-1)-(a.tacticalFit?.sufficient?a.tacticalFit.lower:-1))||b.minutes-a.minutes||String(a.id).localeCompare(String(b.id)));
+}
+
+// Decision frontier uses only the observed market valuation and sufficient tactical evidence.
+export function currentTacticalFrontier(rows){
+ return priceFitFrontier(rows.map(r=>{const m=r.latestBudget||r.marketReference,valid=Number.isFinite(m?.value)&&m.value>0&&String(m.date).startsWith('2026');return {...r,latestBudget:valid?m:null,clubFit:r.tacticalFit?.sufficient&&valid?r.tacticalFit:null};}));
 }

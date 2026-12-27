@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';
-import {tacticalWeights,tacticalFit,buildTacticalIndex,roleGroup,rankTacticalCandidates} from '../dist/current-tactical-v74.mjs';
+import {tacticalWeights,tacticalFit,buildTacticalIndex,roleGroup,rankTacticalCandidates,currentTacticalFrontier} from '../dist/current-tactical-v74.mjs';
 import {currentMicro} from '../dist/current-observations.mjs';
 const team=(shot=20,pos=30)=>({clubId:'clubA',season:2026,metrics:Object.fromEntries(Object.entries({possession:pos,shots:shot,finishing:40,shotsAgainst:60,passAccuracy:50}).map(([k,v])=>[k,{percentile:v}]))});
 test('positions use distinct axes; continuous weights sum to one and follow evidence',()=>{
@@ -39,3 +39,5 @@ test('rank and displayed evidence use the same conservative score; insufficient 
  const ix=new Map([['BRA2|a',rich(75)],['BRA2|b',rich(65)]]);const rs=rankTacticalCandidates([c,b,a],team(),ix);
  assert.deepEqual(rs.map(r=>r.id),['a','b','c']);assert(rs[0].tacticalFit.sufficient);assert.equal(rs[2].tacticalFit,null);assert(rs.every(r=>r.tacticalRequested));
 });
+
+test('price frontier uses observed dated price; no invalid score or model estimate can dominate',()=>{const row=(id,value,lower,sufficient=true)=>({id,latestBudget:{value,date:'2026-06-01'},value:99999999-rand(id),estimate:1,tacticalFit:{lower,sufficient}});function rand(s){return s.charCodeAt(0)}const a=row('a',100,60),b=row('b',200,80),c=row('c',300,70),d=row('d',50,100,false);const f=currentTacticalFrontier([a,b,c,d]);assert.deepEqual(f.filter(r=>r.frontier).map(r=>r.id),['b','a']);assert(!f.find(r=>r.id==='d').frontier);});
