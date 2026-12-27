@@ -32,7 +32,7 @@ for r in roster:
  macro={'G':'G','GK':'G','D':'D','M':'M','F':'F'}.get(r['macro'])
  photo=photos.get(m.get('tmId'));role,roleSource=roles.get(m.get('tmId'),(None,None));rm='G' if role=='Goalkeeper' else 'D' if role and 'Back' in role else 'F' if role in ['Centre-Forward','Second Striker','Left Winger','Right Winger'] else 'M' if role else None
  if macro and rm and macro!=rm:role=roleSource=None
- rows[lg].append(['espn:'+r['id'],r['name'],r['club'],mm['minutes'] if mm else None,r['games'],mm.get('starts') if mm else None,r['goals'],r['assists'],macro,None,None,None,photo,v['value'] if v else None,v['date'] if v else None,role,m.get('tmId'),roleSource])
+ rows[lg].append(['espn:'+r['id'],r['name'],r['club'],mm['minutes'] if mm else None,r['games'],mm.get('starts') if mm else None,r['goals'],r['assists'],macro,None,None,None,photo,v['value'] if v else None,v['date'] if v else None,role,m.get('tmId'),roleSource,r.get('dob')])
 idx=json.loads((OUT/'index.json').read_text());idx['leagues'].update({'ARG':'Argentina · Primera División','CLPD':'Chile · Primera División','PER1':'Peru · Liga 1'})
 report=[]
 for lg,rs in rows.items():

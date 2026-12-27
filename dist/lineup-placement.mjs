@@ -70,3 +70,10 @@ export function chooseSchemeForObserved(observed,mode,current){
  const options=Object.keys(formations);
  return options.map(f=>({f,n:placeObservedXI(observed.players,f,{mode}).pairs.length,backMatch:parseInt(f,10)===back?1:0})).sort((a,b)=>b.n-a.n||b.backMatch-a.backMatch)[0]?.f||current;
 }
+
+/** Choose the best fully compatible scheme for roster simulation; never override
+ * an explicitly selected formation or fabricate missing role evidence. */
+export function chooseRosterFormation(players,current){
+ const options=Object.keys(formations);
+ return options.map(f=>{const pairs=placeRoster(players,f);return {f,n:pairs.length,exact:pairs.filter(x=>x.slot.role===x.player.position).length,minutes:pairs.reduce((a,x)=>a+(x.player.minutes||0),0),same:f===current?1:0}}).sort((a,b)=>b.n-a.n||b.exact-a.exact||b.minutes-a.minutes||b.same-a.same)[0]?.f||current;
+}
