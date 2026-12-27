@@ -110,3 +110,7 @@ Sistema de cores de alto contraste, prancheta e seleção com melhor hierarquia;
 ### Halftime — identidade visual oficial
 
 A proposta 04 foi aprovada pelo autor em 26/12/2026. A assinatura vetorial, o símbolo, favicon SVG/PNG e fontes licenciadas estão em `dist/assets/brand/`. Consulte o [manual de marca](docs/brand/README.md) e o [PDF](docs/brand/Halftime-Manual-de-Marca.pdf). A mudança é de identidade visual e não altera a base de dados ou cálculo dos indicadores; os arquivos do TCC permanecem no repositório privado.
+
+### V50 — dados esportivos de 2026
+
+[Auditoria e testes](docs/QA-V50.md). Ano de desempenho e de avaliação alinhados; três casos conferidos, dois anos revisitados na interface. A cobertura de preço e o teste de personalização ainda não atendem aos critérios de promoção. A base completa e os resultados estão versionados no repositório acadêmico privado.

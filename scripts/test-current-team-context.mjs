@@ -1,0 +1,17 @@
+import fs from 'node:fs';import {rank} from '../dist/rank.mjs';import {marketRecord,filterByMarketYear} from '../dist/market-period.mjs';import {selectTeamStyle,clubWeights,playerClubFit,sortClubFit,distinctClubCandidates} from '../dist/club-fit.mjs';import {calibrationIndex,adjustedOrder} from '../dist/league-calibration.mjs';
+const get=n=>JSON.parse(fs.readFileSync(new URL('../dist/'+n+'.json',import.meta.url)));
+const players=get('data').players,old=get('team-style').profiles,latest=get('espn-team-style-2026').profiles,styles={...old,...latest},stats=get('player-style').records,index=get('current-market-index').players,cal=calibrationIndex(players,get('league-calibration').tcc);
+const ids=['8718','614','189'],names={'8718':'Sport','614':'Flamengo','189':'Boca Juniors'};
+function team(id){const t=selectTeamStyle(styles,id,2026);return t||({...selectTeamStyle(styles,id,2025),fallback:true});}
+const q={budget:Infinity,minAge:18,maxAge:29,minutes:900,fresh:180,leagues:['BRA1','BRA2','ARG','CLPD','PER1'],weights:[55,35,10],dedupe:false,search:'',historical:false};
+const roles=['Centre-Forward','Left Winger','Central Midfield','Defensive Midfield','Centre-Back'];
+const result=[],overlap=(a,b)=>{const x=new Set(a.map(r=>r.id)),y=new Set(b.map(r=>r.id));return [...x].filter(v=>y.has(v)).length/new Set([...x,...y]).size};
+for(const role of roles){
+ // identical candidate pool, no exclusions: isolates effect of club context.
+ const pool=filterByMarketYear(rank(players,{...q,role}),2026,3000000,index),general=distinctClubCandidates(adjustedOrder(pool,cal,q.weights)).slice(0,10);
+ const byClub={};
+ for(const id of ids){const t=team(id);if(!t?.metrics)continue;const w=clubWeights(t,role);const fit=distinctClubCandidates(pool.map(r=>({...r,clubFit:playerClubFit(r,t,stats[r.league+'|'+r.id],role,cal.get(r.league+'|'+r.id)??null)})).sort(sortClubFit));const top=fit.slice(0,10);byClub[id]={name:names[id],season:t.season,fallback:!!t.fallback,source:t.source||'Base histórica',matches:t.matches,weights:w,top:top.map(r=>({id:r.id,name:r.name,lower:r.clubFit?.lower??null,sufficient:!!r.clubFit?.sufficient})),sufficient:fit.filter(r=>r.clubFit?.sufficient).length,overlapGeneral:overlap(top,general),metrics:Object.fromEntries(['possession','shots','shotsAgainst','finishing','passAccuracy','passes','recoveries','duelsWon','bigChances'].map(k=>[k,t.metrics[k]?.value??null]))};}
+ result.push({role,pool:pool.length,general:general.map(r=>({id:r.id,name:r.name})),byClub,overlapSportFlamengo:byClub['8718']&&byClub['614']?overlap(byClub['8718'].top,byClub['614'].top):null,overlapSportBoca:byClub['8718']&&byClub['189']?overlap(byClub['8718'].top,byClub['189'].top):null,overlapFlamengoBoca:byClub['614']&&byClub['189']?overlap(byClub['614'].top,byClub['189'].top):null})
+}
+fs.writeFileSync(new URL('../docs/test-current-team-context.json',import.meta.url),JSON.stringify({note:'Same candidate pool, price 2026, performance 2025, identical age/minutes/position and no exclusion of destination club. Only team context differs. Source 2026 when confirmed, Boca 2025 fallback explicitly dated. Rank uses existing exploratory club-fit rule; test measures differentiation, not superiority.',result},null,2)+'\n')
+for(const x of result){console.log(x.role,'pool',x.pool,'Jaccard',x.overlapSportFlamengo,x.overlapSportBoca,x.overlapFlamengoBoca);for(const c of Object.values(x.byClub))console.log(c.name,'season',c.season,'sufficient',c.sufficient,'top3',c.top.slice(0,3).map(x=>x.name).join(', '), 'general',c.overlapGeneral)}

@@ -6,4 +6,5 @@ export const competitions=Object.freeze({
   PER1:{name:'Liga 1',short:'Liga 1',country:'Peru'}
 });
 export const competitionName=k=>competitions[k]?competitions[k].name+(k.startsWith('BRA')?'':' · '+competitions[k].country):String(k||'Liga não informada');
-export const competitionLogo=k=>competitions[k]?'./assets/leagues/'+k+'.webp':'';
+const extraLogoIds={BRA3:75,BRA4:76,MEX1:262,COL1:239,ECU1:242,BOL1:344,URU1:268};
+export const competitionLogo=k=>extraLogoIds[k]?'https://media.api-sports.io/football/leagues/'+extraLogoIds[k]+'.png':competitions[k]?'./assets/leagues/'+k+'.webp':'';
