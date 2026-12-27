@@ -93,3 +93,12 @@ A proposta 04 foi aprovada pelo autor em 26/12/2026. A assinatura vetorial, o s�
 ### V100 — força competitiva independente
 
 [Pesquisa por confrontos, promoção/rebaixamento e teste de transferência individual](docs/RESULTADOS_V100_FORCA_COMPETITIVA.md). 29.493 partidas verificadas; melhora da previsão de confrontos em 2025/26, mas sem ganho ao aplicar o índice único diretamente aos indicadores de jogador. A matriz de pesquisa fica [disponível no painel](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/calibracao-v100.html).
+
+
+### V101–V106 — novo laboratório de score e ficha multifuente
+
+[Aplicação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/) · [Pesquisa Opta e validação](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/calibracao-v106.html) · [Score contextual](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/score-contexto-v105.html) · [Estudo FotMob independente](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/fotmob-role-lab-v105.html).
+
+FotMob é a fonte técnica preferencial na ficha de 2026 quando o recorte está verificado; ESPN é alternativa e preserva o histórico e cobertura complementar; CBF é referência oficial brasileira; Transfermarkt é avaliação financeira datada. As estatísticas de cada fonte mantêm seus próprios denominadores. O estudo independente contém 2.600 registros jogador/clube/fase e 4.699 combinações de função, 175 clubes em 9 ligas. Os resultados são experimentais; a nota de produção ainda não foi substituída.
+
+![Cobertura do score FotMob](dist/assets/halftime-fotmob-score-v105.png)
