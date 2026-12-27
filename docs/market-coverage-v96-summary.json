@@ -1,0 +1,28 @@
+{
+  "method": "Source-specific persistent ID and corroborated identity; actual date and value only; aliases separate from canonical TM data; no model-target mutation",
+  "coverage": {
+    "URU1-2026-auf-observado.json": {
+      "before": {
+        "active": 680,
+        "any": 290,
+        "recent": 288,
+        "sameYear": 285,
+        "min900": 264,
+        "min900Recent": 157
+      },
+      "after": {
+        "active": 680,
+        "any": 336,
+        "recent": 334,
+        "sameYear": 326,
+        "min900": 264,
+        "min900Recent": 182
+      }
+    }
+  },
+  "accepted": 46,
+  "rejected": 0,
+  "canonicalIdsWithHistory": 7246,
+  "aliasCount": 110,
+  "rostersChanged": 0
+}

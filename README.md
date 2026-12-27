@@ -76,3 +76,10 @@ A proposta 04 foi aprovada pelo autor em 26/12/2026. A assinatura vetorial, o s�
 | ![Campo tático](docs/prints/v88-campo-sport.jpg) | ![Comparação com titular](docs/prints/v88-comparacao-titular.jpg) | ![Consulta por competição](docs/prints/v88-cobertura-colombia.jpg) |
 
 [Relatório de QA V87–88](docs/RESULTADOS_V87.md). Capturas do site público, 2026 e recorte colombiano de 2024; não são mockups. Mobile não validado em viewport real nesta rodada.
+
+
+### V96 — avaliações do Uruguai e cartão financeiro
+
+46 avaliações recuperadas com identidade corroborada (334/680 atletas ativos com avaliação em 2025–26). O cartão mantém as estatísticas e exibe dois valores em um único bloco; data, variação e intervalo ficam na ajuda. 49 testes automatizados passaram; o caso Junior Marabel foi conferido em produção desktop. A meta de 95% para todos os atletas ativos da Série A permanece aberta.
+
+[Relatório V96](docs/RESULTADOS_MERCADO_V96.md).

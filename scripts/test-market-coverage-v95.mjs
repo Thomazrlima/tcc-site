@@ -11,7 +11,7 @@ test('canonical alias links give CBF price without changing identity or pretendi
  const tadeu=rows.find(r=>r.sourceIds?.includes('cbf:308316'));assert(tadeu);assert.equal(marketRecord(tadeu,2026,raw,history).value,900000);
 });
 test('all financial views use positive actual dates; 2025–26 coverage reconciles',()=>{
- for(const [file,n,p] of [['BRA1-2026',773,690],['BRA2-2026',797,526],['URU1-2026-auf-observado',680,288],['COL1-2026-espn-observado',462,307],['ECU1-2026-espn-observado',447,297]]){
+ for(const [file,n,p] of [['BRA1-2026',773,690],['BRA2-2026',797,526],['URU1-2026-auf-observado',680,334],['COL1-2026-espn-observado',462,307],['ECU1-2026-espn-observado',447,297]]){
   const a=load('latam-data/'+file).filter(r=>r[4]>0);assert.equal(a.length,n);assert.equal(a.filter(r=>r[13]>0&&r[14]>='2025-01-01'&&r[14]<='2026-12-27').length,p);
  }
 });

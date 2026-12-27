@@ -515,3 +515,29 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
 #players .market-mode-line{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;align-items:start}
 #players .market-budget-label{width:100%;max-width:100%}
 @media(min-width:761px){#players .market-budget-label{max-width:260px}}
+
+/* V96: bloco financeiro compacto, ajuda em fluxo normal (inclusive 320px). */
+.integrated-candidate .candidate-money{display:grid;grid-template-columns:minmax(0,1fr) 32px;column-gap:6px;row-gap:0;border:1px solid #39434f;border-radius:8px;background:#242932;padding:6px 9px;margin:0;min-width:0}
+.integrated-candidate .money-line{grid-column:1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:center;padding:6px 0;min-width:0}
+.integrated-candidate .money-line>span{font-size:11px;color:var(--muted);font-weight:650;line-height:1.25}
+.integrated-candidate .money-line>strong{font-size:clamp(14px,3.6vw,18px);font-family:var(--data-font);font-weight:800;white-space:nowrap;letter-spacing:-.035em}
+.integrated-candidate .money-line.projected{border-top:1px solid #39434f}
+.integrated-candidate .money-line.projected>strong{color:#b0c9d9}
+.integrated-candidate .money-help{display:contents}
+.integrated-candidate .money-help>summary{grid-column:2;grid-row:1;align-self:center;justify-self:end}
+.integrated-candidate .money-help>.ui-help-body{grid-column:1/-1;position:static;margin:5px 0 2px;box-shadow:none}
+.compact-forecast{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px}
+.compact-forecast>.ui-help{display:contents}
+.compact-forecast>.ui-help>.ui-help-body{grid-column:1/-1;position:static}
+.compact-forecast .forecast-top{gap:6px}
+@media(max-width:360px){.integrated-candidate .candidate-money{padding:5px 7px;column-gap:3px}.integrated-candidate .money-line>strong{font-size:14px}.integrated-candidate .money-line>span{font-size:10px}}
+.integrated-candidate .candidate-money{position:relative}
+.integrated-candidate .money-help{display:block;grid-column:1/-1;min-width:0}
+.integrated-candidate .money-help>summary{position:absolute;right:9px;top:7px}
+.integrated-candidate .money-help:not([open]){height:0}
+.integrated-candidate .money-help>.ui-help-body{width:100%;box-sizing:border-box}
+.compact-forecast{position:relative;padding-right:40px!important;display:block}
+.compact-forecast>.ui-help{display:block}
+.compact-forecast>.ui-help>summary{position:absolute;right:4px;top:3px}
+.compact-forecast>.ui-help>.ui-help-body{margin-top:8px;margin-right:-34px}
+:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .score-trigger>span:first-child>small,:is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-right .score-trigger>span:first-child>.score-help{display:inline!important;vertical-align:middle;margin-right:2px}
