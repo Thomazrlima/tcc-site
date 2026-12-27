@@ -503,3 +503,15 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff99
 :is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance.single-current .value-history-help{align-self:start;justify-self:end;position:static}
 :is(#boardResults,#marketResults .market-cards) .integrated-candidate .candidate-finance.single-current .value-history-help .ui-help-body{position:absolute;top:100%;right:0;left:0;z-index:30;max-width:100%;box-shadow:0 4px 20px #0006}
 @media(max-width:400px){.current-score-dialog .current-score-row{gap:8px;padding:9px 0}.current-score-dialog p{font-size:13px;line-height:1.4}.current-score-dialog .dialog-head h2{font-size:20px}}
+
+/* V55 — single budget component in the tactical board and market. */
+:is(#board .money-label,#players .market-budget-label){display:block;min-width:0}
+:is(#board .money-label,#players .market-budget-label)>span{display:block;font-size:10px;line-height:1.3;font-weight:750;letter-spacing:.075em;color:#a8b5c1}
+:is(#board .amount,#players .market-budget-label .amount){display:flex!important;align-items:center;gap:10px;min-height:44px;margin-top:4px;padding:0 12px;background:#242830!important;border:1px solid #414956!important;border-radius:8px;min-width:0;width:100%;box-sizing:border-box}
+:is(#board .amount,#players .market-budget-label .amount)>span{display:block;flex:0 0 auto;font-family:var(--data-font);font-size:20px;font-weight:750;color:var(--accent)}
+:is(#board .amount #boardBudget,#players .amount #marketBudgetInput){appearance:none!important;border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;border-radius:0!important;min-width:0!important;width:100%!important;padding:9px 0!important;font-family:var(--data-font);font-size:16px!important;line-height:1.3;font-weight:650!important;color:var(--ink)}
+:is(#board .amount,#players .market-budget-label .amount):focus-within{border-color:var(--accent)!important;box-shadow:0 0 0 1px var(--accent)!important}
+:is(#board .amount,#players .market-budget-label .amount):has(input[aria-invalid=true]){border-color:#ff714f!important}
+#players .market-mode-line{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;align-items:start}
+#players .market-budget-label{width:100%;max-width:100%}
+@media(min-width:761px){#players .market-budget-label{max-width:260px}}

@@ -14,7 +14,12 @@ def logos(item):
   with urllib.request.urlopen(urllib.request.Request(url,headers={'Accept':'application/json','User-Agent':'Halftime academic metadata'}),timeout=15) as f:d=json.load(f)
   return lg,{x['team']['id']:next((z.get('href') for z in x['team'].get('logos',[])if z.get('href','').startswith('https://')),None)for x in d['sports'][0]['leagues'][0]['teams']}
  except Exception:return lg,{}
-with cf.ThreadPoolExecutor(max_workers=3) as ex:logo=dict(ex.map(logos,codes.items()))
+previous=D/'current-club-catalog-2026.json';cached=json.loads(previous.read_text()).get('clubs',{}) if previous.exists() else {};logo=collections.defaultdict(dict)
+for c in cached.values():
+ if c.get('teamId') and c.get('logo'):logo[c['league']][c['teamId']]=c['logo']
+missing=[(lg,co) for lg,co in codes.items() if len(logo[lg])<len(teams[lg])]
+with cf.ThreadPoolExecutor(max_workers=3) as ex:
+ for lg,ls in ex.map(logos,missing):logo[lg].update(ls)
 clubs={};index={};cov=json.loads((D/'latam-data/index.json').read_text())['coverage']
 for lg,ts in teams.items():
  c=next(x for x in cov if x['league']==lg and x['year']==2026)
