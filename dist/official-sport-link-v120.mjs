@@ -1,0 +1,6 @@
+// Resolve official roster names only through the already-verified portrait/source ID mapping.
+// A name is used for the published roster label, never for an identity join.
+function ids(p){const out=new Set();for(const x of [p.id,p.originalId,p.canonicalTmId,p.profileTM]){const k=String(x||'');if(/^\d+$/.test(k)||/^cbf:\d+$/.test(k)||/^(?:af|espn|sofa):\d+$/.test(k))out.add(k)}for(const x of [p.sourceId,p.sourcePlayerId]){const k=String(x||'');if(/^cbf:\d+$/.test(k)||/^(?:af|espn|sofa):\d+$/.test(k))out.add(k);else if(p.source==='CBF'&&/^\d+$/.test(k))out.add('cbf:'+k)}return out;}
+export function officialSportLookup(rows){const map=new Map();for(const p of rows||[])for(const k of ids(p)){if(!map.has(k))map.set(k,new Set());map.get(k).add(p)}return map;}
+export function matchOfficialSport(p,lookup){const k=String(p?.id||'');if(!k)return null;const hits=lookup.get(k);if(hits?.size!==1)return null;return [...hits][0];}
+export function enrichOfficialSport(p,lookup){const observed=matchOfficialSport(p,lookup);if(!observed)return {...p,officialObservation:false};return {...p,...observed,name:p.name,photo:p.photo||observed.photo,expectedReturn:p.expectedReturn,officialObservation:true,officialRosterSourceId:String(observed.sourceId)};}

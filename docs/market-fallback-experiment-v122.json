@@ -1,0 +1,1251 @@
+{
+  "status": "research_only_not_operational",
+  "sourceHashes": {
+    "biographies.json": "6be72085ac39d25f2a1fd609179b8d33f7ae5acb0708701ca6cda4c061769f08",
+    "BOL1-2021-espn-partidas.json.gz": "311256958b82b5b649a841431a5971db2040f5ff0e8885ff59a148d8b180b473",
+    "COL1-2020-espn-partidas.json.gz": "36b218214e14dacb6a8163b812e17bea6d2ef876add98fef8c7578b7b516b8b1",
+    "COL1-2021-espn-partidas.json.gz": "a57256557858eb0fa00b8cd98394b35d45ab1b7d4f7dad4ecdc04f7d1b5a6b55",
+    "COL1-2022-espn-partidas.json.gz": "4682d6f62a08e7da85c948c8c1310daee264e57e22bfa6ad334690516a2a5186",
+    "COL1-2023-espn-partidas.json.gz": "d49c766ac51a9b1d18497623eede5abc5cd99993f1c71d2dbf665196b61fb4ca",
+    "COL1-2024-espn-partidas.json.gz": "d7e600022a272ed4fb4358311882a6d6d966491813c69496ce8475c1e3b88752",
+    "COL1-2025-espn-partidas.json.gz": "3b2d69987fc2ac03e17f19970da7996d629c09294d53d514d6cb7826af38339c",
+    "ECU1-2021-espn-partidas.json.gz": "b3ba2913c364475c7ce8fa6b0dee1462ba0d04cc9bf343da7b62b4c7ea3ca135",
+    "ECU1-2022-espn-partidas.json.gz": "cf0f9f1b8d8e793c42cb1fd2731877443b3232df454207c70c1a56d4168c6e15",
+    "ECU1-2023-espn-partidas.json.gz": "63165ca7c636dcf23661396e26c1e8278ceba0184c257ae6eede44499602a614",
+    "ECU1-2024-espn-partidas.json.gz": "cb55f0e7541d39947f00f76e0edd199ca0f321a6525f0e2189818fa058207362",
+    "ECU1-2025-espn-partidas.json.gz": "7794d649d61012b2aa1872379c39b2c45d5191698712e55a77d77c803bf9cda1",
+    "MEX1-2020-espn-partidas.json.gz": "a3625cc9fdbba5c2beb4523dcffee35fad3716dd4391006d32341fb61ef07cc1",
+    "MEX1-2021-espn-partidas.json.gz": "d011a45e3e48811875d7d72e216dd2be5eaf055c20e529561703fcda64e2245f",
+    "MEX1-2022-espn-partidas.json.gz": "da7ec4c573d867cc72cd8e0b79c1fae677489fb19029863bf68c0a769841d94d",
+    "MEX1-2023-espn-partidas.json.gz": "d782ec9332322853b265e38fcaaf4e2797e8528e1022cbef4163df0dabc6ecdb",
+    "MEX1-2024-espn-partidas.json.gz": "c8ca974d5064b69aee6ec97fa433a664081bdecd4a0af5304f45913545350302",
+    "MEX1-2025-espn-partidas.json.gz": "35d5dcec6ffd350d5f9293027f29ca6952d342ac7832c7e9c6d78c7bc56d858d",
+    "cbf-metadata-v119.json": "e91423384a250b59518311064e7289643de51c8ba74f640b1909fd8ba1688f52",
+    "auf-identity-reconciliation-v117.json": "9074c2e48624c91b6ffbaafea2a6f51ec808fd573ad36bddb5522867d46ae55d",
+    "BRA3-2020.json.gz": "74bee843fe9f1fbb948407f76f2e6acbcdd2d37f3fad02bc83d3b2f6e94245cb",
+    "BRA3-2021.json.gz": "7dd2982c6ef1eee52dac7ac23839feaf8acf3bd398ad8427263e7a36c84c1083",
+    "BRA3-2022.json.gz": "348607e569993d5884ee2ddcc5ff58d076c6b40a0ca2943c884d539556c518ee",
+    "BRA3-2023.json.gz": "5156ffbb051f164927112e4b5150882c13ec2038119cc0014afaee9076831edd",
+    "BRA3-2024.json.gz": "59914ce70fe6dbc7d28014cc464c77970d98a5a4858289a8b18fe56c3e3969da",
+    "BRA3-2025.json.gz": "108b30964e3cbf763f44f3054a590d446ff7b9e0d820e5d9544db15963699652",
+    "BRA4-2020.json.gz": "82e7a45ce94c7dd4c2cede5e8d42f18326f484a989976699efc41c6f07a4ea6b",
+    "BRA4-2021.json.gz": "9a597ebb2fe59b505c81a5ffcfd05eb0e2203778cc295bbdb501f9fdbeb31cc6",
+    "BRA4-2022.json.gz": "41471c1df6c75d0977b92dd8a7765524e210bbf4e600d45e79370ed7be07ec18",
+    "BRA4-2023.json.gz": "76ad6ead97728ed9fe4135b3387ea4d201678107b79c22f31b7d90acaf5d3ab9",
+    "BRA4-2024.json.gz": "fb803a6797086342250d5a8428438bdcb7e85d8b9ced846e94465d88313de77b",
+    "BRA4-2025.json.gz": "aacfd3a5acf3a88792e7c2bf70ceeadbecebd9599889b7c25a04a8e908adbc65",
+    "URU1-2020.json.gz": "495562e305fbb7f9c0a880710e18844da61da8726a39c711082f73eb332f2034",
+    "URU1-2021.json.gz": "c3ede5dc5929f204d09c4ebbeb67bb48da6d2da6471584647ec4877f9bd9007e",
+    "URU1-2022.json.gz": "1a2c61599698c668e276a8f9567917468b0e6b6293bbc1186da321cbb2c60fa1",
+    "URU1-2023.json.gz": "618b35da007a4f27ab15e5a3d3f700c1bb68322c0052c6d340e640e72f6ef102",
+    "URU1-2024.json.gz": "24a293aa611738b99eeb6bd3ce3e178dc45c8cdcd5ca5941838a8a1ed749b08e",
+    "URU1-2025.json.gz": "856fe94a013538d63b1a7bf9b92e9d92e41c2d8b6ab9915e40628919026cd582",
+    "player_valuations.csv.gz": "608e32e5ad2231074f3505c469ad727be66d7e6efda6af918afd85379439631d",
+    "player_market_value.csv": "e9e1868c883f0f40559127a407f5755c6a7f2e1ded1b4cec842d9185c4edb984",
+    "market-asof-history.json": "d8bb135a1d42c1e6fc141963761ab87850675d572402a4586cad9de1eccd1905",
+    "market-asof-update-v99.json": "aa61a37c3a3a25f50a06805d6b88328316e029e8bd5f6d8cd5df6d70834e71ea"
+  },
+  "origins": 15529,
+  "ambiguous": 307,
+  "countsByYear": {
+    "2021": 900,
+    "2022": 1470,
+    "2023": 1085,
+    "2024": 1784,
+    "2025": 1875,
+    "2026": 1863
+  },
+  "countsByLeagueYear": [
+    {
+      "league": "ARG",
+      "year": 2021,
+      "n": 13
+    },
+    {
+      "league": "ARG",
+      "year": 2022,
+      "n": 392
+    },
+    {
+      "league": "ARG",
+      "year": 2023,
+      "n": 147
+    },
+    {
+      "league": "ARG",
+      "year": 2024,
+      "n": 420
+    },
+    {
+      "league": "ARG",
+      "year": 2025,
+      "n": 487
+    },
+    {
+      "league": "ARG",
+      "year": 2026,
+      "n": 475
+    },
+    {
+      "league": "BOL1",
+      "year": 2022,
+      "n": 7
+    },
+    {
+      "league": "BRA1",
+      "year": 2021,
+      "n": 339
+    },
+    {
+      "league": "BRA1",
+      "year": 2022,
+      "n": 303
+    },
+    {
+      "league": "BRA1",
+      "year": 2023,
+      "n": 319
+    },
+    {
+      "league": "BRA1",
+      "year": 2024,
+      "n": 348
+    },
+    {
+      "league": "BRA1",
+      "year": 2025,
+      "n": 375
+    },
+    {
+      "league": "BRA1",
+      "year": 2026,
+      "n": 372
+    },
+    {
+      "league": "BRA2",
+      "year": 2021,
+      "n": 25
+    },
+    {
+      "league": "BRA2",
+      "year": 2022,
+      "n": 88
+    },
+    {
+      "league": "BRA2",
+      "year": 2023,
+      "n": 92
+    },
+    {
+      "league": "BRA2",
+      "year": 2024,
+      "n": 284
+    },
+    {
+      "league": "BRA2",
+      "year": 2025,
+      "n": 273
+    },
+    {
+      "league": "BRA2",
+      "year": 2026,
+      "n": 250
+    },
+    {
+      "league": "BRA3",
+      "year": 2022,
+      "n": 4
+    },
+    {
+      "league": "BRA3",
+      "year": 2023,
+      "n": 2
+    },
+    {
+      "league": "BRA3",
+      "year": 2024,
+      "n": 17
+    },
+    {
+      "league": "BRA3",
+      "year": 2025,
+      "n": 20
+    },
+    {
+      "league": "BRA3",
+      "year": 2026,
+      "n": 23
+    },
+    {
+      "league": "BRA4",
+      "year": 2022,
+      "n": 1
+    },
+    {
+      "league": "BRA4",
+      "year": 2023,
+      "n": 1
+    },
+    {
+      "league": "BRA4",
+      "year": 2024,
+      "n": 4
+    },
+    {
+      "league": "BRA4",
+      "year": 2025,
+      "n": 4
+    },
+    {
+      "league": "CLPD",
+      "year": 2021,
+      "n": 5
+    },
+    {
+      "league": "CLPD",
+      "year": 2022,
+      "n": 82
+    },
+    {
+      "league": "CLPD",
+      "year": 2023,
+      "n": 74
+    },
+    {
+      "league": "CLPD",
+      "year": 2024,
+      "n": 83
+    },
+    {
+      "league": "CLPD",
+      "year": 2025,
+      "n": 89
+    },
+    {
+      "league": "CLPD",
+      "year": 2026,
+      "n": 164
+    },
+    {
+      "league": "COL1",
+      "year": 2021,
+      "n": 56
+    },
+    {
+      "league": "COL1",
+      "year": 2022,
+      "n": 73
+    },
+    {
+      "league": "COL1",
+      "year": 2023,
+      "n": 41
+    },
+    {
+      "league": "COL1",
+      "year": 2024,
+      "n": 73
+    },
+    {
+      "league": "COL1",
+      "year": 2025,
+      "n": 81
+    },
+    {
+      "league": "COL1",
+      "year": 2026,
+      "n": 52
+    },
+    {
+      "league": "ECU1",
+      "year": 2022,
+      "n": 40
+    },
+    {
+      "league": "ECU1",
+      "year": 2023,
+      "n": 16
+    },
+    {
+      "league": "ECU1",
+      "year": 2024,
+      "n": 53
+    },
+    {
+      "league": "ECU1",
+      "year": 2025,
+      "n": 44
+    },
+    {
+      "league": "ECU1",
+      "year": 2026,
+      "n": 28
+    },
+    {
+      "league": "MEX1",
+      "year": 2021,
+      "n": 317
+    },
+    {
+      "league": "MEX1",
+      "year": 2022,
+      "n": 346
+    },
+    {
+      "league": "MEX1",
+      "year": 2023,
+      "n": 303
+    },
+    {
+      "league": "MEX1",
+      "year": 2024,
+      "n": 351
+    },
+    {
+      "league": "MEX1",
+      "year": 2025,
+      "n": 346
+    },
+    {
+      "league": "MEX1",
+      "year": 2026,
+      "n": 279
+    },
+    {
+      "league": "PER1",
+      "year": 2021,
+      "n": 39
+    },
+    {
+      "league": "PER1",
+      "year": 2022,
+      "n": 40
+    },
+    {
+      "league": "PER1",
+      "year": 2023,
+      "n": 54
+    },
+    {
+      "league": "PER1",
+      "year": 2024,
+      "n": 66
+    },
+    {
+      "league": "PER1",
+      "year": 2025,
+      "n": 74
+    },
+    {
+      "league": "PER1",
+      "year": 2026,
+      "n": 167
+    },
+    {
+      "league": "URU1",
+      "year": 2021,
+      "n": 106
+    },
+    {
+      "league": "URU1",
+      "year": 2022,
+      "n": 94
+    },
+    {
+      "league": "URU1",
+      "year": 2023,
+      "n": 36
+    },
+    {
+      "league": "URU1",
+      "year": 2024,
+      "n": 85
+    },
+    {
+      "league": "URU1",
+      "year": 2025,
+      "n": 82
+    },
+    {
+      "league": "URU1",
+      "year": 2026,
+      "n": 53
+    }
+  ],
+  "skipReasons": {
+    "no_anchor": 3932,
+    "anchor_over_730_days": 296
+  },
+  "noObservedH1Target": [
+    {
+      "league": "ARG",
+      "year": 2022,
+      "n": 24
+    },
+    {
+      "league": "ARG",
+      "year": 2023,
+      "n": 310
+    },
+    {
+      "league": "ARG",
+      "year": 2024,
+      "n": 14
+    },
+    {
+      "league": "ARG",
+      "year": 2025,
+      "n": 13
+    },
+    {
+      "league": "ARG",
+      "year": 2026,
+      "n": 56
+    },
+    {
+      "league": "BOL1",
+      "year": 2022,
+      "n": 3
+    },
+    {
+      "league": "BRA1",
+      "year": 2022,
+      "n": 68
+    },
+    {
+      "league": "BRA1",
+      "year": 2023,
+      "n": 66
+    },
+    {
+      "league": "BRA1",
+      "year": 2024,
+      "n": 7
+    },
+    {
+      "league": "BRA1",
+      "year": 2025,
+      "n": 7
+    },
+    {
+      "league": "BRA1",
+      "year": 2026,
+      "n": 19
+    },
+    {
+      "league": "BRA2",
+      "year": 2022,
+      "n": 251
+    },
+    {
+      "league": "BRA2",
+      "year": 2023,
+      "n": 253
+    },
+    {
+      "league": "BRA2",
+      "year": 2024,
+      "n": 96
+    },
+    {
+      "league": "BRA2",
+      "year": 2025,
+      "n": 80
+    },
+    {
+      "league": "BRA2",
+      "year": 2026,
+      "n": 115
+    },
+    {
+      "league": "BRA3",
+      "year": 2021,
+      "n": 1
+    },
+    {
+      "league": "BRA3",
+      "year": 2022,
+      "n": 16
+    },
+    {
+      "league": "BRA3",
+      "year": 2023,
+      "n": 20
+    },
+    {
+      "league": "BRA3",
+      "year": 2024,
+      "n": 28
+    },
+    {
+      "league": "BRA3",
+      "year": 2025,
+      "n": 30
+    },
+    {
+      "league": "BRA3",
+      "year": 2026,
+      "n": 38
+    },
+    {
+      "league": "BRA4",
+      "year": 2021,
+      "n": 7
+    },
+    {
+      "league": "BRA4",
+      "year": 2022,
+      "n": 7
+    },
+    {
+      "league": "BRA4",
+      "year": 2023,
+      "n": 19
+    },
+    {
+      "league": "BRA4",
+      "year": 2024,
+      "n": 17
+    },
+    {
+      "league": "BRA4",
+      "year": 2025,
+      "n": 11
+    },
+    {
+      "league": "BRA4",
+      "year": 2026,
+      "n": 14
+    },
+    {
+      "league": "CLPD",
+      "year": 2022,
+      "n": 1
+    },
+    {
+      "league": "CLPD",
+      "year": 2023,
+      "n": 19
+    },
+    {
+      "league": "CLPD",
+      "year": 2024,
+      "n": 11
+    },
+    {
+      "league": "CLPD",
+      "year": 2025,
+      "n": 5
+    },
+    {
+      "league": "CLPD",
+      "year": 2026,
+      "n": 95
+    },
+    {
+      "league": "COL1",
+      "year": 2021,
+      "n": 4
+    },
+    {
+      "league": "COL1",
+      "year": 2022,
+      "n": 4
+    },
+    {
+      "league": "COL1",
+      "year": 2023,
+      "n": 41
+    },
+    {
+      "league": "COL1",
+      "year": 2024,
+      "n": 5
+    },
+    {
+      "league": "COL1",
+      "year": 2025,
+      "n": 6
+    },
+    {
+      "league": "COL1",
+      "year": 2026,
+      "n": 19
+    },
+    {
+      "league": "ECU1",
+      "year": 2022,
+      "n": 7
+    },
+    {
+      "league": "ECU1",
+      "year": 2023,
+      "n": 32
+    },
+    {
+      "league": "ECU1",
+      "year": 2024,
+      "n": 6
+    },
+    {
+      "league": "ECU1",
+      "year": 2025,
+      "n": 4
+    },
+    {
+      "league": "ECU1",
+      "year": 2026,
+      "n": 15
+    },
+    {
+      "league": "MEX1",
+      "year": 2021,
+      "n": 22
+    },
+    {
+      "league": "MEX1",
+      "year": 2022,
+      "n": 11
+    },
+    {
+      "league": "MEX1",
+      "year": 2023,
+      "n": 43
+    },
+    {
+      "league": "MEX1",
+      "year": 2024,
+      "n": 10
+    },
+    {
+      "league": "MEX1",
+      "year": 2025,
+      "n": 8
+    },
+    {
+      "league": "MEX1",
+      "year": 2026,
+      "n": 53
+    },
+    {
+      "league": "PER1",
+      "year": 2021,
+      "n": 7
+    },
+    {
+      "league": "PER1",
+      "year": 2022,
+      "n": 7
+    },
+    {
+      "league": "PER1",
+      "year": 2023,
+      "n": 7
+    },
+    {
+      "league": "PER1",
+      "year": 2024,
+      "n": 11
+    },
+    {
+      "league": "PER1",
+      "year": 2025,
+      "n": 14
+    },
+    {
+      "league": "PER1",
+      "year": 2026,
+      "n": 161
+    },
+    {
+      "league": "URU1",
+      "year": 2021,
+      "n": 1
+    },
+    {
+      "league": "URU1",
+      "year": 2022,
+      "n": 3
+    },
+    {
+      "league": "URU1",
+      "year": 2023,
+      "n": 62
+    },
+    {
+      "league": "URU1",
+      "year": 2024,
+      "n": 13
+    },
+    {
+      "league": "URU1",
+      "year": 2025,
+      "n": 11
+    },
+    {
+      "league": "URU1",
+      "year": 2026,
+      "n": 16
+    }
+  ],
+  "selection": {
+    "persistence": 0.22537630975881767,
+    "ridge_f0_league0_w0.25": 0.224520228131128,
+    "ridge_f0_league0_w0.5": 0.22511134278932973,
+    "ridge_f0_league0_w0.75": 0.2292808205673045,
+    "ridge_f0_league0_w1.0": 0.2381068639678685,
+    "ridge_f0_league1_w0.25": 0.2248599703475964,
+    "ridge_f0_league1_w0.5": 0.22630781048088996,
+    "ridge_f0_league1_w0.75": 0.23129630224153852,
+    "ridge_f0_league1_w1.0": 0.2410547058633874,
+    "ridge_f1_league0_w0.25": 0.22420515246748454,
+    "ridge_f1_league0_w0.5": 0.22410077854409585,
+    "ridge_f1_league0_w0.75": 0.22693254498919885,
+    "ridge_f1_league0_w1.0": 0.23434665101698418,
+    "ridge_f1_league1_w0.25": 0.22452940561876067,
+    "ridge_f1_league1_w0.5": 0.2252688225491881,
+    "ridge_f1_league1_w0.75": 0.2295237662333649,
+    "ridge_f1_league1_w1.0": 0.2383986270601712,
+    "huber_f0_league0_w0.25": 0.2245538756572916,
+    "huber_f0_league0_w0.5": 0.22394605387009914,
+    "huber_f0_league0_w0.75": 0.22452256239329496,
+    "huber_f0_league0_w1.0": 0.22722076806742417,
+    "huber_f0_league1_w0.25": 0.2244593294218972,
+    "huber_f0_league1_w0.5": 0.22382997025075957,
+    "huber_f0_league1_w0.75": 0.22418482364562198,
+    "huber_f0_league1_w1.0": 0.22626783266997275,
+    "huber_f1_league0_w0.25": 0.22435954657720425,
+    "huber_f1_league0_w0.5": 0.22360315216157517,
+    "huber_f1_league0_w0.75": 0.22379768074827364,
+    "huber_f1_league0_w1.0": 0.22566057457948183,
+    "huber_f1_league1_w0.25": 0.22429853072480135,
+    "huber_f1_league1_w0.5": 0.2235611773756576,
+    "huber_f1_league1_w0.75": 0.22369121445676204,
+    "huber_f1_league1_w1.0": 0.22557912403608235
+  },
+  "chosen": "huber_f1_league1_w0.5",
+  "calibration": {
+    "0|0": {
+      "offset": -0.03682427693605117,
+      "radius": 0.8957834261734424
+    },
+    "0|1": {
+      "offset": -0.03894777470280806,
+      "radius": 0.8770959761942808
+    },
+    "1|0": {
+      "offset": -0.03682427693605117,
+      "radius": 0.5687487613514102
+    },
+    "1|1": {
+      "offset": -0.03682427693605117,
+      "radius": 0.570136939454735
+    },
+    "2|0": {
+      "offset": -0.012603326198338278,
+      "radius": 0.5522490475147105
+    },
+    "2|1": {
+      "offset": -0.012603326198338278,
+      "radius": 0.5522490475147105
+    },
+    "3|0": {
+      "offset": -0.004925980087290815,
+      "radius": 0.44628710262841953
+    },
+    "3|1": {
+      "offset": -0.004925980087290815,
+      "radius": 0.44628710262841953
+    }
+  },
+  "results": {
+    "2025": {
+      "all": {
+        "n": 1875,
+        "maePersistence": 0.2556499986300244,
+        "maeModel": 0.23870355496897527,
+        "deltaMAE": -0.01694644366104915,
+        "ciDelta95": [
+          -0.020656944206607946,
+          -0.013517263609946517
+        ],
+        "abovePct": 55.2,
+        "medianRatio": 1.0262853078174108,
+        "intervalCoveragePct": 91.09333333333333,
+        "medianAbsoluteErrorEUR": 98515.06079638447
+      },
+      "league": {
+        "ARG": {
+          "n": 487,
+          "maePersistence": 0.32504616143819004,
+          "maeModel": 0.3115647372223611,
+          "deltaMAE": -0.013481424215828978,
+          "ciDelta95": [
+            -0.019811075121938547,
+            -0.00745661262613162
+          ],
+          "abovePct": 55.85215605749486,
+          "medianRatio": 1.042027633235759,
+          "intervalCoveragePct": 85.21560574948666,
+          "medianAbsoluteErrorEUR": 165938.82316254778
+        },
+        "BRA1": {
+          "n": 375,
+          "maePersistence": 0.1896683778622809,
+          "maeModel": 0.17440808843367828,
+          "deltaMAE": -0.015260289428602643,
+          "ciDelta95": [
+            -0.021851462369292446,
+            -0.009474784253090526
+          ],
+          "abovePct": 54.666666666666664,
+          "medianRatio": 1.008363884203014,
+          "intervalCoveragePct": 94.39999999999999,
+          "medianAbsoluteErrorEUR": 199563.29437043425
+        },
+        "BRA2": {
+          "n": 273,
+          "maePersistence": 0.22217898748560916,
+          "maeModel": 0.21556480122516591,
+          "deltaMAE": -0.006614186260443237,
+          "ciDelta95": [
+            -0.016009136457251938,
+            0.0033691021722383058
+          ],
+          "abovePct": 52.38095238095239,
+          "medianRatio": 1.0115036995701632,
+          "intervalCoveragePct": 92.67399267399267,
+          "medianAbsoluteErrorEUR": 32623.359817231423
+        },
+        "BRA3": {
+          "n": 20,
+          "maePersistence": 0.4957955036267343,
+          "maeModel": 0.5058841548294167,
+          "deltaMAE": 0.010088651202682482,
+          "ciDelta95": [
+            -0.04241649270438156,
+            0.06316157813105461
+          ],
+          "abovePct": 80.0,
+          "medianRatio": 1.2687855101451282,
+          "intervalCoveragePct": 75.0,
+          "medianAbsoluteErrorEUR": 45004.17278103712
+        },
+        "BRA4": {
+          "n": 4,
+          "maePersistence": 0.03853766995681459,
+          "maeModel": 0.14120285996997364,
+          "deltaMAE": 0.10266519001315905,
+          "ciDelta95": [
+            -0.0022262999213613875,
+            0.214141920205547
+          ],
+          "abovePct": 75.0,
+          "medianRatio": 1.1832297352863814,
+          "intervalCoveragePct": 100.0,
+          "medianAbsoluteErrorEUR": 17713.28931206484
+        },
+        "CLPD": {
+          "n": 89,
+          "maePersistence": 0.21752106612160405,
+          "maeModel": 0.20123568983468543,
+          "deltaMAE": -0.016285376286918597,
+          "ciDelta95": [
+            -0.03176957228663772,
+            -0.0017645941808691753
+          ],
+          "abovePct": 57.30337078651685,
+          "medianRatio": 1.0794865836459229,
+          "intervalCoveragePct": 95.50561797752809,
+          "medianAbsoluteErrorEUR": 49637.60768157791
+        },
+        "COL1": {
+          "n": 81,
+          "maePersistence": 0.3181513443771434,
+          "maeModel": 0.2924391294825316,
+          "deltaMAE": -0.02571221489461178,
+          "ciDelta95": [
+            -0.04385410450156704,
+            -0.007607677898037029
+          ],
+          "abovePct": 61.72839506172839,
+          "medianRatio": 1.0794640483338211,
+          "intervalCoveragePct": 91.35802469135803,
+          "medianAbsoluteErrorEUR": 44408.59097024088
+        },
+        "ECU1": {
+          "n": 44,
+          "maePersistence": 0.27628764760422403,
+          "maeModel": 0.24810780453827663,
+          "deltaMAE": -0.028179843065947407,
+          "ciDelta95": [
+            -0.05268933630465587,
+            -0.0006168316127826153
+          ],
+          "abovePct": 63.63636363636363,
+          "medianRatio": 1.1246268215789446,
+          "intervalCoveragePct": 93.18181818181817,
+          "medianAbsoluteErrorEUR": 48674.333712575666
+        },
+        "MEX1": {
+          "n": 346,
+          "maePersistence": 0.23549782287745963,
+          "maeModel": 0.20398551099494636,
+          "deltaMAE": -0.03151231188251326,
+          "ciDelta95": [
+            -0.039560574345102906,
+            -0.023632474973919702
+          ],
+          "abovePct": 57.51445086705203,
+          "medianRatio": 1.0374608615345204,
+          "intervalCoveragePct": 93.9306358381503,
+          "medianAbsoluteErrorEUR": 151717.65550720622
+        },
+        "PER1": {
+          "n": 74,
+          "maePersistence": 0.20409058905878485,
+          "maeModel": 0.1803255304926211,
+          "deltaMAE": -0.023765058566163764,
+          "ciDelta95": [
+            -0.039527824366469864,
+            -0.00772718151458099
+          ],
+          "abovePct": 40.54054054054054,
+          "medianRatio": 0.9877948629765023,
+          "intervalCoveragePct": 94.5945945945946,
+          "medianAbsoluteErrorEUR": 27789.2858647572
+        },
+        "URU1": {
+          "n": 82,
+          "maePersistence": 0.3088348804475649,
+          "maeModel": 0.2983543263684059,
+          "deltaMAE": -0.01048055407915904,
+          "ciDelta95": [
+            -0.027713611421801655,
+            0.005343150220364194
+          ],
+          "abovePct": 46.34146341463415,
+          "medianRatio": 0.9825771871574306,
+          "intervalCoveragePct": 87.8048780487805,
+          "medianAbsoluteErrorEUR": 86546.56894037334
+        }
+      },
+      "budget": {
+        "300000": {
+          "n": 442,
+          "maePersistence": 0.2868536718066067,
+          "maeModel": 0.2696963826001278,
+          "deltaMAE": -0.017157289206478927,
+          "ciDelta95": [
+            -0.02869790197300588,
+            -0.005871309506624739
+          ],
+          "abovePct": 54.52488687782805,
+          "medianRatio": 1.042402265169974,
+          "intervalCoveragePct": 93.66515837104072,
+          "medianAbsoluteErrorEUR": 22686.823131698504
+        },
+        "1000000": {
+          "n": 1139,
+          "maePersistence": 0.27683332632858165,
+          "maeModel": 0.25585596739267796,
+          "deltaMAE": -0.020977358935903606,
+          "ciDelta95": [
+            -0.02593010036885131,
+            -0.01576018452534088
+          ],
+          "abovePct": 52.94117647058824,
+          "medianRatio": 1.0150824084201262,
+          "intervalCoveragePct": 90.86918349429324,
+          "medianAbsoluteErrorEUR": 42127.00200582587
+        },
+        "3000000": {
+          "n": 1604,
+          "maePersistence": 0.2674151510566668,
+          "maeModel": 0.24863559408200955,
+          "deltaMAE": -0.018779556974657295,
+          "ciDelta95": [
+            -0.02276658568122723,
+            -0.014920825528910176
+          ],
+          "abovePct": 54.862842892768086,
+          "medianRatio": 1.0238829734022088,
+          "intervalCoveragePct": 90.89775561097257,
+          "medianAbsoluteErrorEUR": 73774.73953368334
+        }
+      },
+      "freshness": {
+        "fresh": {
+          "n": 1865,
+          "maePersistence": 0.25327561989875474,
+          "maeModel": 0.2365357593594138,
+          "deltaMAE": -0.016739860539340963,
+          "ciDelta95": [
+            -0.019828673888709118,
+            -0.013219650638362546
+          ],
+          "abovePct": 55.06702412868633,
+          "medianRatio": 1.0251159411463862,
+          "intervalCoveragePct": 91.26005361930295,
+          "medianAbsoluteErrorEUR": 98789.93625013746
+        },
+        "stale": {
+          "n": 10,
+          "maePersistence": 0.6984716320118266,
+          "maeModel": 0.6429974361522,
+          "deltaMAE": -0.05547419585962652,
+          "ciDelta95": [
+            -0.12278565547529881,
+            0.01856930018207063
+          ],
+          "abovePct": 80.0,
+          "medianRatio": 1.37982680961338,
+          "intervalCoveragePct": 60.0,
+          "medianAbsoluteErrorEUR": 46986.6197454503
+        }
+      }
+    },
+    "2026": {
+      "all": {
+        "n": 1863,
+        "maePersistence": 0.2538927499837629,
+        "maeModel": 0.23388122699361108,
+        "deltaMAE": -0.02001152299015179,
+        "ciDelta95": [
+          -0.02300734050405499,
+          -0.01692137096340337
+        ],
+        "abovePct": 54.32098765432099,
+        "medianRatio": 1.0164650807700504,
+        "intervalCoveragePct": 90.98228663446055,
+        "medianAbsoluteErrorEUR": 104120.06877974002
+      },
+      "league": {
+        "ARG": {
+          "n": 475,
+          "maePersistence": 0.2719456168341144,
+          "maeModel": 0.2510051960152545,
+          "deltaMAE": -0.020940420818859853,
+          "ciDelta95": [
+            -0.02668113856539979,
+            -0.015429256658231421
+          ],
+          "abovePct": 57.684210526315795,
+          "medianRatio": 1.0428967765223356,
+          "intervalCoveragePct": 90.10526315789474,
+          "medianAbsoluteErrorEUR": 143973.9612796961
+        },
+        "BRA1": {
+          "n": 372,
+          "maePersistence": 0.21733277361044545,
+          "maeModel": 0.1935101773424825,
+          "deltaMAE": -0.023822596267962938,
+          "ciDelta95": [
+            -0.03064434768461431,
+            -0.016765112818304884
+          ],
+          "abovePct": 50.0,
+          "medianRatio": 1.000347055556611,
+          "intervalCoveragePct": 91.93548387096774,
+          "medianAbsoluteErrorEUR": 265160.8718136498
+        },
+        "BRA2": {
+          "n": 250,
+          "maePersistence": 0.2538631460882258,
+          "maeModel": 0.2388838263625276,
+          "deltaMAE": -0.014979319725698173,
+          "ciDelta95": [
+            -0.0241804844836982,
+            -0.006197395147500753
+          ],
+          "abovePct": 49.6,
+          "medianRatio": 0.999084730664116,
+          "intervalCoveragePct": 91.60000000000001,
+          "medianAbsoluteErrorEUR": 37050.521007045885
+        },
+        "BRA3": {
+          "n": 23,
+          "maePersistence": 0.7920838209689518,
+          "maeModel": 0.7445746623747429,
+          "deltaMAE": -0.04750915859420886,
+          "ciDelta95": [
+            -0.10337639054896983,
+            0.000248536506152451
+          ],
+          "abovePct": 47.82608695652174,
+          "medianRatio": 0.9375928845491803,
+          "intervalCoveragePct": 56.52173913043478,
+          "medianAbsoluteErrorEUR": 105178.37065699205
+        },
+        "CLPD": {
+          "n": 164,
+          "maePersistence": 0.24103408395764875,
+          "maeModel": 0.23426083623673344,
+          "deltaMAE": -0.006773247720915341,
+          "ciDelta95": [
+            -0.017070131100403542,
+            0.0025343023745664603
+          ],
+          "abovePct": 63.41463414634146,
+          "medianRatio": 1.05737169096325,
+          "intervalCoveragePct": 94.51219512195121,
+          "medianAbsoluteErrorEUR": 83795.1983190641
+        },
+        "COL1": {
+          "n": 52,
+          "maePersistence": 0.2755452068321847,
+          "maeModel": 0.25647446361990245,
+          "deltaMAE": -0.019070743212282207,
+          "ciDelta95": [
+            -0.04397693684875897,
+            0.007883075564443962
+          ],
+          "abovePct": 57.692307692307686,
+          "medianRatio": 1.0532531092087405,
+          "intervalCoveragePct": 92.3076923076923,
+          "medianAbsoluteErrorEUR": 54477.67730892997
+        },
+        "ECU1": {
+          "n": 28,
+          "maePersistence": 0.3740330385275018,
+          "maeModel": 0.3211325116766263,
+          "deltaMAE": -0.05290052685087555,
+          "ciDelta95": [
+            -0.07973641773137699,
+            -0.02216619589900303
+          ],
+          "abovePct": 75.0,
+          "medianRatio": 1.1893907334590583,
+          "intervalCoveragePct": 85.71428571428571,
+          "medianAbsoluteErrorEUR": 73980.0322250696
+        },
+        "MEX1": {
+          "n": 279,
+          "maePersistence": 0.2549372328758375,
+          "maeModel": 0.22805958321849076,
+          "deltaMAE": -0.02687764965734669,
+          "ciDelta95": [
+            -0.03498694185695197,
+            -0.018418580855270806
+          ],
+          "abovePct": 47.67025089605735,
+          "medianRatio": 0.9945829373978167,
+          "intervalCoveragePct": 88.5304659498208,
+          "medianAbsoluteErrorEUR": 163310.61427992862
+        },
+        "PER1": {
+          "n": 167,
+          "maePersistence": 0.1541488456229146,
+          "maeModel": 0.14711630231763043,
+          "deltaMAE": -0.007032543305284174,
+          "ciDelta95": [
+            -0.01657359735877456,
+            0.0020842555912570448
+          ],
+          "abovePct": 59.2814371257485,
+          "medianRatio": 1.0262853078174108,
+          "intervalCoveragePct": 98.20359281437125,
+          "medianAbsoluteErrorEUR": 23808.33726126363
+        },
+        "URU1": {
+          "n": 53,
+          "maePersistence": 0.37915675927612125,
+          "maeModel": 0.35315268306017217,
+          "deltaMAE": -0.02600407621594921,
+          "ciDelta95": [
+            -0.0465711730642549,
+            -0.002810931578457936
+          ],
+          "abovePct": 56.60377358490566,
+          "medianRatio": 1.130002163872481,
+          "intervalCoveragePct": 84.90566037735849,
+          "medianAbsoluteErrorEUR": 115818.22998014657
+        }
+      },
+      "budget": {
+        "300000": {
+          "n": 383,
+          "maePersistence": 0.3328443466115015,
+          "maeModel": 0.2986704357152636,
+          "deltaMAE": -0.0341739108962379,
+          "ciDelta95": [
+            -0.043187513452305135,
+            -0.024779745947050593
+          ],
+          "abovePct": 61.61879895561357,
+          "medianRatio": 1.049832284065006,
+          "intervalCoveragePct": 90.33942558746736,
+          "medianAbsoluteErrorEUR": 23978.854033663432
+        },
+        "1000000": {
+          "n": 1108,
+          "maePersistence": 0.27920931939987187,
+          "maeModel": 0.25511284290733693,
+          "deltaMAE": -0.02409647649253492,
+          "ciDelta95": [
+            -0.028802420545925644,
+            -0.019885477152635327
+          ],
+          "abovePct": 56.85920577617328,
+          "medianRatio": 1.0280971152014733,
+          "intervalCoveragePct": 90.61371841155234,
+          "medianAbsoluteErrorEUR": 43353.76037835953
+        },
+        "3000000": {
+          "n": 1566,
+          "maePersistence": 0.2684858320385989,
+          "maeModel": 0.24593075050414914,
+          "deltaMAE": -0.022555081534449708,
+          "ciDelta95": [
+            -0.02598962073794909,
+            -0.01878954195156863
+          ],
+          "abovePct": 55.427841634738186,
+          "medianRatio": 1.0242711328223353,
+          "intervalCoveragePct": 90.485312899106,
+          "medianAbsoluteErrorEUR": 73615.1203987648
+        }
+      },
+      "freshness": {
+        "fresh": {
+          "n": 1847,
+          "maePersistence": 0.249005242916739,
+          "maeModel": 0.229015883284334,
+          "deltaMAE": -0.01998935963240501,
+          "ciDelta95": [
+            -0.02315571489283973,
+            -0.016506843266546428
+          ],
+          "abovePct": 54.41256090958311,
+          "medianRatio": 1.0164650807700504,
+          "intervalCoveragePct": 91.33730373578777,
+          "medianAbsoluteErrorEUR": 104120.06877974002
+        },
+        "stale": {
+          "n": 16,
+          "maePersistence": 0.8180943470333282,
+          "maeModel": 0.795524341433282,
+          "deltaMAE": -0.022570005600046093,
+          "ciDelta95": [
+            -0.06679005658534157,
+            0.018124695900683843
+          ],
+          "abovePct": 43.75,
+          "medianRatio": 0.9286003063160828,
+          "intervalCoveragePct": 50.0,
+          "medianAbsoluteErrorEUR": 112669.8006803537
+        }
+      }
+    }
+  },
+  "eligibleLeaguesExploratory": [
+    "ARG",
+    "BRA1",
+    "BRA2",
+    "CLPD",
+    "MEX1",
+    "PER1"
+  ],
+  "staleSubgroupPasses": false,
+  "limitations": "Only observed subsequent appraisal, conditional selection; retrospective already-known test years, no blind holdout or success-of-transfer target; market-only separate from sporting score. Identity/league gates retain only exact V119 evidence and original core. Do not publish automatically."
+}

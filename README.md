@@ -2,7 +2,7 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V119)
+## Versão operacional atual (V122)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
@@ -12,7 +12,7 @@ Aplicação de triagem, não ferramenta de negociação nem recomendação defin
 - **Comparar:** compare atletas, mantendo fonte e temporada explícitas.
 - **Dados:** consulte escopo e informações de auditabilidade.
 
-V119 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.798 atletas vinculados de 2.882 atletas únicos na coorte técnica (62,4%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.427 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
+V122 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.798 atletas vinculados de 2.882 atletas únicos na coorte técnica (62,4%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.427 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
 
 Para executar a cópia do site, sirva o diretório `dist` por HTTP (por exemplo, `python -m http.server 8080 --directory dist`). A integração usa `dist/fotmob-ranking-v108.mjs` e `dist/fotmob-ranking-index-v115.json`; o código está separado dos conjuntos acadêmicos privados. Confira [QA responsivo](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/qa-responsive-v108.html) e [registro V108](docs/QA-V108.md), [universo V115](docs/full-universe-v115.json) e [auditoria de sensibilidade](docs/SENSIBILIDADE-V110.md).
 
@@ -100,3 +100,13 @@ As 28 cópias de índices e perfis de V109–V112 já substituídas foram retira
 ### V119 — revisão independente de identidade histórica
 
 A candidata V118 foi rejeitada após identificação de homônimos e dados biográficos financeiros incorretos na origem ESPN V77. A V119 aplica proteção por ID do provedor, DOB independente, clube e recorte a 13.087 observações de partidas ESPN 2020–25 e 9.389 registros históricos de elencos derivados de partidas. 3.356 vínculos antigos foram confirmados e 3.232 avaliações foram reconstruídas de snapshots históricos com data limite; os demais vínculos sem comprovação não recebem preço, retrato ou nota por associação automática. Os dados esportivos observados permanecem inalterados. As consultas México 2021/2023 e Colômbia 2024 usam recortes inteiros ESPN com 409/435/103 avaliações confirmadas; API segue como alternativa independente. Colômbia 2025 oferece ESPN complementar (18 clubes), com 86 avaliações confirmadas. Os testes preservam filtro estrito, observações locais e excluem três associações incorretas. C/D recebem 1.123 nomes adicionais e 590 DOB históricos por ID CBF oficial (sem alterar papéis/performance/nota). Consulte os manifestos e testes em docs/.
+
+### V122 — projeção complementar experimental e metodologia
+
+Preserva o score V115 e o gate V119, o elenco oficial Atual do Sport e a seleção histórica de partidas. Acrescenta 498 projeções de próxima avaliação até junho/2027, exclusivamente quando identidade, âncora 2026, liga e evidência de desempenho retrospectivo permitem, mantendo 807 chaves anteriores sem alteração. O modelo complementar usa histórico de mercado, idade, recência, tendência e liga; não é um preço negociado nem entra no score. Testes retrospectivos de 2025/26 não são holdout cego. [Auditoria de cobertura](docs/financial-coverage-v119.csv), [validação experimental](docs/market-fallback-experiment-v122.json), [metodologia](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/metodologia-v120.html).
+
+### Projeção complementar em produção
+
+![Mercado do jogador no site](docs/screenshots/v122/07-david-lista-publicada.jpg)
+
+![Ficha com explicação e intervalo](docs/screenshots/v122/08-david-ficha-publicada.jpg)
