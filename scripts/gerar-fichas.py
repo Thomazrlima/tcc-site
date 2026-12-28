@@ -28,7 +28,7 @@ class H(http.server.SimpleHTTPRequestHandler):
 H.extensions_map.update({'.mjs': 'text/javascript', '.webp': 'image/webp'})
 s = http.server.ThreadingHTTPServer(('127.0.0.1', 0), H); threading.Thread(target=s.serve_forever, daemon=True).start()
 base = f'http://127.0.0.1:{s.server_port}/'
-telas = json.loads((DADOS / 'src/shell-telas-v177.json').read_text())['views']; busca = json.loads((DADOS / 'src/shell-busca-v177.json').read_text())
+telas = json.loads((DADOS / 'src/shell-telas-v178.json').read_text())['views']; busca = json.loads((DADOS / 'src/shell-busca-v178.json').read_text())
 chaves = lambda html: list(dict.fromkeys(f'{a}|{b}' for a, b in re.findall(r'data-profile="([^"]+)" data-league="([^"]+)"', html)))
 prancheta = chaves(telas['board']); todas = list(dict.fromkeys(prancheta + chaves(telas['players']) + chaves(''.join(r[2] + r[3] for r in busca))))
 

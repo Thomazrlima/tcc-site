@@ -130,6 +130,15 @@ img[data-crest]{overflow:hidden;color:transparent;font-size:0}
 #board .slot-code{font-size:clamp(9px,2.2cqw,10px)}
 .chart-title span,.chart-legend span{font-size:10px}
 
+/* Comparador: o que decide, o que compõe a nota, o resto. */
+.compare-matrix .compare-group th{padding:16px 10px 7px;text-align:left;background:none;border-bottom:1px solid #454c59;color:var(--light);font-size:13px;letter-spacing:0;text-transform:none}
+.compare-matrix .compare-group th span{position:sticky;left:10px}
+.compare-matrix td small{display:block;margin-top:2px;color:var(--muted);font-size:12px;font-weight:400;white-space:normal}
+.compare-matrix .compare-more td{padding:4px 0;text-align:left}
+.compare-more button{position:sticky;left:0;min-height:44px;color:var(--light)}
+.compare-more button .ico{transition:transform .16s var(--ease)}
+.compare-more button[aria-expanded=true] .ico{transform:rotate(180deg)}
+
 /* Áreas de toque de pelo menos 44 px. Controles pequenos mantêm o desenho e ganham área invisível. */
 @media(max-width:760px),(pointer:coarse){
  button,summary,a,input,select,label{touch-action:manipulation}

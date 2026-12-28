@@ -37,6 +37,9 @@ for(const p of antigos)for(const [k,v] of Object.entries(p)){
  documentos.set(k,v);
 }
 for(const k of EXTRAS)documentos.set(k,json(achar(k)));
+// Pé dominante de quem tem o dado em fonte: { right:[ids], left:[ids], both:[ids] }. O cadastro inteiro pesa 2 MB.
+const pes={right:[],left:[],both:[]};for(const [id,b] of Object.entries(json(achar('biographies.json')).players))pes[b.foot]?.push(id);
+escrever(`pe-dominante-${V}.json`,JSON.stringify(pes));documentos.set(`pe-dominante-${V}.json`,pes);
 const INDIVIDUAIS=[...documentos.keys()];
 
 /* 2. Literais de dados dentro dos módulos saem do JS e entram nos pacotes. */
@@ -92,7 +95,7 @@ for(const f of [...new Set(sob)].sort()){const b=gz(JSON.stringify(json(achar(f)
 /* 5. Shell com telas, busca e a lista de fichas prontas que correspondem exatamente a este motor. */
 const versao=sha(motor+JSON.stringify(PACOTES)+somaSob.digest('hex'));
 const semOcultar=o=>JSON.parse(JSON.stringify(o).replaceAll(' style=\\"visibility: hidden;\\"',''));
-const telas=semOcultar(json(path.join(SRC,'shell-telas-v177.json'))),busca=semOcultar(json(path.join(SRC,'shell-busca-v177.json')));
+const telas=semOcultar(json(path.join(SRC,'shell-telas-v178.json'))),busca=semOcultar(json(path.join(SRC,'shell-busca-v178.json')));
 function dadosDoShell(){
  const f=path.join(SRC,`fichas-${V}.json`),i=fs.existsSync(f)?json(f):null,ok=i?.versao===versao;
  if(!ok)avisos.push('Fichas prontas ausentes ou de outro motor: o shell usará skeletons. Rode com --fichas.');
