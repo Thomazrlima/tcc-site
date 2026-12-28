@@ -1,0 +1,2 @@
+# V147
+Limiar de 450 minutos com ajuste conservador de exposição m/(m+1200), referência ≥900 e guardas de qualidade mantidas. 36 notas brasileiras recuperadas, 31 fichas técnicas e 1.038 campos adicionais. Modelo e intervalos de validação documentados no TCC. 8.712 verificações contextuais; testes desktop/mobile. 2.433 scores e 2.241 recortes completos em 3.552. Estatísticas brutas não são imputadas; módulo de dados gerado na base privada.
