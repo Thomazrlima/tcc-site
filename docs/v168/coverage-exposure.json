@@ -1,0 +1,62 @@
+[
+  {
+    "league": "BRA1",
+    "threshold": 0,
+    "n": 750,
+    "score": 478
+  },
+  {
+    "league": "BRA2",
+    "threshold": 0,
+    "n": 774,
+    "score": 439
+  },
+  {
+    "league": "BRA1",
+    "threshold": 300,
+    "n": 515,
+    "score": 478
+  },
+  {
+    "league": "BRA2",
+    "threshold": 300,
+    "n": 539,
+    "score": 439
+  },
+  {
+    "league": "BRA1",
+    "threshold": 450,
+    "n": 467,
+    "score": 446
+  },
+  {
+    "league": "BRA2",
+    "threshold": 450,
+    "n": 485,
+    "score": 420
+  },
+  {
+    "league": "BRA1",
+    "threshold": 600,
+    "n": 426,
+    "score": 420
+  },
+  {
+    "league": "BRA2",
+    "threshold": 600,
+    "n": 435,
+    "score": 400
+  },
+  {
+    "league": "BRA1",
+    "threshold": 900,
+    "n": 348,
+    "score": 346
+  },
+  {
+    "league": "BRA2",
+    "threshold": 900,
+    "n": 324,
+    "score": 313
+  }
+]

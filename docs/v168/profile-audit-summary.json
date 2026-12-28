@@ -1,0 +1,45 @@
+{
+  "profiles": 114,
+  "missingBefore": 2,
+  "missingAfter": 0,
+  "changes": [
+    {
+      "before": {
+        "id": "cbf:751722",
+        "league": "BRA2",
+        "name": "Italo Gabriel",
+        "birth": "Não disponível",
+        "help": "NASCIMENTO",
+        "season": 2026
+      },
+      "after": {
+        "id": "cbf:751722",
+        "league": "BRA2",
+        "name": "Italo Gabriel",
+        "birth": "03/02/2010",
+        "help": "NASCIMENTO\n?",
+        "season": 2026
+      }
+    },
+    {
+      "before": {
+        "id": "cbf:721631",
+        "league": "BRA2",
+        "name": "Thevyn dos Anjos Souza",
+        "birth": "Não disponível",
+        "help": "NASCIMENTO",
+        "season": 2026
+      },
+      "after": {
+        "id": "cbf:721631",
+        "league": "BRA2",
+        "name": "Thevyn dos Anjos Souza",
+        "birth": "20/01/2006",
+        "help": "NASCIMENTO\n?",
+        "season": 2026
+      }
+    }
+  ],
+  "rawScoreUnchanged": true,
+  "rawBrazilUnchanged": true
+}
