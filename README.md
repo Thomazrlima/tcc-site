@@ -2,7 +2,7 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V137)
+## Versão operacional atual (V138)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
@@ -20,6 +20,8 @@ O código é público; bases derivadas extensas e arquivos detalhados permanecem
 - V136: recuperação de 88 scores e 22 projeções verificadas; 2.018 recortes com score, preço e projeção. Carga inicial em 3 pacotes gzip, com fallback para arquivos originais. Veja [V136](docs/v136/README.md).
 
 - V137: mais 78 notas brasileiras (46 A e 32 B); 2.079 recortes com os três campos e score geral claramente distinguido do encaixe quando não existe evidência da função solicitada. Veja [V137](docs/v137/README.md).
+
+- V138: entrega rápida da primeira tela e busca padrão, com snapshots gerados pelo motor real. O shell e os dados derivados permanecem no host e acervo privado; o gerador e testes estão em `docs/v138/`. Preferências não padrão e ações avançadas carregam o motor completo.
 
 ## Histórico de releases
 

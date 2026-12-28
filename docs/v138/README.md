@@ -1,0 +1,5 @@
+# V138 — abertura interativa rápida
+
+V137 (2.333 scores) permanece a fonte de corrida. A primeira tela padrão e busca rápida são geradas pelo próprio motor, sem estimativas ou alteração de dados. A versão com preferências locais diferentes do padrão, filtros, histórico e ficha solicita o motor completo e preserva as escolhas. Sem DecompressionStream há fallback integral. O shell usa dados e HTML derivados da versão V137, que devem ser regenerados a cada mudança de base; não reutilizar cache/snapshot de versões anteriores.
+
+Teste local: Chromium, contextos novos, 3 pares intercalados: mediana Sport CR + 11 titulares + resultado 734 -> 86 ms; navegação Clubes/Jogadores até busca 1105 -> 295 ms. Dez buscas comparadas, mesmas linhas e contagens; V137/V138 2.333 scores. QA mobile 390 px, largura conteúdo/documento 390 px, busca, navegação, preferências restauradas e sem violações em CSP com scripts e stylesheets self. A primeira ação avançada ainda carrega motor completo. Teste de rede pública deve ser realizado após deploy para verificar tempo de abertura em produção. Logs anexos e SHA-256 dos três arquivos.

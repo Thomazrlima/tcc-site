@@ -1,0 +1,73 @@
+baseline [919.5, 4, None]
+317 atletas
+query [1167.4000000059605, '1 atletas', 'Vinicius Peixoto', []]
+new [82.80000001192093, 0, 57.1000000089407]
+317 atletas
+query [295.40000000596046, '1 atletas', 'Vinicius Peixoto', []]
+baseline [711.5, 4, None]
+317 atletas
+query [1104.5999999940395, '1 atletas', 'Vinicius Peixoto', []]
+new [87.90000000596046, 0, 57.70000000298023]
+317 atletas
+query [301.6000000089407, '1 atletas', 'Vinicius Peixoto', []]
+baseline [733.5, 4, None]
+317 atletas
+query [971, '1 atletas', 'Vinicius Peixoto', []]
+new [86.20000000298023, 0, 56.1000000089407]
+317 atletas
+query [276.1000000089407, '1 atletas', 'Vinicius Peixoto', []]
+baseline profile FICHA DO ATLETA
+Vinicius Peixoto
+Cuiabá EC
+Brasileirão 
+filters 
+year Paciência
+CA · 7
+Romarinho
+PE · 11
+Lima
+MEI · 10
+Matheusinho
+PD · 17
+K
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51124)
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/http/server.py", line 676, in __init__
+    super().__init__(*args, **kwargs)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/http/server.py", line 428, in handle_one_request
+    method()
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/http/server.py", line 683, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/http/server.py", line 882, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+saved 900
+new profile FICHA DO ATLETA
+Vinicius Peixoto
+Cuiabá EC
+Brasileirão 
+filters 
+year Paciência
+CA · 7
+Romarinho
+PE · 11
+Lima
+MEI · 10
+Matheusinho
+PD · 17
+K
+saved 900
