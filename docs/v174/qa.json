@@ -1,0 +1,29 @@
+[
+  {
+    "width": 320,
+    "khellven": true,
+    "modica": true,
+    "roleSwitch": true,
+    "goalkeeper": true,
+    "missing": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "khellven": true,
+    "modica": true,
+    "roleSwitch": true,
+    "goalkeeper": true,
+    "missing": true,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "khellven": true,
+    "modica": true,
+    "roleSwitch": true,
+    "goalkeeper": true,
+    "missing": true,
+    "errors": []
+  }
+]
