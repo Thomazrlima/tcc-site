@@ -1,0 +1,33 @@
+name: Site
+on:
+  push:
+    branches: [main]
+  # Só branches deste repositório: PRs de forks não recebem a chave dos dados.
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  montar-e-testar:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Thomazrlima/tcc-dados
+          token: ${{ secrets.TCC_DADOS_TOKEN }}
+          path: .halftime-cache/tcc-dados
+          persist-credentials: false
+      - run: python3 scripts/build.py
+        env:
+          HALFTIME_DADOS_DIR: .halftime-cache/tcc-dados
+      - run: pip install playwright && playwright install --with-deps chromium
+      - run: python3 scripts/test-site.py
+# O site montado não é anexado à execução: em repositório público, qualquer pessoa baixaria os dados.
