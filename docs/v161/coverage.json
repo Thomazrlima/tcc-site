@@ -1,0 +1,24 @@
+{
+  "scope": 145,
+  "accepted": 70,
+  "BRA1": 25,
+  "BRA2": 45,
+  "newProfiles": 53,
+  "enhancedProfiles": 16,
+  "newFields": 406,
+  "rawObservedMetrics": 458,
+  "rejected": {
+    "multi scope": 3,
+    "identity or match ledger conflict / cache absent": 7,
+    "missing or conflicting DOB": 25,
+    "nonunique census": 40
+  },
+  "scoreGate": {
+    "gate fails": 65,
+    "role missing": 5
+  },
+  "scores": 2503,
+  "market": 3140,
+  "projections": 3013,
+  "complete": 2301
+}
