@@ -2,6 +2,7 @@
 // Reconstruído de scripts/v156/entry.js + docs/v169/patch-shell.py e conferido com o shell-v177 minificado.
 import clean from 'dompurify';
 import {parseBudget,formatBudget} from './budget-format-v178.mjs';
+import {contagem} from '../../dist/rotulos-v178.mjs';
 import {lerLinha,esqueleto,aviso,htmlPronta,adiantarPronta,chaveFicha} from './ficha.mjs';
 import {adiantarFicha,economia} from './busca.mjs';
 import {BUILD,PACOTES,FICHAS,TELAS,BUSCA} from 'motor:dados'; // gerado por scripts/build-motor.mjs
@@ -70,7 +71,7 @@ let vista=new URLSearchParams(location.search).get('view')||'board',acao,foco,va
 let ficha=null,filtroPendente=null,telaFiltro=null;
 const rolagem={};
 const aviseStatus=t=>{el('uiFeedback').textContent=t};
-const vazio=()=>'<section class="view" aria-busy="true"><p class="sr-only" role="status">Carregando seus critérios.</p>'+Array.from({length:4},()=>'<div class="skeleton skeleton-card" aria-hidden="true"></div>').join('')+'</section>';
+const vazio=()=>'<section class="view" aria-busy="true"><p class="sr-only" role="status">Carregando seus filtros.</p>'+Array.from({length:4},()=>'<div class="skeleton skeleton-card" aria-hidden="true"></div>').join('')+'</section>';
 // Cortina: cópia inerte do que já estava visível, para a tela não piscar enquanto o motor se instala.
 function cortina(html){
  document.querySelector('main[data-cortina]')?.remove();
@@ -116,12 +117,12 @@ function buscarNome(){
  aviseStatus('');
  const alvo=el('marketResults');tabela??=alvo.innerHTML;
  const vistos=new Set(),rs=indice.filter(([id,ns])=>!vistos.has(id)&&ns.some(n=>n.includes(q))&&vistos.add(id));
- el('marketCount').textContent=rs.length+' atletas';el('moreMarket').classList.toggle('hidden',rs.length<=25);
+ el('marketCount').textContent=contagem(rs.length,'jogador','jogadores');el('moreMarket').classList.toggle('hidden',rs.length<=25);
  if(rs.length){
   if(!alvo.querySelector('tbody'))alvo.innerHTML=tabela;
   alvo.querySelector('tbody').innerHTML=rs.slice(0,25).map(r=>r[2]).join('');
   alvo.querySelector('.market-cards').innerHTML=rs.slice(0,25).map(r=>r[3]).join('');
- }else alvo.innerHTML='<div class="empty-result">Nenhum jogador atende aos critérios.</div>';
+ }else alvo.innerHTML='<div class="empty-result">Nenhum jogador atende aos filtros.</div>';
  // A prévia só conhece quem passa nos filtros; o motor procura no resto da base assim que a digitação para.
  clearTimeout(esperaBusca);alvo.querySelector('.fora-filtros')?.remove();
  if(q.length>=3){alvo.insertAdjacentHTML('beforeend','<p class="fora-filtros">Procurando também fora dos filtros…</p>');esperaBusca=setTimeout(()=>{if(!carga&&vista==='players')ativar()},900)}
@@ -142,7 +143,7 @@ function aplicarFiltro(f){
  const b=el(vista==='players'?'marketFilter':'openFilter');if(!b)return false;b.click();
  if(!el('filterDialog').open)return false;
  const ligas=[...el('leagueOptions').querySelectorAll('input:not(:disabled)')];
- if(f.leagues.some(id=>!ligas.some(x=>x.value===id))){el('filterError').textContent='A disponibilidade de competições mudou. Confira os critérios.';return false}
+ if(f.leagues.some(id=>!ligas.some(x=>x.value===id))){el('filterError').textContent='A disponibilidade de competições mudou. Confira os filtros.';return false}
  for(const k of ['budget','minutes','minAge','maxAge','fresh','foot'])el(k).value=f[k];
  el('historical').checked=f.historical;el('excludeClub').checked=f.excludeClub;ligas.forEach(x=>x.checked=f.leagues.includes(x.value));
  el('customWeights').checked=f.customWeights;el('customWeights').dispatchEvent(new Event('change',{bubbles:true}));
@@ -158,7 +159,7 @@ function cliqueNoFiltro(e,b){
  else if(b.id==='resetWeights'){el('customWeights').checked=false;pesos()}
  else if(b.id==='applyFilters'){
   const f=lerFiltro(),erro=t=>{el('filterError').textContent=t};
-  if(parseBudget(f.budget)===null)erro('Informe um teto válido, por exemplo 300 mil ou 1 milhão.');
+  if(parseBudget(f.budget)===null)erro('Informe um orçamento válido, por exemplo 300 mil ou 1 milhão.');
   else if(+f.minAge>+f.maxAge)erro('A idade mínima não pode superar a máxima.');
   else if(!f.leagues.length)erro('Selecione pelo menos uma competição.');
   else{filtroPendente=f;acao=null;el('filterDialog').close();marca('filter:shell-apply');ativar()}
@@ -233,7 +234,7 @@ function ativar(){
   cortina(vazio());
   document.addEventListener('click',e=>{const n=e.target.closest('[data-nav],.halftime-brand');if(n){e.preventDefault();vista=n.dataset.nav||'board'}},opts);
  }
- if(!ficha)aviseStatus('Carregando critérios e dados completos…');
+ if(!ficha)aviseStatus('Carregando filtros e dados completos…');
  // Atribuído antes de carregar: a prioridade dos pacotes depende de haver uma ação em espera.
  carga=Promise.resolve();assumir();
  return carga=carregarMotor().then(depoisDoMotor).catch(e=>{

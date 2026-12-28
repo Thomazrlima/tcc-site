@@ -63,6 +63,8 @@ Ordenações do Campo tático (encaixe, nota geral, menor valor, diferença proj
 
 ## Como aplicar
 
+> **Aplicado.** `trocas.json` e `correcoes-sugeridas.json` já estão nas fontes da V178: `src/motor/` (motor e cópias `-v178` dos módulos) e `dist/index.html`. Os módulos antigos em `dist/` não mudaram, porque a V177 ainda é refeita deles. As entradas de `app-v177.mjs` foram ajustadas ao motor V178. As prévias saem de `scripts/v178/gerar-previas.py`. O restante desta seção é registro.
+
 ```bash
 python3 scripts/v178/aplicar-trocas.py --raiz PASTA_DO_MOTOR --so app-v177.mjs --mapa app-v177.mjs=motor.mjs
 python3 scripts/v178/aplicar-trocas.py --raiz dist --so index.html --so percentile-readout-v174.mjs --so profile-technical-v177.mjs --so club-fit.mjs
