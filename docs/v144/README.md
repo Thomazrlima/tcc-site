@@ -1,0 +1,3 @@
+# V144 — reparo estrutural de identidade e cobertura
+2 notas recuperadas, 79 posições confirmadas (2 já contempladas na V143), 1.871 métricas adicionais em 68 perfis. Validação da identidade por CBF, FotMob e Transfermarkt; homônimos e conflito de nascimento documentados no repositório acadêmico privado. QA desktop e mobile, fluxos Jogadores e Clubes. 2.388 scores, 3.136 preços, 2.996 projeções e 2.208 completos em 3.552 recortes.
+A distribuição pública contém o código, não snapshots de fontes. Para reconstrução a partir dos dados privados, forneça role-repair-v144-data.mjs gerado pelo procedimento auditado. Sem ajuste casuístico de pesos.
