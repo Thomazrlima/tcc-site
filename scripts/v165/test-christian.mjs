@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {evidence as q} from './new/christian-equivalence-v165-data.mjs';
+import {applyChristian165,christianBridgeOnly,mergeChristian165} from './new/christian-equivalence-v165.mjs';
+import {coherentDisplayRecord} from './new/current-observations.mjs';import {displayESPN160} from './new/espn-residual-v160.mjs';
+const e={espnId:q.espnId,minutes:q.providerMinutes,games:q.providerGames,goals:q.providerGoals,assists:q.providerAssists,season:2026,valid:true};
+const r={id:q.id,league:q.league,name:q.nameExpected,role:q.priorRole,macro:'meio-campista',clubIds:[q.clubId],sourceIds:q.sourceIds,minutes:q.siteMinutes,games:q.siteGames,goals:q.siteGoals,assists:null,dateOfBirth:q.dob,espnAlternate:e,season:2026,current:true};
+const raw=applyChristian165(r),shown=displayESPN160(raw,coherentDisplayRecord(raw));assert.equal(raw.role,'Left Winger');assert.equal(raw.historicalRole165,'Central Midfield');assert.equal(raw.minutes,1249);assert.equal(raw.goals,null);assert.equal(shown.minutes,1257);assert.equal(shown.goals,5);assert.equal(shown.assists,3);
+const idx={candidates:{}};for(const x of [raw,shown]){const f=christianBridgeOnly(idx,x,{mode:'general'});assert.ok(f);assert.ok(Math.abs(f.score-q.general)<1e-9);assert.equal(f.comparison,null);assert.equal(christianBridgeOnly(idx,x,{mode:'club',role:'PE'}),null);}
+let n=0;for(const v of [{id:'bad'},{name:'bad'},{league:'BRA2'},{season:2025},{role:'Centre-Forward'},{clubIds:['bad']},{sourceIds:['bad']},{dateOfBirth:'1990-01-01'},{current:false},{minutes:1257},{games:16},{goals:5},{espnAlternate:{...e,goals:4}}]){let x={...r,...v};assert.equal(applyChristian165(x),x);n++}
+for(const v of [{id:'bad'},{role:'Central Midfield'},{season:2025},{clubIds:['bad']},{sourceIds:['bad']},{dateOfBirth:'1990-01-01'},{espnAlternate:{...e,minutes:1256}},{current:false}]){assert.equal(christianBridgeOnly(idx,{...raw,...v},{mode:'general'}),null);n++}
+const m={};mergeChristian165(m,'BRA1');mergeChristian165(m,'BRA1');assert.equal(m['BRA1|658678'].length,1);assert.equal(Object.keys(m['BRA1|658678'][0].metrics).length,8);console.log({score:q.general,neg:n,observedRole:raw.role,historicalRole:raw.historicalRole165,contextGenerated:false});

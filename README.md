@@ -2,11 +2,13 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Consulta por temporada de 2020 a 2026, com cobertura técnica e financeira variável por liga. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V164, 28/12/2026)
+## Versão operacional atual (V165, 28/12/2026)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
-**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.140 valores de mercado (88,4%), 3.013 projeções (96,0% dos preços), 2.506 scores (70,4%) e 2.302 recortes com score, preço e projeção. Série A: 476/515 notas com ≥300 minutos (92,4%); Série B: 436/539 (80,9%). Uruguai permanece sem score técnico, pois a evidência não é suficiente. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
+**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.140 valores de mercado (88,4%), 3.013 projeções (96,0% dos preços), 2.508 scores (70,6%) e 2.306 recortes com score, preço e projeção. Série A: 478/515 notas com ≥300 minutos (92,8%); Série B: 436/539 (80,9%). Uruguai permanece sem score técnico, pois a evidência não é suficiente. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
+
+- [V165 — Rodinei e Christian: identificação, equivalências, testes e limites](docs/v165/README.md).
 
 - Campo tático, jogadores, clubes, comparação e dados; seletor visual com escudos, temporadas e orçamento.
 - Score geral e encaixe por função e clube, com ponderação de liga; preço e projeção separados do score.
@@ -23,7 +25,7 @@ Entre V157 e V159, foram recuperados 257 recortes brasileiros com assistência v
 
 [V161 — métricas parciais de jogadores sem nota](docs/v161/README.md): 70 recortes brasileiros de 145 sem nota e ≥300 min validados pelo censo e lista integral de aparições. 53 novos recortes técnicos, 16 existentes enriquecidos, 406 métricas acrescentadas sem sobrescrever dados existentes. Os núcleos mínimos de função continuam incompletos; nenhuma nota artificial promovida. Score, mercado e projeção mantidos.
 
-[V162 — Iago Teles, equivalência validada para ponta](docs/v162/README.md). Identidades e observação ESPN/FotMob conciliadas sem sobrescrever CBF; 13j, 1.036min, 3G/3A. Score geral estimado 55,54, não encaixe por clube, incerteza explícita. Agora 2.504/3.552 scores e 2.302 recortes com os três campos, 434/539 jogadores da Série B ≥300 min com nota. Assistências brasileiras 1.262/1.524 (82,8%).
+[V162 — Iago Teles, equivalência validada para ponta](docs/v162/README.md). Identidades e observação ESPN/FotMob conciliadas sem sobrescrever CBF; 13j, 1.036min, 3G/3A. Score geral estimado 55,54, não encaixe por clube, incerteza explícita. Agora 2.504/3.552 scores e 2.306 recortes com os três campos, 434/539 jogadores da Série B ≥300 min com nota. Assistências brasileiras 1.262/1.524 (82,8%).
 
 [V163 — Luca Sosa, score de zagueiro com métricas equivalentes](docs/v163/README.md): CBF, FotMob e ESPN conciliados com exposição própria, cinco indicadores validados na metodologia V145, média 50,19 e 240 contextos; Sport 55,27. Agora 2.505/3.552 scores, 2.303 recortes completos e 435/539 atletas da Série B com ≥300 minutos incluindo nota. Preços/projeções inalterados.
 
