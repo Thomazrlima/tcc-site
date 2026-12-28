@@ -1,0 +1,112 @@
+[
+  {
+    "name": "khellven",
+    "width": 320,
+    "scope": "FotMob|1043763|1023||26|1425",
+    "summary": 6,
+    "advanced": 17,
+    "sourceOptions": 3,
+    "parity": true,
+    "errors": []
+  },
+  {
+    "name": "khellven",
+    "width": 390,
+    "scope": "FotMob|1043763|1023||26|1425",
+    "summary": 6,
+    "advanced": 17,
+    "sourceOptions": 3,
+    "parity": true,
+    "errors": []
+  },
+  {
+    "name": "modica",
+    "width": 390,
+    "scope": "ESPN||espnclub:ARG:11972||29|2097",
+    "summary": 6,
+    "advanced": 14,
+    "sourceOptions": 2,
+    "parity": true,
+    "errors": []
+  },
+  {
+    "name": "albino",
+    "width": 390,
+    "scope": "FotMob|1204392|11449|BRA2|8|694",
+    "summary": 6,
+    "advanced": 4,
+    "sourceOptions": 0,
+    "parity": true,
+    "errors": []
+  },
+  {
+    "name": "gabriel",
+    "width": 390,
+    "scope": "ESPN||10492||18|1033",
+    "summary": 6,
+    "advanced": 20,
+    "sourceOptions": 2,
+    "parity": true,
+    "errors": []
+  },
+  {
+    "name": "khellven-2025",
+    "width": 390,
+    "scope": "FotMob|1043763|1023|BRA1-2025-full|13|983",
+    "summary": 5,
+    "advanced": 0,
+    "sourceOptions": 0,
+    "parity": true,
+    "errors": []
+  },
+  {
+    "name": "khellven",
+    "width": 1440,
+    "scope": "FotMob|1043763|1023||26|1425",
+    "summary": 6,
+    "advanced": 17,
+    "sourceOptions": 3,
+    "parity": true,
+    "errors": []
+  },
+  {
+    "name": "modica",
+    "width": 1440,
+    "scope": "ESPN||espnclub:ARG:11972||29|2097",
+    "summary": 6,
+    "advanced": 14,
+    "sourceOptions": 2,
+    "parity": true,
+    "errors": []
+  },
+  {
+    "name": "albino",
+    "width": 1440,
+    "scope": "FotMob|1204392|11449|BRA2|8|694",
+    "summary": 6,
+    "advanced": 4,
+    "sourceOptions": 0,
+    "parity": true,
+    "errors": []
+  },
+  {
+    "name": "gabriel",
+    "width": 1440,
+    "scope": "ESPN||10492||18|1033",
+    "summary": 6,
+    "advanced": 20,
+    "sourceOptions": 2,
+    "parity": true,
+    "errors": []
+  },
+  {
+    "name": "khellven-2025",
+    "width": 1440,
+    "scope": "FotMob|1043763|1023|BRA1-2025-full|13|983",
+    "summary": 5,
+    "advanced": 0,
+    "sourceOptions": 0,
+    "parity": true,
+    "errors": []
+  }
+]

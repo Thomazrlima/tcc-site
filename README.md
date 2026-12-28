@@ -2,11 +2,13 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Consulta por temporada de 2020 a 2026, com cobertura técnica e financeira variável por liga. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V176, 28/12/2026)
+## Versão operacional atual (V177, 28/12/2026)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
 **Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.140 valores de mercado (88,4%), 3.013 projeções (96,0% dos preços), 2.511 scores (70,7%) e 2.309 recortes com score, preço e projeção. Série A: 478/515 notas com ≥300 minutos (92,8%); Série B: 439/539 (81,4%). Uruguai permanece sem score técnico, pois a evidência não é suficiente. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
+
+- [V177 — paridade das estatísticas](docs/v177/README.md): mesma fonte e exposição no cartão resumido/avançado, métricas complementares sem repetição.
 
 - [V176 — alinhamento da ajuda dos percentis](docs/v176/README.md): correção visual sem alteração do motor V175.
 
