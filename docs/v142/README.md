@@ -1,0 +1,14 @@
+# V142 — recuperação brasileira, 28/12/2026
+Teste em runtime e QA aprovados; pacote de hospedagem V142 preparado, publicação separada. Os 8 novos scores usam exatamente a metodologia de produção anterior, não a calibração experimental. Sete goleiros Série A e um lateral Série B. A/B: 409/750 e 385/774; entre ≥600min: 408/426 e 383/435. Total 2.386 scores (+8), 3.136 preços (+1), 2.995 projeções (+1), 2.206 recortes completos (+7); 137 score sem preço, 887 preço sem score, 43 score+preço sem projeção.
+
+## Causas estruturais
+1. Goleiros: rankings com cobertura limitada e métricas ofensivas raras, o teste de 3 overlaps do perfil impedia publicação mesmo com o ID correto. Quatro jogadores passaram com identidade CBF/FotMob, clube/competição/temporada/partidas e taxas coerentes, e três totais ESPN (defesas, gols sofridos, clean sheets) iguais. Outros três recuperados por validação de três ou mais observações entre rankings e perfil FotMob (incluindo contagens explícitas de cartões/clean sheets), conforme regra já usada na Série B. Para estes últimos, as divergências ESPN de partidas/defesas foram mantidas em separado; nunca concatenadas ao vetor técnico.
+2. Thalys: sem clube primário no perfil atual, porém súmula oficial com ID CBF e nome, clube com DOB, Transfermarkt e FotMob com identidade corroborada, carreira 2026 Série B único clube/12 jogos/891 min, perfil e ranking com 5 overlaps. 100% cobertura das métricas elegíveis, função FB. Avaliação €300.000 em 19/05/2026 e projeção €295.000 pelo modelo financeiro validado para Série B. Raul: fonte TM confirma €400.000 em 26/05/2026, que já consta depois da camada de preço; não foi contado como novo preço.
+3. Kauan permanece sem preço observado: [perfil Transfermarkt](https://www.transfermarkt.com.br/kauan/profil/spieler/1094530) sem avaliação, plantel e histórico local sem preço. Não imputar preço como se fosse observado.
+
+Pré V142, 663 recortes A/B tinham <600min (5 zero, 465 entre 1–299, 102 de 300–449, 91 de 450–599). Só 3 tinham score (exposição FotMob limítrofe), muito mais do que as 78 lacunas ≥600. Pós V142 restam 70 lacunas ≥600 (18 A/52 B). É necessário testar recalibração da exposição e cobertura de métricas, não confundir ausência de ID com falta de amostra. V142 preserva todos os scores anteriores. A base uruguaia permanece sem score técnico validado.
+
+## Testes
+5.224 percentis congelados e 299 contextos BRA1, 5.017 e 285 BRA2 reproduzidos. Teste integral 3.552 recortes, UI desktop lista e ficha do goleiro, mobile 390px sem overflow e sem erro JS. Oito novos scores conferidos pelo índice; os sete com preço e projeção completam os recortes. Registros detalhados e módulo com dados permanecem no TCC privado. Nenhuma página HTML de terceiro redistribuída. 
+
+O código público depende do arquivo de entrada privada `market-paired-v142-data.mjs` e `score-recovery-v142.json` no TCC privado; bundles hospedados não copiados neste repositório público.
