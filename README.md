@@ -2,11 +2,11 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Consulta por temporada de 2020 a 2026, com cobertura técnica e financeira variável por liga. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V156, 28/12/2026)
+## Versão operacional atual (V159, 28/12/2026)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
-**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.140 valores de mercado (88,4%), 3.013 projeções (96,0% dos preços), 2.501 scores (70,4%) e 2.301 recortes com score, preço e projeção. Série A: 476/515 notas com ≥300 minutos (92,4%); Série B: 431/539 (80,0%). Uruguai permanece sem score técnico, pois a evidência não é suficiente. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
+**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.140 valores de mercado (88,4%), 3.013 projeções (96,0% dos preços), 2.503 scores (70,4%) e 2.301 recortes com score, preço e projeção. Série A: 476/515 notas com ≥300 minutos (92,4%); Série B: 433/539 (80,3%). Uruguai permanece sem score técnico, pois a evidência não é suficiente. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
 
 - Campo tático, jogadores, clubes, comparação e dados; seletor visual com escudos, temporadas e orçamento.
 - Score geral e encaixe por função e clube, com ponderação de liga; preço e projeção separados do score.
@@ -14,6 +14,10 @@ Aplicação de triagem, não ferramenta de negociação nem recomendação defin
 - Fontes: FotMob, ESPN, CBF e Transfermarkt. Nenhum dado ausente é inventado. Projeção até junho de 2027 condicionada à qualidade da referência disponível.
 
 V156 abre a aba Dados a partir de HTML real capturado e validado para a versão, com o motor integral para ações interativas. [Desempenho](docs/v156/README.md) · [Auditoria histórica e correção da Colômbia 2025](docs/v155/README.md) · [Otimização V154](docs/v154/README.md) · [Cinco laterais recuperados via ESPN](docs/v153/README.md). Documentação científica no repositório acadêmico privado.
+
+- [Contagens verificadas e contextualização V157](docs/v157/README.md), [V158](docs/v158/README.md) e [V159](docs/v159/README.md).
+
+Entre V157 e V159, foram recuperados 257 recortes brasileiros com assistência visível até então ausente (985 → 1.242/1.524; 81,5%), 968 campos de contagem novos nas três etapas e 312 campos técnicos adicionais. A V159 contabiliza corretamente dois clubes na mesma liga/temporada sem duplicação e introduz oito perfis de encaixe, dos quais apenas um adiciona nota ao universo. Não há score uruguaio comparável; os dados faltantes não são zeros.
 
 O código é público; bases derivadas extensas e arquivos detalhados permanecem no acervo acadêmico/artefato publicado. Veja [V133](docs/v133/README.md) e [V134](docs/v134/README.md).
 
