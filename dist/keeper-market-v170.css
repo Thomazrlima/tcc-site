@@ -1,0 +1,9 @@
+/* Only the homogeneous current-goalkeeper table: two wider statistic columns. */
+@media(min-width:761px){
+ #marketResults>table.keeper-market-table :is(th,td):nth-child(2){width:14%}
+ #marketResults>table.keeper-market-table :is(th,td):nth-child(3){width:7%}
+ #marketResults>table.keeper-market-table :is(th,td):nth-child(7){width:5%;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+ #marketResults>table.keeper-market-table :is(th,td):nth-child(8){width:6%;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+ #marketResults>table.keeper-market-table :is(th,td):nth-child(11){width:13%}
+ #marketResults>table.keeper-market-table th:nth-child(7),#marketResults>table.keeper-market-table th:nth-child(8){font-size:9.5px;letter-spacing:0}
+}
