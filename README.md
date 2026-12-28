@@ -189,3 +189,8 @@ A versão ativa mantém a lógica e o limiar de V126 sem selo separado no cartã
 - Na consulta, de 2.167 notas, 2.109 têm gols visíveis e 2.124 assistências; somente 94 continuam com uma ou ambas as contagens ausentes na linha principal. Com a alternativa separada, 2.110 com gols e 2.158 com assistências. 23 sem evidência nova permanecem nulos. Não foram geradas contagens artificiais.
 - Alef Manga: CBF 28 jogos/1.767 min; consulta FotMob anual 28 jogos/1.769 min/5 gols/3 assistências, fonte identificada. Nenhum minuto ou estatística oficial foi sobrescrito; filtros e score usam a base primária. CSV acompanha a visualização e registra fonte.
 - Testes dos 716 registros, 13.358 negativos, 10.098 overlaps entre campos da fonte sem divergência. [Auditoria técnica](docs/v131/).
+
+
+### V140–V141 — recuperação técnica e financeira
+
+- V140: 2.378 scores em 3.552 recortes, 3.093 preços, 2.951 projeções; sete notas nacionais recuperadas e identificação por fontes independentes. V141: 3.135 preços, 2.994 projeções, 2.199 recortes completos. 42 novos preços e 43 novas projeções; score inalterado. Consulte [auditoria V141](docs/v141/README.md). Dados e snapshots detalhados versionados no TCC privado; não há redistribuição desses datasets neste repositório.
