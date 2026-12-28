@@ -1,0 +1,18 @@
+# V157 — nota, posição observada e contagens de 26 atletas
+
+28/12/2026. Continuação da cobertura das Séries A e B, sem nova coleta externa.
+
+## Nota de Jhonny (América-MG)
+Identidade CBF 548446/FotMob 1459748, nascimento 16/04/2002, mesmo clube e competição. CBF: 11 jogos/747 minutos/0 gol; FotMob: 11 jogos/748 minutos/0 gol/0 assistência. O perfil já tinha cadastro de lateral direito na V156; a lista integral das 11 aparições confirmou o papel informado na escalação em 9 (722 dos 748 minutos associados às aparições, **não** rastreamento por posição). Em 2 aparições o papel listado está indisponível. A nota foi recuperada, não imputada. O ativo não tem valor de mercado verificado; permanece fora das recomendações com teto definido e não recebe projeção.
+
+- Mesma fórmula de lateral e referência congelada dos pares de ≥900 minutos da V151, 100% de cobertura dos grupos essenciais, 6 métricas concordantes com a classificação da fonte (gols, xG, assistências, xA, chances, grandes chances), tolerâncias já aprovadas.
+- Nota geral 18,8741; encaixe Sport 20,32, cálculo de 242 contextos com igualdade ao agregado. 36 métricas técnicas observadas nessa ficha; não equivale a desempenho futuro comprovado.
+- A posição na ficha mostra explicitamente 9/11 aparições. CBF preserva os 747 minutos; a seção técnica informa os 748 minutos da fonte técnica. Zero de assistência, 3 finalizações e 1 no alvo foram observados, não imputados.
+
+## Contagens reais da lista completa de aparições
+26 vínculos previamente verificados por CBF, FotMob, identificador persistente, DOB, clube, ano/liga, jogos e gols; recuperar as contagens efetivamente registradas no cache. Lista completa e sem duplicatas conforme o hash das evidências, soma de minutos coincide com o provedor e difere no máximo 10 minutos da CBF; não substituir minutagem oficial. 26 assistências, 26 amarelos, 26 vermelhos, 1 finalização e 1 finalização no alvo preenchidos (80 campos, nenhum overwrite de valor previamente conhecido), além de 36 métricas da ficha de Jhonny. Sete atletas deram assistências: Diego Caito 2, Márcio Silva 1, Julimar 1, Ian Luccas 2, Claudinho 1, Iury Castilho 1 e Walter Clar 1; nos demais, zero está efetivamente registrado nas aparições. 16 recortes B e 10 A. Cartões são contagens divulgadas pelo provedor nas partidas, não uma estimativa. Não somar partidas de outra competição.
+
+## Cobertura e teste
+V156: 2.501 notas; V157: **2.502** (Série B 432/774, 432/539 com ≥300 minutos). Preço 3.140, projeção 3.013 e completos 2.301, todos preservados. A lacuna de 147 recortes brasileiros ≥300 passa a 146, dos quais 21 ≥900. Correção da auditoria V156: a reprodução simplificada indicava 34 posições ausentes; ao instrumentar o aplicativo integral, três já possuíam cadastro (Yago Souza, André Luiz e Jhonny). Portanto 31 sem função específica efetivamente exibida, não 34; a atualização de Jhonny fortalece o tipo de evidência, não aumenta artificialmente cobertura de posições. Os outros dois perfis têm dados técnicos da primeira competição de outro país/temporada, não utilizáveis na Série B.
+
+Reprodução local: audit.py, candidate.py, ledger.py, patch.py, script audit-live.py e test-position.mjs. Testados 242 contextos, 10 negativos no vínculo Jhonny, 208 condições negativas de contagens, preservação de valores conhecidos, recorte de elenco, 390/1440 px ficha e assistência, quatro perfis positivos, 320/390/1440 cache e fallback, sem erros de layout. Snapshot da V156 reconstruído com KPIs reais da V157 e busca filtrada. Nenhum mapa de rastreamento, score, preço ou vínculo inventado. As lacunas restantes de estatística avançada seguem dependentes de fonte autorizada e escopo compatível.
