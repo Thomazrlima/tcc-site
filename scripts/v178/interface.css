@@ -64,7 +64,8 @@ html[data-boot]:not([data-boot=board]) .boot-list{display:grid;gap:14px}
 .boot-error .boot-fail{max-height:none;margin:0 0 14px;padding:12px 14px;border:1px solid #a65b45;border-radius:10px;background:#2a211f;opacity:1;visibility:visible;animation:none}
 .boot-error :is(.boot-grid,.boot-list){animation:none}
 .boot-retry,.ui-retry{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;box-sizing:border-box;border:0;border-radius:8px;background:var(--accent);color:#17191d;font:700 14px/1.2 var(--font);text-decoration:none;cursor:pointer}
-.ui-retry{margin-left:12px}
+.ui-retry,.ui-undo{margin-left:12px}
+.ui-undo{min-height:44px;margin-block:-8px;padding:0 10px;border:0;background:none;color:var(--light);font:700 14px/1.2 var(--font);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 @keyframes boot-slow{to{max-height:400px;margin:0 0 14px;padding:12px 14px;border:1px solid #454c59;border-radius:10px;background:#242830;opacity:1;visibility:visible}}
 @media(min-width:1101px){.boot-field{width:min(100%,415px)}}
 @media(max-width:1100px){.boot-grid{gap:13px}}

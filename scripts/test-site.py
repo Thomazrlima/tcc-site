@@ -2,10 +2,16 @@
 """Abre o site montado num navegador e percorre o caminho principal. Exige playwright."""
 import functools
 import http.server
+import sys
 import threading
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "v178"))
+from importlib import import_module
+
+defeitos = import_module("testar-defeitos")
 
 SITE = Path(__file__).resolve().parents[1] / ".halftime-build" / "site"
 VISIBLE = "s => [...document.querySelectorAll(s)].some(e => e.offsetParent)"
@@ -40,7 +46,8 @@ with sync_playwright() as p:
     for view in ("clubs", "compare", "sources", "board"):
         page.click(f"[data-nav={view}]")
         page.wait_for_function(VISIBLE, arg=f"#{view}", timeout=60000)
+    defeitos.conferir(page)
     browser.close()
 
 assert not problems, "\n".join(problems)
-print(f"Site ok: abertura, jogadores, ficha de {expected}, clubes, comparação e dados")
+print(f"Site ok: abertura, jogadores, ficha de {expected}, clubes, comparação, dados e defeitos da auditoria")
