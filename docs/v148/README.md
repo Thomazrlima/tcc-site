@@ -1,0 +1,2 @@
+# V148
+Limiar descritivo opcional de 300 min (padrão 450), 48 novas notas brasileiras e 2 internacionais com métricas observadas e identidade verificada. 43 perfis técnicos, 1.411 campos, 54 posições verificados. 20.812 contextos reproduzidos, QA desktop/mobile. 2.483 scores; 2.276 recortes completos de 3.552. O teste temporal 300–449 min foi limitado (30 pares/15 atletas, sem Brasil), tooltip explica a limitação. Modelo e evidências no TCC privado.
