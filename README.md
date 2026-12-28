@@ -2,11 +2,11 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V139)
+## Versão operacional atual (V140)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
-**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.092 valores de mercado, 2.951 projeções (95,44% dos preços), 2.371 scores. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
+**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.093 valores de mercado, 2.951 projeções (95,41% dos preços), 2.378 scores. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
 
 - Campo tático, jogadores, clubes, comparação e dados; seletor visual com escudos, temporadas e orçamento.
 - Score geral e encaixe por função e clube, com ponderação de liga; preço e projeção separados do score.
@@ -24,6 +24,8 @@ O código é público; bases derivadas extensas e arquivos detalhados permanecem
 - V138: entrega rápida da primeira tela e busca padrão, com snapshots gerados pelo motor real. O shell e os dados derivados permanecem no host e acervo privado; o gerador e testes estão em `docs/v138/`. Preferências não padrão e ações avançadas carregam o motor completo.
 
 - V139: cache de retorno por versão e preferências, 38 notas gerais de temporada, 38 avaliações e 45 projeções adicionais; 2.150 recortes completos. As fontes e dados derivados permanecem no TCC privado. Veja [V139](docs/v139/README.md).
+
+- V140: mais sete scores brasileiros, oito recortes de estatísticas resumidas recuperados com fonte coerente, 2.156 recortes completos; correção de identidade/mercado, cache reconstruído e QA mobile 390px. O motor e dados derivados (score-recovery-v140.json, season-general-v140.json, market-scout-v140.mjs e season-display-v140.mjs) permanecem no Site publicado e no repositório acadêmico privado, junto das evidências; restaure-os para executar o código público. Veja [V140](docs/v140/README.md).
 
 ## Histórico de releases
 
