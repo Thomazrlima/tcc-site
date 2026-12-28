@@ -1,0 +1,52 @@
+{
+  "BRA1": {
+    "n": 750,
+    "metrics": {
+      "assists": {
+        "before": 529,
+        "after": 622
+      },
+      "yellows": {
+        "before": 517,
+        "after": 584
+      },
+      "reds": {
+        "before": 517,
+        "after": 584
+      },
+      "shots": {
+        "before": 469,
+        "after": 520
+      },
+      "shotsOnTarget": {
+        "before": 469,
+        "after": 505
+      }
+    }
+  },
+  "BRA2": {
+    "n": 774,
+    "metrics": {
+      "assists": {
+        "before": 456,
+        "after": 572
+      },
+      "yellows": {
+        "before": 264,
+        "after": 369
+      },
+      "reds": {
+        "before": 264,
+        "after": 369
+      },
+      "shots": {
+        "before": 355,
+        "after": 405
+      },
+      "shotsOnTarget": {
+        "before": 354,
+        "after": 393
+      }
+    }
+  }
+}
