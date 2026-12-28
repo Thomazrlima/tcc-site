@@ -2,11 +2,11 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V135)
+## Versão operacional atual (V136)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
-**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.054 valores de mercado, 2.884 projeções (94,43% dos preços), 2.167 scores. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
+**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.054 valores de mercado, 2.906 projeções (95,15% dos preços), 2.255 scores. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
 
 - Campo tático, jogadores, clubes, comparação e dados; seletor visual com escudos, temporadas e orçamento.
 - Score geral e encaixe por função e clube, com ponderação de liga; preço e projeção separados do score.
@@ -16,6 +16,8 @@ Aplicação de triagem, não ferramenta de negociação nem recomendação defin
 O código é público; bases derivadas extensas e arquivos detalhados permanecem no acervo acadêmico/artefato publicado. Veja [V133](docs/v133/README.md) e [V134](docs/v134/README.md).
 
 - V135: ordenação por lucro projetado, painel Dados atualizado no runtime, cores de score consistentes e compactação histórica sem perda. Veja [V135](docs/v135/README.md).
+
+- V136: recuperação de 88 scores e 22 projeções verificadas; 2.018 recortes com score, preço e projeção. Carga inicial em 3 pacotes gzip, com fallback para arquivos originais. Veja [V136](docs/v136/README.md).
 
 ## Histórico de releases
 
