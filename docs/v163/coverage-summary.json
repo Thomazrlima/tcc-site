@@ -1,0 +1,92 @@
+[
+  {
+    "league": "Brasileirão Série A",
+    "n": 750,
+    "price": 674,
+    "score": 476,
+    "proj": 657,
+    "minutes": 746,
+    "paired": 462
+  },
+  {
+    "league": "Brasileirão Série B",
+    "n": 774,
+    "price": 571,
+    "score": 435,
+    "proj": 504,
+    "minutes": 773,
+    "paired": 360
+  },
+  {
+    "league": "Liga Profesional · Argentina",
+    "n": 402,
+    "price": 387,
+    "score": 377,
+    "proj": 386,
+    "minutes": 402,
+    "paired": 362
+  },
+  {
+    "league": "Liga MX · México",
+    "n": 266,
+    "price": 263,
+    "score": 250,
+    "proj": 261,
+    "minutes": 266,
+    "paired": 245
+  },
+  {
+    "league": "Primera A · Colômbia",
+    "n": 257,
+    "price": 246,
+    "score": 242,
+    "proj": 245,
+    "minutes": 257,
+    "paired": 230
+  },
+  {
+    "league": "Primera División · Uruguai",
+    "n": 363,
+    "price": 326,
+    "score": 0,
+    "proj": 301,
+    "minutes": 351,
+    "paired": 0
+  },
+  {
+    "league": "Primera División · Chile",
+    "n": 194,
+    "price": 182,
+    "score": 187,
+    "proj": 179,
+    "minutes": 194,
+    "paired": 172
+  },
+  {
+    "league": "LigaPro · Equador",
+    "n": 178,
+    "price": 167,
+    "score": 178,
+    "proj": 166,
+    "minutes": 178,
+    "paired": 166
+  },
+  {
+    "league": "Liga 1 · Peru",
+    "n": 213,
+    "price": 197,
+    "score": 205,
+    "proj": 195,
+    "minutes": 213,
+    "paired": 187
+  },
+  {
+    "league": "Primera División · Bolívia",
+    "n": 155,
+    "price": 127,
+    "score": 155,
+    "proj": 119,
+    "minutes": 155,
+    "paired": 119
+  }
+]
