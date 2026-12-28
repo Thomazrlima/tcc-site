@@ -1,0 +1,16 @@
+# V162 — Iago Teles: resolução de identidade e nota geral por equivalência
+
+28/12/2026. A prioridade é recuperar notas sem reduzir a régua artificialmente. Esta é uma nota geral **estimada por equivalência**, baseada em cinco percentis ofensivos efetivamente observados; **não é encaixe por clube**, nem substitui a nota contextual completa. O método predefinido em equivalencia-parcial-v161 passou para pontas ≥900 min: treino 101 recortes de 2025, 77 testes de 2026 em IDs disjuntos, MAE 6,98 vs 11,16 média por função/liga, rho 0,803, viés -1,05, IC95% diferença de MAE [-5,84; -2,56]; A 43 e B34. Sensibilidade de todo o provedor 81 testes (MAE6,78); a nota estima a métrica operacional, não desempenho futuro. As faixas menores, CF e AM não passaram.
+
+## Vínculo e recorte
+Iago Teles da Silva: CBF 442914, TM 900196, FM 1340807, ESPN 320082. DOB 30/06/2000 verificado no cadastro CBF/TM preservado, FotMob e ESPN (elenco histórico de 2023 e endpoint de atleta 2026). ESPN 17333 = Londrina (clube 1693), FotMob 298660 = Londrina, temporada Série B 2026. A lista completa do provedor, 13 aparições, 1.036 minutos, 3 gols e 3 assistências, coincide com ESPN Core; todas 13 aparições registradas como ponta-esquerda. O registro oficial CBF, 13j/1.030min/2G, **não é sobrescrito**: a ficha exibe uma observação ESPN coerente de 13j/1.036min/3G/3A, com a diferença explicada no auxílio da nota. Não fundir contagens de fontes.
+
+## Cálculo e incerteza
+Percentis da referência congelada Série B/ponta ≥900: gols 79,73; xG 62,61; assistências 93,24; xA 59,01; chances 77,03. Aplicar o modelo Ridge de equivalência congelado em V161, sem ajustar ao atleta: **55,54**. A checagem com modelo independente ESPN W (9 métricas, 21 treino/22 teste, MAE6,42) estima 65,54; divergência 10,01 pontos, compatível com incerteza de reconstrução. Não fazer média entre modelos nem escolher a nota maior. O auxílio declara a divergência, e a interface apresenta apenas a nota principal.
+
+Preço observado €300 mil (19/05/2026), projeção mediana €305 mil (modelo financeiro prévio, não recalculado por este score). A estimativa financeira é grandeza distinta. Sem score contextual, não aparece como candidato classificado por encaixe. A ficha pode exibir 9 métricas FotMob observadas, complementadas pelas estatísticas ESPN verificadas (41 finalizações, 16 certas, 7,32% conversão, 81,67% acerto de passes, etc.). O painel avançado usa o recorte ESPN já verificado e apenas os indicadores FotMob faltantes em bloco separado; também corrige a seleção para os 19 recortes ESPN V160 sem duplicação de métricas ou mudança de dados.
+
+## QA e impacto
+26 negativos de identidade, escopo, função e observação; nenhuma nota contextual gerada. Ficha e modo avançado 390/1440, cache/fallback 320/390/1440, motores e 1.524 registros CBF preservados. Só um registro muda a exibição de contagens. 1.262/1.524 assistências conhecidas, 667 A e 595 B; 262 faltantes. KPIs 3.552 recortes, 3.140 preços, 3.013 projeções, **2.504 notas** e 2.302 recortes completos. Série A 476/515 ≥300 (92,4%); Série B 434/539 (80,5%); restam 144 Brasil ≥300 sem nota, 20 ≥900. Nenhuma flexibilização de gate para outros atletas.
+
+Reprodução: candidate.py, patch.py, test.mjs e artefatos agregados da equivalência V161. Hashes da fonte preservados em derived.json; HTML e respostas brutas não são redistribuídos.
