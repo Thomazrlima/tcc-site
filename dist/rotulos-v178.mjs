@@ -24,3 +24,5 @@ export function fontePt(v){
 export const contagem=(n,um,varios)=>n+' '+(n===1?um:varios);
 /** Percentil em linguagem de futebol: 90 → "melhor que 90%". */
 export const melhorQue=x=>!Number.isFinite(x)?'—':x<1?'entre os últimos':'melhor que '+Math.min(99,Math.round(x))+'%';
+/** O mesmo para medidas em que ter mais não é ser melhor (faltas, gols sofridos, números do clube). */
+export const maisQue=x=>!Number.isFinite(x)?'—':x<1?'entre os menores':'mais que '+Math.min(99,Math.round(x))+'%';

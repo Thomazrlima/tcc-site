@@ -19,7 +19,7 @@ export function lerLinha(botao){
  const nota=linha.querySelector('.score-trigger');
  if(nota){r.nota=(texto(nota.querySelector('span')).match(/\d+(?:[.,]\d+)?/)||[''])[0];r.faixa=nota.dataset.scoreBand||'';r.rotuloNota=texto(nota.querySelector(':scope > small'))}
  if(linha.matches('tr')){
-  r.posicao=texto(linha.cells[2]);
+  r.posicao=texto(linha.cells[2].firstChild);
   for(const c of linha.querySelectorAll('td[data-label]')){
    const k=c.dataset.label;
    if(ROTULOS[k])r.numeros[ROTULOS[k]]=texto(c);

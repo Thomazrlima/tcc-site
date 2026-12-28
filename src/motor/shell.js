@@ -1,7 +1,7 @@
 // Shell da V178. Mostra as telas prontas, responde ao primeiro toque e só então dá a vez ao motor.
 // Reconstruído de scripts/v156/entry.js + docs/v169/patch-shell.py e conferido com o shell-v177 minificado.
 import clean from 'dompurify';
-import {parseBudget,formatBudget} from '../../dist/budget-format.mjs';
+import {parseBudget,formatBudget} from './budget-format-v178.mjs';
 import {lerLinha,esqueleto,aviso,htmlPronta,adiantarPronta,chaveFicha} from './ficha.mjs';
 import {adiantarFicha,economia} from './busca.mjs';
 import {BUILD,PACOTES,FICHAS,TELAS,BUSCA} from 'motor:dados'; // gerado por scripts/build-motor.mjs
@@ -105,7 +105,7 @@ async function retomarPrancheta(key){
 }
 
 /* ---------- busca por nome ---------- */
-let indice,pedidoIndice,tabela;
+let indice,pedidoIndice,tabela,esperaBusca;
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 function carregarBusca(){
  pedidoIndice??=embutido(BUSCA).then(rs=>{indice=rs;if(!carga&&(el('playerSearch').value||el('uiFeedback').textContent))buscarNome()}).catch(()=>{if(!carga)ativar()});
@@ -122,6 +122,9 @@ function buscarNome(){
   alvo.querySelector('tbody').innerHTML=rs.slice(0,25).map(r=>r[2]).join('');
   alvo.querySelector('.market-cards').innerHTML=rs.slice(0,25).map(r=>r[3]).join('');
  }else alvo.innerHTML='<div class="empty-result">Nenhum jogador atende aos critérios.</div>';
+ // A prévia só conhece quem passa nos filtros; o motor procura no resto da base assim que a digitação para.
+ clearTimeout(esperaBusca);alvo.querySelector('.fora-filtros')?.remove();
+ if(q.length>=3){alvo.insertAdjacentHTML('beforeend','<p class="fora-filtros">Procurando também fora dos filtros…</p>');esperaBusca=setTimeout(()=>{if(!carga&&vista==='players')ativar()},900)}
  marca('search:ready');
 }
 
@@ -134,13 +137,13 @@ function abrirFiltro(){
  const d=el('filterDialog');d.innerHTML=telaFiltro;el('budget').value=el('boardBudget').value;el('advancedFilters').open=false;el('filterError').textContent='';
  contarLigas();marcarAtalhos();d.showModal();marca('filter:shell-open');return true;
 }
-const lerFiltro=()=>({budget:el('budget').value,minutes:el('minutes').value,minAge:el('minAge').value,maxAge:el('maxAge').value,fresh:el('fresh').value,historical:el('historical').checked,excludeClub:el('excludeClub').checked,customWeights:el('customWeights').checked,weights:[0,1,2].map(i=>el('w'+i).value),leagues:[...el('leagueOptions').querySelectorAll('input:checked:not(:disabled)')].map(x=>x.value)});
+const lerFiltro=()=>({budget:el('budget').value,minutes:el('minutes').value,minAge:el('minAge').value,maxAge:el('maxAge').value,fresh:el('fresh').value,foot:el('foot').value,historical:el('historical').checked,excludeClub:el('excludeClub').checked,customWeights:el('customWeights').checked,weights:[0,1,2].map(i=>el('w'+i).value),leagues:[...el('leagueOptions').querySelectorAll('input:checked:not(:disabled)')].map(x=>x.value)});
 function aplicarFiltro(f){
  const b=el(vista==='players'?'marketFilter':'openFilter');if(!b)return false;b.click();
  if(!el('filterDialog').open)return false;
  const ligas=[...el('leagueOptions').querySelectorAll('input:not(:disabled)')];
  if(f.leagues.some(id=>!ligas.some(x=>x.value===id))){el('filterError').textContent='A disponibilidade de competições mudou. Confira os critérios.';return false}
- for(const k of ['budget','minutes','minAge','maxAge','fresh'])el(k).value=f[k];
+ for(const k of ['budget','minutes','minAge','maxAge','fresh','foot'])el(k).value=f[k];
  el('historical').checked=f.historical;el('excludeClub').checked=f.excludeClub;ligas.forEach(x=>x.checked=f.leagues.includes(x.value));
  el('customWeights').checked=f.customWeights;el('customWeights').dispatchEvent(new Event('change',{bubbles:true}));
  if(f.customWeights)f.weights.forEach((v,i)=>{el('w'+i).value=v;el('w'+i).dispatchEvent(new Event('input',{bubbles:true}))});
