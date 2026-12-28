@@ -1,0 +1,22 @@
+{
+  "rawRecords": 3552,
+  "score": 2511,
+  "goalkeepers": 185,
+  "gkWithSavesP90": 148,
+  "gkWithPct": 124,
+  "both": 124,
+  "sources": {
+    "ESPN": 95,
+    "null": 37,
+    "FotMob": 53
+  },
+  "byLeague": {
+    "BRA2": 37,
+    "BRA1": 46,
+    "ARG": 27,
+    "CLPD": 2,
+    "PER1": 4,
+    "MEX1": 17,
+    "COL1": 15
+  }
+}
