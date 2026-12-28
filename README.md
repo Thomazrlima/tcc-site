@@ -2,6 +2,21 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Consulta por temporada de 2020 a 2026, com cobertura técnica e financeira variável por liga. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
+## Build local reproduzível (V177)
+
+O GitHub público contém somente parte de `dist/`: não sirva esta pasta diretamente para testar a V177. O artefato privado integral contém **3.410 arquivos**, inclui todos os módulos de inicialização, motores e dados derivados e foi restaurado da publicação. A reconstrução não depende do host nem coleta bases novas.
+
+Com Node.js 18+, Python 3.9+ e o ZIP autorizado `Halftime-V177-dist.zip` na raiz do checkout (ou `HALFTIME_RELEASE_ZIP` apontando para o arquivo), execute:
+
+```bash
+npm run build
+npm run build:verify
+npm run test:runtime
+npm run dev
+```
+
+O build valida o SHA-256 do ZIP, o manifesto e todos os arquivos; serve `.halftime-build/v177/dist` em http://127.0.0.1:8080. Sem o pacote, a operação falha explicitamente. A alteração de fontes públicas pode ser testada por `npm run dev:overlay`. Veja o [guia completo de build e desenvolvimento](docs/v177/BUILD.md), inclusive WSL/Linux para os arquivos históricos. Não envie a base ou o artefato para o Git público.
+
 ## Versão operacional atual (V177, 28/12/2026)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
@@ -81,7 +96,7 @@ O código é público; bases derivadas extensas e arquivos detalhados permanecem
 
 V123 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.798 atletas vinculados de 2.882 atletas únicos na coorte técnica (62,4%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.427 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
 
-Para executar a cópia do site, sirva o diretório `dist` por HTTP (por exemplo, `python -m http.server 8080 --directory dist`). A integração usa `dist/fotmob-ranking-v108.mjs` e `dist/fotmob-ranking-index-v115.json`; o código está separado dos conjuntos acadêmicos privados. Confira [QA responsivo](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/qa-responsive-v108.html) e [registro V108](docs/QA-V108.md), [universo V115](docs/full-universe-v115.json) e [auditoria de sensibilidade](docs/SENSIBILIDADE-V110.md).
+Para executar uma cópia histórica completa da V123 com os insumos daquela versão, sirva o respectivo diretório `dist` por HTTP. Para a V177 atual, use o build reproduzível descrito no início deste README. A integração usa `dist/fotmob-ranking-v108.mjs` e `dist/fotmob-ranking-index-v115.json`; o código está separado dos conjuntos acadêmicos privados. Confira [QA responsivo](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/qa-responsive-v108.html) e [registro V108](docs/QA-V108.md), [universo V115](docs/full-universe-v115.json) e [auditoria de sensibilidade](docs/SENSIBILIDADE-V110.md).
 
 
 ## Fluxo real da aplicação (V119)

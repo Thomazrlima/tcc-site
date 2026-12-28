@@ -19,3 +19,8 @@ node_modules/
 *.csv.gz
 *.jsonl
 *.parquet
+
+# Reprodutibilidade V177: arquivo privado e resultados nunca entram no Git público.
+/.halftime-cache/
+/.halftime-build/
+/Halftime-V177-dist.zip
