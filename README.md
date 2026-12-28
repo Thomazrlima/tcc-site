@@ -1,17 +1,19 @@
 # Halftime — Inteligência de mercado no futebol
 
-Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
+Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Consulta por temporada de 2020 a 2026, com cobertura técnica e financeira variável por liga. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V140)
+## Versão operacional atual (V156, 28/12/2026)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
-**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.093 valores de mercado, 2.951 projeções (95,41% dos preços), 2.378 scores. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
+**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.140 valores de mercado (88,4%), 3.013 projeções (96,0% dos preços), 2.501 scores (70,4%) e 2.301 recortes com score, preço e projeção. Série A: 476/515 notas com ≥300 minutos (92,4%); Série B: 431/539 (80,0%). Uruguai permanece sem score técnico, pois a evidência não é suficiente. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
 
 - Campo tático, jogadores, clubes, comparação e dados; seletor visual com escudos, temporadas e orçamento.
 - Score geral e encaixe por função e clube, com ponderação de liga; preço e projeção separados do score.
 - Ficha com métricas resumidas e avançadas no mesmo painel. Recuperação verificável de 437 recortes técnicos e enriquecimento de 63; dados detalhados carregados por fragmentos.
 - Fontes: FotMob, ESPN, CBF e Transfermarkt. Nenhum dado ausente é inventado. Projeção até junho de 2027 condicionada à qualidade da referência disponível.
+
+V156 abre a aba Dados a partir de HTML real capturado e validado para a versão, com o motor integral para ações interativas. [Desempenho](docs/v156/README.md) · [Auditoria histórica e correção da Colômbia 2025](docs/v155/README.md) · [Otimização V154](docs/v154/README.md) · [Cinco laterais recuperados via ESPN](docs/v153/README.md). Documentação científica no repositório acadêmico privado.
 
 O código é público; bases derivadas extensas e arquivos detalhados permanecem no acervo acadêmico/artefato publicado. Veja [V133](docs/v133/README.md) e [V134](docs/v134/README.md).
 
