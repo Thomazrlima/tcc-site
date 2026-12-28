@@ -1,0 +1,361 @@
+{
+  "900": {
+    "CF": {
+      "nTrain": 10,
+      "nTest": 32,
+      "features": [
+        "totalGoals",
+        "shotsOnTarget",
+        "totalShots",
+        "goalAssists",
+        "shotAssists",
+        "attemptsInBox",
+        "conversion",
+        "shotSuccess",
+        "passSuccess",
+        "foulsSuffered"
+      ],
+      "alpha": 10,
+      "CV2025": {
+        "10": 7.405357350995078,
+        "30": 8.44333486042802,
+        "100": 9.59920285484148,
+        "300": 10.344757361116269
+      },
+      "MAE": 9.572094133507024,
+      "baselineMAE": 14.08167056651261,
+      "CI95": [
+        -6.433467206943394,
+        -2.597004707816792
+      ],
+      "rho": 0.8922287390029324,
+      "bias": -2.4190102942140386,
+      "trainTargetMean": 51.10331553269127,
+      "testTargetMean": 50.61781609402838,
+      "trainLeagues": {
+        "BRA1": 9,
+        "BRA2": 1
+      },
+      "testLeagues": {
+        "BRA1": 28,
+        "BRA2": 4
+      },
+      "passes": false
+    },
+    "W": {
+      "nTrain": 24,
+      "nTest": 45,
+      "features": [
+        "totalGoals",
+        "goalAssists",
+        "shotsOnTarget",
+        "shotAssists",
+        "accurateCrosses",
+        "crossSuccess",
+        "accuratePasses",
+        "passSuccess",
+        "totalTackles"
+      ],
+      "alpha": 10,
+      "CV2025": {
+        "10": 5.131338955046487,
+        "30": 6.158581714948409,
+        "100": 7.771538507799488,
+        "300": 8.619704177828337
+      },
+      "MAE": 6.719672399487721,
+      "baselineMAE": 11.553528557856307,
+      "CI95": [
+        -8.064877967673432,
+        -1.9976446045685987
+      ],
+      "rho": 0.8217391304347825,
+      "bias": 2.562451927351587,
+      "trainTargetMean": 47.032161978766226,
+      "testTargetMean": 49.40042091199151,
+      "trainLeagues": {
+        "BRA1": 17,
+        "BRA2": 7
+      },
+      "testLeagues": {
+        "BRA1": 32,
+        "BRA2": 13
+      },
+      "passes": true
+    },
+    "AM": {
+      "nTrain": 15,
+      "nTest": 35,
+      "features": [
+        "totalGoals",
+        "goalAssists",
+        "shotAssists",
+        "accuratePasses",
+        "passSuccess",
+        "accurateThroughBalls",
+        "accurateLongBalls",
+        "foulsSuffered"
+      ],
+      "alpha": 10,
+      "CV2025": {
+        "10": 8.69711144115267,
+        "30": 10.694389003196617,
+        "100": 13.27916400170974,
+        "300": 14.484869531780037
+      },
+      "MAE": 7.608112559823584,
+      "baselineMAE": 16.207046084916797,
+      "CI95": [
+        -11.704738938433294,
+        -5.60553143487781
+      ],
+      "rho": 0.9577030812324931,
+      "bias": 5.552818425771851,
+      "trainTargetMean": 49.086395523388916,
+      "testTargetMean": 48.969551579638484,
+      "trainLeagues": {
+        "BRA1": 15
+      },
+      "testLeagues": {
+        "BRA1": 26,
+        "BRA2": 9
+      },
+      "passes": false
+    },
+    "CM": {
+      "nTrain": 37,
+      "nTest": 37,
+      "features": [
+        "accuratePasses",
+        "passSuccess",
+        "accurateLongBalls",
+        "longSuccess",
+        "shotAssists",
+        "totalTackles",
+        "interceptions",
+        "goalAssists"
+      ],
+      "alpha": 10,
+      "CV2025": {
+        "10": 6.536205398481207,
+        "30": 7.089742174636669,
+        "100": 9.001099167083995,
+        "300": 10.334749486776724
+      },
+      "MAE": 6.290609167318611,
+      "baselineMAE": 12.585044664087004,
+      "CI95": [
+        -8.696074890707067,
+        -4.085359908351487
+      ],
+      "rho": 0.9167852062588904,
+      "bias": 4.4964104174831565,
+      "trainTargetMean": 48.75937764820209,
+      "testTargetMean": 50.27119923464602,
+      "trainLeagues": {
+        "BRA2": 19,
+        "BRA1": 18
+      },
+      "testLeagues": {
+        "BRA1": 23,
+        "BRA2": 14
+      },
+      "passes": true
+    },
+    "DM": {
+      "nTrain": 35,
+      "nTest": 41,
+      "features": [
+        "totalTackles",
+        "interceptions",
+        "accuratePasses",
+        "passSuccess",
+        "accurateLongBalls",
+        "longSuccess"
+      ],
+      "alpha": 10,
+      "CV2025": {
+        "10": 7.480061154399966,
+        "30": 7.9280964720841824,
+        "100": 8.94023862056586,
+        "300": 9.766450856917924
+      },
+      "MAE": 8.56738305498827,
+      "baselineMAE": 14.87551824712073,
+      "CI95": [
+        -8.957767240631117,
+        -3.7848625004790173
+      ],
+      "rho": 0.8635888501742162,
+      "bias": 4.552111235436034,
+      "trainTargetMean": 45.74696804552797,
+      "testTargetMean": 49.84657490687189,
+      "trainLeagues": {
+        "BRA1": 18,
+        "BRA2": 17
+      },
+      "testLeagues": {
+        "BRA1": 26,
+        "BRA2": 15
+      },
+      "passes": true
+    },
+    "CB": {
+      "nTrain": 0,
+      "nTest": 0,
+      "features": [],
+      "insufficient": true
+    },
+    "FB": {
+      "nTrain": 30,
+      "nTest": 26,
+      "features": [
+        "totalTackles",
+        "interceptions",
+        "shotAssists",
+        "accurateCrosses",
+        "crossSuccess",
+        "accuratePasses",
+        "passSuccess",
+        "accurateLongBalls"
+      ],
+      "alpha": 30,
+      "CV2025": {
+        "10": 8.900071500946495,
+        "30": 8.511752599245002,
+        "100": 9.038115341005064,
+        "300": 9.870912482447617
+      },
+      "MAE": 7.009749642458879,
+      "baselineMAE": 11.892147404342778,
+      "CI95": [
+        -7.134777576821823,
+        -2.8174722234838545
+      ],
+      "rho": 0.8317948717948718,
+      "bias": -2.7270336169507257,
+      "trainTargetMean": 44.68844679861203,
+      "testTargetMean": 53.08883144934069,
+      "trainLeagues": {
+        "BRA1": 17,
+        "BRA2": 13
+      },
+      "testLeagues": {
+        "BRA1": 18,
+        "BRA2": 8
+      },
+      "passes": true
+    },
+    "GK": {
+      "nTrain": 0,
+      "nTest": 0,
+      "features": [],
+      "insufficient": true
+    }
+  },
+  "450": {
+    "CF": {
+      "nTrain": 13,
+      "nTest": 3,
+      "features": [
+        "totalGoals",
+        "shotsOnTarget",
+        "totalShots",
+        "goalAssists",
+        "shotAssists",
+        "attemptsInBox",
+        "conversion",
+        "shotSuccess",
+        "passSuccess",
+        "foulsSuffered"
+      ],
+      "insufficient": true
+    },
+    "W": {
+      "nTrain": 28,
+      "nTest": 7,
+      "features": [
+        "totalGoals",
+        "goalAssists",
+        "shotsOnTarget",
+        "shotAssists",
+        "accurateCrosses",
+        "crossSuccess",
+        "accuratePasses",
+        "passSuccess",
+        "totalTackles"
+      ],
+      "insufficient": true
+    },
+    "AM": {
+      "nTrain": 19,
+      "nTest": 5,
+      "features": [
+        "totalGoals",
+        "goalAssists",
+        "shotAssists",
+        "accuratePasses",
+        "passSuccess",
+        "accurateThroughBalls",
+        "accurateLongBalls",
+        "foulsSuffered"
+      ],
+      "insufficient": true
+    },
+    "CM": {
+      "nTrain": 39,
+      "nTest": 6,
+      "features": [
+        "accuratePasses",
+        "passSuccess",
+        "accurateLongBalls",
+        "longSuccess",
+        "shotAssists",
+        "totalTackles",
+        "interceptions",
+        "goalAssists"
+      ],
+      "insufficient": true
+    },
+    "DM": {
+      "nTrain": 36,
+      "nTest": 7,
+      "features": [
+        "totalTackles",
+        "interceptions",
+        "accuratePasses",
+        "passSuccess",
+        "accurateLongBalls",
+        "longSuccess"
+      ],
+      "insufficient": true
+    },
+    "CB": {
+      "nTrain": 0,
+      "nTest": 0,
+      "features": [],
+      "insufficient": true
+    },
+    "FB": {
+      "nTrain": 31,
+      "nTest": 7,
+      "features": [
+        "totalTackles",
+        "interceptions",
+        "shotAssists",
+        "accurateCrosses",
+        "crossSuccess",
+        "accuratePasses",
+        "passSuccess",
+        "accurateLongBalls"
+      ],
+      "insufficient": true
+    },
+    "GK": {
+      "nTrain": 0,
+      "nTest": 0,
+      "features": [],
+      "insufficient": true
+    }
+  }
+}
