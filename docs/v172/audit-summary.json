@@ -1,0 +1,48 @@
+{
+  "rawRecords": 3552,
+  "score": 2511,
+  "price": 3140,
+  "projection": 3013,
+  "roleUnknownBefore": 469,
+  "roleUnknownAfter": 432,
+  "scoredRoleUnknownBefore": 67,
+  "scoredRoleUnknownAfter": 30,
+  "changes": 37,
+  "registered": 30,
+  "observed": 7,
+  "leagueChanges": {
+    "BRA2": 36,
+    "BRA1": 1
+  },
+  "gk": 189,
+  "gkRate": 152,
+  "gkPct": 128,
+  "gkSavesByLeague": {
+    "BRA2": 41,
+    "BRA1": 46,
+    "ARG": 27,
+    "CLPD": 2,
+    "PER1": 4,
+    "MEX1": 17,
+    "COL1": 15
+  },
+  "gkPctByLeague": {
+    "BRA2": 35,
+    "BRA1": 44,
+    "ARG": 24,
+    "CLPD": 2,
+    "PER1": 4,
+    "MEX1": 10,
+    "COL1": 9
+  },
+  "gkByLeague": {
+    "BRA2": 45,
+    "BRA1": 52,
+    "ARG": 27,
+    "CLPD": 2,
+    "PER1": 4,
+    "MEX1": 18,
+    "COL1": 15,
+    "URU1": 26
+  }
+}
