@@ -1,0 +1,56 @@
+[
+  {
+    "stage": "ht168identity",
+    "repeat": 0,
+    "initialMs": 2176.7999999970198,
+    "openMs": 10884.70000000298,
+    "applyMs": 381.8999999910593,
+    "totalActionMs": 11266.59999999404,
+    "errors": []
+  },
+  {
+    "stage": "ht168identity",
+    "repeat": 1,
+    "initialMs": 1990.800000011921,
+    "openMs": 10673.79999999702,
+    "applyMs": 382.09999999403954,
+    "totalActionMs": 11055.89999999106,
+    "errors": []
+  },
+  {
+    "stage": "ht168identity",
+    "repeat": 2,
+    "initialMs": 1948.2999999970198,
+    "openMs": 9360.70000000298,
+    "applyMs": 461.0,
+    "totalActionMs": 9821.70000000298,
+    "errors": []
+  },
+  {
+    "stage": "ht169filter",
+    "repeat": 0,
+    "initialMs": 1979.4000000059605,
+    "openMs": 238.0,
+    "applyMs": 6125.5999999940395,
+    "totalActionMs": 6363.5999999940395,
+    "errors": []
+  },
+  {
+    "stage": "ht169filter",
+    "repeat": 1,
+    "initialMs": 1909.9000000059605,
+    "openMs": 253.8999999910593,
+    "applyMs": 6625.29999999702,
+    "totalActionMs": 6879.199999988079,
+    "errors": []
+  },
+  {
+    "stage": "ht169filter",
+    "repeat": 2,
+    "initialMs": 1870,
+    "openMs": 239.5,
+    "applyMs": 7720.199999988079,
+    "totalActionMs": 7959.699999988079,
+    "errors": []
+  }
+]
