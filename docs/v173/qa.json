@@ -1,0 +1,23 @@
+[
+  {
+    "width": 320,
+    "kpis": true,
+    "method": true,
+    "sourceLabel": "Recorte atual",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "kpis": true,
+    "method": true,
+    "sourceLabel": "Recorte atual",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "kpis": true,
+    "method": true,
+    "sourceLabel": "Recorte atual",
+    "errors": []
+  }
+]
