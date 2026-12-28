@@ -1,0 +1,90 @@
+{
+  "baseline": [
+    {
+      "speed": "local",
+      "repeat": 0,
+      "shellMs": 138,
+      "firstClickMs": 1100.7,
+      "errors": []
+    },
+    {
+      "speed": "local",
+      "repeat": 1,
+      "shellMs": 69.6,
+      "firstClickMs": 997.7,
+      "errors": []
+    },
+    {
+      "speed": "local",
+      "repeat": 2,
+      "shellMs": 63.4,
+      "firstClickMs": 851.9,
+      "errors": []
+    },
+    {
+      "speed": "mobile",
+      "repeat": 0,
+      "shellMs": 1675.9,
+      "firstClickMs": 12660.8,
+      "errors": []
+    },
+    {
+      "speed": "mobile",
+      "repeat": 1,
+      "shellMs": 1698.3,
+      "firstClickMs": 13537.5,
+      "errors": []
+    },
+    {
+      "speed": "mobile",
+      "repeat": 2,
+      "shellMs": 1659.1,
+      "firstClickMs": 13044.1,
+      "errors": []
+    }
+  ],
+  "fast": [
+    {
+      "speed": "local",
+      "repeat": 0,
+      "shellMs": 108.4,
+      "firstClickMs": 829.1,
+      "errors": []
+    },
+    {
+      "speed": "local",
+      "repeat": 1,
+      "shellMs": 58.6,
+      "firstClickMs": 697.4,
+      "errors": []
+    },
+    {
+      "speed": "local",
+      "repeat": 2,
+      "shellMs": 56,
+      "firstClickMs": 718.0,
+      "errors": []
+    },
+    {
+      "speed": "mobile",
+      "repeat": 0,
+      "shellMs": 1709.2,
+      "firstClickMs": 9162.6,
+      "errors": []
+    },
+    {
+      "speed": "mobile",
+      "repeat": 1,
+      "shellMs": 1913.8,
+      "firstClickMs": 9874.2,
+      "errors": []
+    },
+    {
+      "speed": "mobile",
+      "repeat": 2,
+      "shellMs": 1778.6,
+      "firstClickMs": 9282.4,
+      "errors": []
+    }
+  ]
+}
