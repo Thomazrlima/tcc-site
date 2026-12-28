@@ -2,11 +2,11 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Dados históricos de 2025, com cobertura parcial de funções específicas. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V136)
+## Versão operacional atual (V137)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
-**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.054 valores de mercado, 2.906 projeções (95,15% dos preços), 2.255 scores. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
+**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.054 valores de mercado, 2.906 projeções (95,15% dos preços), 2.333 scores. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
 
 - Campo tático, jogadores, clubes, comparação e dados; seletor visual com escudos, temporadas e orçamento.
 - Score geral e encaixe por função e clube, com ponderação de liga; preço e projeção separados do score.
@@ -18,6 +18,8 @@ O código é público; bases derivadas extensas e arquivos detalhados permanecem
 - V135: ordenação por lucro projetado, painel Dados atualizado no runtime, cores de score consistentes e compactação histórica sem perda. Veja [V135](docs/v135/README.md).
 
 - V136: recuperação de 88 scores e 22 projeções verificadas; 2.018 recortes com score, preço e projeção. Carga inicial em 3 pacotes gzip, com fallback para arquivos originais. Veja [V136](docs/v136/README.md).
+
+- V137: mais 78 notas brasileiras (46 A e 32 B); 2.079 recortes com os três campos e score geral claramente distinguido do encaixe quando não existe evidência da função solicitada. Veja [V137](docs/v137/README.md).
 
 ## Histórico de releases
 
