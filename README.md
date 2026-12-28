@@ -2,11 +2,13 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Consulta por temporada de 2020 a 2026, com cobertura técnica e financeira variável por liga. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V174, 28/12/2026)
+## Versão operacional atual (V175, 28/12/2026)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
 **Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.140 valores de mercado (88,4%), 3.013 projeções (96,0% dos preços), 2.511 scores (70,7%) e 2.309 recortes com score, preço e projeção. Série A: 478/515 notas com ≥300 minutos (92,8%); Série B: 439/539 (81,4%). Uruguai permanece sem score técnico, pois a evidência não é suficiente. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
+
+- [V175 — sete funções verificadas](docs/v175/README.md): seis cadastros e uma função observada; sem alterar notas, preços ou projeções.
 
 - [V174 — percentis no perfil](docs/v174/README.md): indicadores relativos à função, cores e leitura de recorte; sem mudar notas ou preços.
 
@@ -228,3 +230,4 @@ A versão ativa mantém a lógica e o limiar de V126 sem selo separado no cartã
 ### V140–V141 — recuperação técnica e financeira
 
 - V140: 2.378 scores em 3.552 recortes, 3.093 preços, 2.951 projeções; sete notas nacionais recuperadas e identificação por fontes independentes. V141: 3.135 preços, 2.994 projeções, 2.199 recortes completos. 42 novos preços e 43 novas projeções; score inalterado. Consulte [auditoria V141](docs/v141/README.md). Dados e snapshots detalhados versionados no TCC privado; não há redistribuição desses datasets neste repositório.
+

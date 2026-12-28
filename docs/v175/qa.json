@@ -1,0 +1,23 @@
+[
+  {
+    "width": 320,
+    "observed": true,
+    "registered": true,
+    "unscoredNoPercentiles": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "observed": true,
+    "registered": true,
+    "unscoredNoPercentiles": true,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "observed": true,
+    "registered": true,
+    "unscoredNoPercentiles": true,
+    "errors": []
+  }
+]
