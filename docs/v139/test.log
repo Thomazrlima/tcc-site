@@ -1,0 +1,13 @@
+['Sport CR', 'Atual', '900', [['shell:start', 61], ['shell:interactive', 80], ['live:start', 168], ['live:render', 829], ['live:ready', 872], ['return:saved', 913], ['return:saved', 1070]]]
+[['CR Flamengo', '614'], ['Santos', 'espnclub:MEX1:225'], ['Santos FC', '221'], ['SE Palmeiras', '1023']]
+['SE Palmeiras', 'Atual', '900', [['shell:start', 61], ['shell:interactive', 80], ['live:start', 168], ['live:render', 829], ['live:ready', 872], ['return:saved', 913], ['return:saved', 1070], ['return:saved', 1334]]]
+['SE Palmeiras', 'Atual', '900', [['shell:start', 42], ['startup-v136-3.json.gz:hit', 63], ['startup-v136-2.json.gz:hit', 65], ['startup-v136-1.json.gz:hit', 67], ['return:hit', 85], ['shell:interactive', 85], ['live:start', 85], ['live:render', 668], ['live:ready', 690]]]
+['["SE Palmeiras","Atual"]']
+['SE Palmeiras', '2025', '900', [['shell:start', 42], ['startup-v136-3.json.gz:hit', 63], ['startup-v136-2.json.gz:hit', 65], ['startup-v136-1.json.gz:hit', 67], ['return:hit', 85], ['shell:interactive', 85], ['live:start', 85], ['live:render', 668], ['live:ready', 690], ['return:saved', 722], ['return:saved', 873]]]
+['SE Palmeiras', '2025', '900', [['shell:start', 55], ['startup-v136-3.json.gz:hit', 80], ['startup-v136-2.json.gz:hit', 82], ['startup-v136-1.json.gz:hit', 84], ['return:hit', 98], ['shell:interactive', 99], ['live:start', 99], ['live:render', 696], ['live:ready', 709]]]
+['["SE Palmeiras","2025"]']
+['Sport CR', 'Atual', '900', [['shell:start', 13], ['startup-v136-3.json.gz:hit', 31], ['startup-v136-2.json.gz:hit', 33], ['startup-v136-1.json.gz:hit', 35], ['live:start', 36], ['live:render', 594], ['live:ready', 625]]]
+['["Sport CR","Atual"]']
+['Sport CR', 'Atual', '900', [['shell:start', 16], ['startup-v136-3.json.gz:hit', 36], ['startup-v136-2.json.gz:hit', 41], ['live:start', 42], ['live:render', 844], ['live:ready', 869]]]
+['Sport CR', 'Atual', '750', [['shell:start', 17], ['startup-v136-3.json.gz:hit', 39], ['startup-v136-2.json.gz:hit', 42], ['startup-v136-1.json.gz:hit', 44], ['return:hit', 59], ['shell:interactive', 59], ['live:start', 59], ['live:render', 946], ['live:ready', 986], ['return:saved', 1042]]]
+PASS version, damaged pack, filters, early click

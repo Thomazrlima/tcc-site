@@ -1,0 +1,7 @@
+# V139 — preços e scores cruzados, cache de retorno
+
+- Mesma base de 3.552 recortes: 3.092 valores (+38), 2.951 projeções (+45), 2.371 scores (+38 gerais de temporada), 2.150 completos; 178 score sem preço, 899 preço sem score, 43 score+preço sem projeção. A disponibilidade financeira e de score é independente. Dos 899 preços sem score, 342 têm ≥600 minutos; 220 são do Uruguai (sem cobertura técnica comparável).
+- A 401/750, 400/426 (93,9%) ≥600; B 378/774, 376/435 (86,4%) ≥600. 38 notas gerais de competição em casos com clube divergente ou dois clubes, nunca usadas como nota de função/clube. 5 registros com exposição divergente exibem o recorte técnico FotMob no modal, preservando o cadastro CBF. Score geral não implica encaixe.
+- Prévia real: Jorge Del Castillo €200k→€217k, Yago Santos 28,34 e modal informa 15 jogos, 762 min FotMob vs 759 min CBF. Ambas as fontes permanecem identificadas. Não se atribui a um único clube.
+- V139 regenera o shell/engine sobre a base atual; cache por versão e preferências exatas. Mediana local (3 pares em contextos novos): prancheta padrão 757→97 ms; navegação até primeira busca 1020→294 ms; retorno do Palmeiras 900 min em 85 ms (2026) e 98 ms (2025). Nenhum clube/temporada incorretos, mudança de filtro/clube/versão invalida cache; pacote corrompido foi baixado novamente. QA 390 px sem overflow nos fluxos testados. Primeira visita com preferências herdadas ainda usa motor completo. Dados e lógica preservados.
+- A prova de velocidade em rede pública deve ser aferida após deploy.
