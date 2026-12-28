@@ -1,0 +1,6 @@
+# V143 — cobertura ESPN adicional verificada
+28 registros brasileiros (13 A, 15 B) passaram por identidade, competição, clube, temporada, jogos e gols/assistências concordantes e minutagem com tolerância de 10 minutos. Totais CBF preservados; detalhe ESPN coerente no cartão avançado, sem fundir definições incompatíveis. O módulo com valores individuais fica restrito ao repositório acadêmico; para reconstruir o site, gere o módulo privado a partir das observações auditadas. Nenhuma nota nova foi promovida por este passo.
+## Validação
+Desktop e mobile 390: Christian (17j, 1257 min, 5G, 3A), Márcio Silva (14j, 1121 min, 0G, 1A); sem overflow nem erros. V143: 3552 recortes, 2386 scores, 3136 preços, 2995 projeções, 2206 completos.
+## Experimentos não publicados
+A ponte regressiva ESPN rica não melhorou MAE temporal (125 atletas de treino, 222 de teste: básico 12,22 a rico 12,58). Amostras de exposição curta insuficientes. Equivalência semântica direta avaliada separadamente; oito CB candidatos ainda não promovidos. Sensibilidade CB Brasil A/B, 55 atletas completos 2025→2026: 80% defesa vs 50% elevou correlação com volume defensivo futuro de 0,297 a 0,611; IC bootstrap da diferença [0,164,0,489]. Não mede isoladamente qualidade defensiva. Ver scripts, resultados, limites e evidência privada no TCC.
