@@ -1,0 +1,2 @@
+# V150
+Calibração validada retrospectivamente por função no Brasil (CB defesa 80%, FB combinação perfil/conteúdo coletivo, AM criação/organização), 403 candidatos revisados, dois pontas adicionais com dados reais. 107.090 verificações contextuais; QA desktop/mobile. 2.485 notas, 2.280 completas; 48 cenários de recomendação apontam persistência de coincidências do primeiro colocado. Método, intervalos e limitações no TCC.
