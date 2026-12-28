@@ -1,0 +1,184 @@
+[
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "leagues:[...$('leagueOptions').querySelectorAll('input:checked:not(:disabled)')].map(e=>e.value).filter(k=>Number($('boardYear').value)===2026?liveRankingLeagues.has(k):historicLeagueAvailable(k,Number($('boardYear').value),state.view==='players')),historical:$('historical').checked,excludeClub:",
+  "para": "leagues:[...$('leagueOptions').querySelectorAll('input:checked')].map(e=>e.value),historical:$('historical').checked,excludeClub:",
+  "ocorrencias": 1,
+  "motivo": "B1: guarda a escolha inteira de ligas; q() continua filtrando as indisponíveis na temporada."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "leagues:[...$('leagueOptions').querySelectorAll('input:checked:not(:disabled)')].map(e=>e.value).filter(k=>Number($('boardYear').value)===2026?liveRankingLeagues.has(k):historicLeagueAvailable(k,Number($('boardYear').value),state.view==='players')),historical:$('historical').checked,excludeClub:",
+  "para": "leagues:[...$('leagueOptions').querySelectorAll('input:checked')].map(e=>e.value),historical:$('historical').checked,excludeClub:",
+  "ocorrencias": 1,
+  "motivo": "B1: guarda a escolha inteira de ligas; q() continua filtrando as indisponíveis na temporada."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "(query.search&&!r.name.toLowerCase().includes(query.search.toLowerCase()))||(query.historical",
+  "para": "(query.search&&!normName(r.name).includes(normName(query.search)))||(query.historical",
+  "ocorrencias": 1,
+  "motivo": "B4: busca de goleiros de 2025 sem depender de acento."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "(query.search&&!r.name.toLowerCase().includes(query.search.toLowerCase()))||(query.historical",
+  "para": "(query.search&&!normName(r.name).includes(normName(query.search)))||(query.historical",
+  "ocorrencias": 1,
+  "motivo": "B4: busca de goleiros de 2025 sem depender de acento."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "if(query.search&&!r.name.toLowerCase().includes(query.search.toLowerCase()))reasons",
+  "para": "if(query.search&&!normName(r.name).includes(normName(query.search)))reasons",
+  "ocorrencias": 1,
+  "motivo": "B4: mesmo critério na explicação da nota."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "if(query.search&&!r.name.toLowerCase().includes(query.search.toLowerCase()))reasons",
+  "para": "if(query.search&&!normName(r.name).includes(normName(query.search)))reasons",
+  "ocorrencias": 1,
+  "motivo": "B4: mesmo critério na explicação da nota."
+ },
+ {
+  "arquivo_fonte": "rank.mjs",
+  "de": "(!q.search||r.name.toLowerCase().includes(q.search.toLowerCase()))",
+  "para": "(!q.search||plain(r.name).includes(plain(q.search)))",
+  "ocorrencias": 1,
+  "motivo": "B4: busca de 2025 sem depender de acento."
+ },
+ {
+  "arquivo_fonte": "rank.mjs",
+  "de": "export function rank(rows,q){",
+  "para": "const plain=s=>String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().trim();\nexport function rank(rows,q){",
+  "ocorrencias": 1,
+  "motivo": "B4: normalização usada na busca."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "range=ranges[$('marketAge').value];if(range){$('minAge').value=range[0];$('maxAge').value=range[1];renderBoard()}",
+  "para": "range=ranges[$('marketAge').value];if(range){state.ageBase??=[$('minAge').value,$('maxAge').value];$('minAge').value=range[0];$('maxAge').value=range[1];renderBoard()}else if(state.ageBase){[$('minAge').value,$('maxAge').value]=state.ageBase;state.ageBase=null;renderBoard()}",
+  "ocorrencias": 1,
+  "motivo": "B3: volta à idade dos filtros ao desfazer a faixa etária."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "range=ranges[$('marketAge').value];if(range){$('minAge').value=range[0];$('maxAge').value=range[1];renderBoard()}",
+  "para": "range=ranges[$('marketAge').value];if(range){state.ageBase??=[$('minAge').value,$('maxAge').value];$('minAge').value=range[0];$('maxAge').value=range[1];renderBoard()}else if(state.ageBase){[$('minAge').value,$('maxAge').value]=state.ageBase;state.ageBase=null;renderBoard()}",
+  "ocorrencias": 1,
+  "motivo": "B3: volta à idade dos filtros ao desfazer a faixa etária."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "filtersCommitted=true;$('marketAge').value='all';",
+  "para": "filtersCommitted=true;state.ageBase=null;$('marketAge').value='all';",
+  "ocorrencias": 1,
+  "motivo": "B3: aplicar filtros define nova idade de base."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "filtersCommitted=true;$('marketAge').value='all';",
+  "para": "filtersCommitted=true;state.ageBase=null;$('marketAge').value='all';",
+  "ocorrencias": 1,
+  "motivo": "B3: aplicar filtros define nova idade de base."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "$('advancedFilters').open=false;renderCompetitionAvailability();",
+  "para": "$('advancedFilters').open=false;$('filterError').textContent='';renderCompetitionAvailability();",
+  "ocorrencias": 1,
+  "motivo": "B5: apaga o erro da abertura anterior."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "$('advancedFilters').open=false;renderCompetitionAvailability();",
+  "para": "$('advancedFilters').open=false;$('filterError').textContent='';renderCompetitionAvailability();",
+  "ocorrencias": 1,
+  "motivo": "B5: apaga o erro da abertura anterior."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "if(+$('minAge').value>+$('maxAge').value){$('filterError')",
+  "para": "if(['minutes','minAge','maxAge','fresh'].some(k=>$(k).value===''||+$(k).value<0)){$('filterError').textContent='Preencha minutos, idades e recência com números a partir de zero.';return}if(+$('minAge').value>+$('maxAge').value){$('filterError')",
+  "ocorrencias": 1,
+  "motivo": "B6: recusa campo vazio ou negativo."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "if(+$('minAge').value>+$('maxAge').value){$('filterError')",
+  "para": "if(['minutes','minAge','maxAge','fresh'].some(k=>$(k).value===''||+$(k).value<0)){$('filterError').textContent='Preencha minutos, idades e recência com números a partir de zero.';return}if(+$('minAge').value>+$('maxAge').value){$('filterError')",
+  "ocorrencias": 1,
+  "motivo": "B6: recusa campo vazio ou negativo."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "lines=[['jogador','liga','funcao'",
+  "para": "lines=[['jogador','clube','liga','funcao'",
+  "ocorrencias": 1,
+  "motivo": "B2: a lista não trazia o clube."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "lines=[['jogador','liga','funcao'",
+  "para": "lines=[['jogador','clube','liga','funcao'",
+  "ocorrencias": 1,
+  "motivo": "B2: a lista não trazia o clube."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "return [r.name,competitionName(r.league),roleName(r)",
+  "para": "return [r.name,canonicalClubName168(r.club),competitionName(r.league),roleName(r)",
+  "ocorrencias": 1,
+  "motivo": "B2: a lista não trazia o clube."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "return [r.name,competitionName(r.league),roleName(r)",
+  "para": "return [r.name,canonicalClubName168(r.club),competitionName(r.league),roleName(r)",
+  "ocorrencias": 1,
+  "motivo": "B2: a lista não trazia o clube."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'data_avaliacao','score','minutos'",
+  "para": "'data_avaliacao','nota','tipo_nota','minutos'",
+  "ocorrencias": 1,
+  "motivo": "B2: identifica qual nota foi exportada."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'data_avaliacao','score','minutos'",
+  "para": "'data_avaliacao','nota','tipo_nota','minutos'",
+  "ocorrencias": 1,
+  "motivo": "B2: identifica qual nota foi exportada."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "(Number.isFinite(r.fotmobScore?.score)?r.fotmobScore.score.toFixed(2):Number.isFinite(r.fit)?r.fit.toFixed(2):''),dd.minutes",
+  "para": "...(([n,t])=>Number.isFinite(n)?[n.toFixed(2).replace('.',','),t]:['',''])(r.current?[r.fotmobScore?.score,'nota geral']:r.clubFit?.sufficient?[r.clubFit.lower,'encaixe']:r.calibrated!==undefined?[r.calibrated?.score,'índice ofensivo ajustado']:[r.fit,'índice ofensivo']),dd.minutes",
+  "ocorrencias": 1,
+  "motivo": "B2: exporta a mesma nota mostrada na tela, com vírgula decimal."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "(Number.isFinite(r.fotmobScore?.score)?r.fotmobScore.score.toFixed(2):Number.isFinite(r.fit)?r.fit.toFixed(2):''),dd.minutes",
+  "para": "...(([n,t])=>Number.isFinite(n)?[n.toFixed(2).replace('.',','),t]:['',''])(r.current?[r.fotmobScore?.score,'nota geral']:r.clubFit?.sufficient?[r.clubFit.lower,'encaixe']:r.calibrated!==undefined?[r.calibrated?.score,'índice ofensivo ajustado']:[r.fit,'índice ofensivo']),dd.minutes",
+  "ocorrencias": 1,
+  "motivo": "B2: exporta a mesma nota mostrada na tela, com vírgula decimal."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "?'liga parcial':'liga 2025'",
+  "para": "?'liga parcial':'liga '+(r.season||2025)",
+  "ocorrencias": 1,
+  "motivo": "B2: temporadas antigas saíam como \"liga 2025\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "?'liga parcial':'liga 2025'",
+  "para": "?'liga parcial':'liga '+(r.season||2025)",
+  "ocorrencias": 1,
+  "motivo": "B2: temporadas antigas saíam como \"liga 2025\"."
+ }
+]
