@@ -1,0 +1,6 @@
+from common import *
+p=b.new_page();body=pathlib.Path('new/app-v160.mjs').read_text();body=body.replace('const liveRankingLeagues=new Set(currentPlayers.map(r=>r.league));',"""window.parityAudit=currentPlayers.map(r=>{const raw=career2026([], [r])[0],shown=career2026([], [statDisplay(r)])[0];return {id:r.id,l:r.league,raw:raw?{g:raw.goals,a:raw.assists,m:raw.minutes,n:raw.games}:null,display:shown?{g:shown.goals,a:shown.assists,m:shown.minutes,n:shown.games,scope:shown.scope}:null}});const liveRankingLeagues=new Set(currentPlayers.map(r=>r.league));""")
+p.route('**/app-v160.mjs',lambda route:route.fulfill(content_type='text/javascript',body=body));p.goto(f'http://127.0.0.1:{server.server_port}/new/build.html',wait_until='commit');p.wait_for_function('Array.isArray(window.parityAudit)')
+a=p.evaluate('window.parityAudit');json.dump(a,open('../halftime-residual-v160/parity.json','w'),ensure_ascii=False,indent=1);from collections import Counter
+print('rows',len(a),'raw vs coherent career assists',Counter(x['l'] for x in a if x['raw'] and x['display'] and x['raw']['a']==None and x['display']['a']!=None),'goals',Counter(x['l']for x in a if x['raw'] and x['display'] and x['raw']['g']==None and x['display']['g']!=None),flush=True)
+b.close()

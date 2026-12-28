@@ -1,0 +1,51 @@
+{
+  "V160": {
+    "records": 3552,
+    "market": 3140,
+    "projection": 3013,
+    "scores": 2503,
+    "complete": 2301,
+    "careerParity": {
+      "assistGapsResolved": 701,
+      "goalsGapsResolved": 391,
+      "assistByLeague": {
+        "BRA2": 226,
+        "BRA1": 86,
+        "ARG": 35,
+        "COL1": 74,
+        "BOL1": 46,
+        "ECU1": 50,
+        "PER1": 57,
+        "CLPD": 51,
+        "MEX1": 76
+      },
+      "goalByLeague": {
+        "BRA1": 26,
+        "BRA2": 18,
+        "ECU1": 59,
+        "BOL1": 44,
+        "CLPD": 45,
+        "MEX1": 62,
+        "COL1": 61,
+        "PER1": 53,
+        "ARG": 23
+      }
+    },
+    "newESPNRecortes": 19,
+    "missingAssistBrazil": 263,
+    "brA": {
+      "assist": 667,
+      "total": 750
+    },
+    "brB": {
+      "assist": 594,
+      "total": 774
+    },
+    "tests": {
+      "positive": 19,
+      "negative": 323,
+      "roster": 17,
+      "advancedChecks": 48
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Consulta por temporada de 2020 a 2026, com cobertura técnica e financeira variável por liga. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
-## Versão operacional atual (V159, 28/12/2026)
+## Versão operacional atual (V160, 28/12/2026)
 
 [Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
 
@@ -18,6 +18,8 @@ V156 abre a aba Dados a partir de HTML real capturado e validado para a versão,
 - [Contagens verificadas e contextualização V157](docs/v157/README.md), [V158](docs/v158/README.md) e [V159](docs/v159/README.md).
 
 Entre V157 e V159, foram recuperados 257 recortes brasileiros com assistência visível até então ausente (985 → 1.242/1.524; 81,5%), 968 campos de contagem novos nas três etapas e 312 campos técnicos adicionais. A V159 contabiliza corretamente dois clubes na mesma liga/temporada sem duplicação e introduz oito perfis de encaixe, dos quais apenas um adiciona nota ao universo. Não há score uruguaio comparável; os dados faltantes não são zeros.
+
+[V160 — paridade entre fichas de Jogadores e Clubes](docs/v160/README.md): 701 recortes com assistência e 391 com gols disponíveis na observação coerente, antes ausentes no registro bruto usado pela rota Clubes. São diferenças de apresentação, não novas coletas em todos os casos. Foram ainda verificados 19 recortes ESPN adicionais, com 1.261/1.524 assistências visíveis no Brasil (82,7%). Score, preço e projeção não sofreram alteração.
 
 O código é público; bases derivadas extensas e arquivos detalhados permanecem no acervo acadêmico/artefato publicado. Veja [V133](docs/v133/README.md) e [V134](docs/v134/README.md).
 
