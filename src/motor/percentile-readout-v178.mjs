@@ -7,7 +7,7 @@ export const percentileBand=x=>!Number.isFinite(x)||x<0||x>100?null:x>=200/3?'hi
 export function selectPercentiles(c,role){
  const p=c?.detail?.roles?.[role],v=c?.detail?.values;
  if(!c?.roles?.[role]||!p||!v||!Number.isFinite(c.minutes)||c.minutes<=0||typeof c.phase!=='string'||!c.phase)return null;
- const all=Object.keys(p).filter(k=>Object.hasOwn(labels,k)&&percentileBand(p[k])!==null&&Number.isFinite(v[k])).sort((a,b)=>p[b]-p[a]);
+ const all=Object.keys(p).filter(k=>!(role==='GK'&&['goals','assists','chances','bigChances'].includes(k))&&Object.hasOwn(labels,k)&&percentileBand(p[k])!==null&&Number.isFinite(v[k])).sort((a,b)=>p[b]-p[a]);
  if(!all.length)return null;
  const top=all.filter(k=>percentileBand(p[k])==='high').slice(0,2),bottom=all.filter(k=>percentileBand(p[k])==='low').slice(-2).reverse();
  const picked=[...top,...bottom];for(const k of all)if(picked.length<4&&!picked.includes(k))picked.push(k);

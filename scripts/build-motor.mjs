@@ -30,16 +30,13 @@ const achar=n=>[path.join(PRIV,n),path.join(PUB,n)].find(f=>fs.existsSync(f));
 
 /* 1. Documentos de inicialização: os mesmos da V154, mais os dois que a V177 embutia no motor. */
 const antigos=[1,2,3].map(i=>JSON.parse(gunzipSync(fs.readFileSync(path.join(PRIV,`startup-v154-${i}.json.gz`)))));
-const EXTRAS=['score-recovery-v142.json','season-general-v140.json'],documentos=new Map();
+const EXTRAS=['score-recovery-v142.json','season-general-v140.json','pe-dominante-v178.json'],documentos=new Map();
 for(const p of antigos)for(const [k,v] of Object.entries(p)){
  const f=achar(k);garantir(f,'Sem arquivo individual para o fallback: '+k);
  garantir(JSON.stringify(json(f))===JSON.stringify(v),'Pacote V154 diverge do arquivo individual: '+k);
  documentos.set(k,v);
 }
 for(const k of EXTRAS)documentos.set(k,json(achar(k)));
-// Pé dominante de quem tem o dado em fonte: { right:[ids], left:[ids], both:[ids] }. O cadastro inteiro pesa 2 MB.
-const pes={right:[],left:[],both:[]};for(const [id,b] of Object.entries(json(achar('biographies.json')).players))pes[b.foot]?.push(id);
-escrever(`pe-dominante-${V}.json`,JSON.stringify(pes));documentos.set(`pe-dominante-${V}.json`,pes);
 const INDIVIDUAIS=[...documentos.keys()];
 
 /* 2. Literais de dados dentro dos módulos saem do JS e entram nos pacotes. */

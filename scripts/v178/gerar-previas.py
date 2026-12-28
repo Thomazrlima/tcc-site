@@ -55,8 +55,8 @@ with tempfile.TemporaryDirectory() as t, sync_playwright() as pw:
         # Foto que falha vira iniciais; aqui toda foto externa "carrega", para a prévia guardar o endereço.
         p.route(lambda u: not u.startswith(base) and u.startswith('http'), lambda r: r.fulfill(content_type='image/svg+xml', body='<svg xmlns="http://www.w3.org/2000/svg"/>'))
         if motor: p.route('**/engine-v178.mjs', lambda r: r.fulfill(content_type='text/javascript', body=motor))
-        # Vista desconhecida: o shell entrega direto ao motor, sem usar prévia.
-        p.goto(base + '?view=previa'); p.wait_for_function("performance.getEntriesByName('live:ready').length&&document.querySelector('#boardCount').innerText==='11 / 11'&&document.querySelector('#boardResults [data-profile]')")
+        # Em Comparar o shell não tem prévia e entrega direto ao motor.
+        p.goto(base + '?view=compare'); p.wait_for_function("performance.getEntriesByName('live:ready').length&&document.querySelector('#boardCount').textContent==='11 / 11'&&document.querySelector('#boardResults [data-profile]')"); p.click('[data-nav=board]')
         return p
 
     p = abrir(); vistas = {'board': p.evaluate(COPIA, 'board')}; salvo = p.evaluate('({...localStorage})')
