@@ -37,19 +37,30 @@ function currentView(){
 function reveal(){
  if(docking||!intro?.isConnected)return;
  docking=true;
- const dest=$('.halftime-brand .halftime-lockup',shell);
- const finish=()=>{root.classList.remove('ht-motion-opening');intro.remove();performance.mark('motion:intro:ready')};
+ const dest=$('.halftime-brand .halftime-lockup',shell), arrow=$('.ht-arrow',introLogo);
+ const finish=()=>{if(!intro.isConnected)return;root.classList.remove('ht-motion-opening');intro.remove();performance.mark('motion:intro:ready')};
  if(still.matches||!introLogo||!dest||root.classList.contains('boot-error'))return finish();
- // Freeze the current logo at its measured position, then dock to the actual header element.
+ // FLIP on the compositor: the logo stays in a single layout box. Releasing the
+ // elastic arrow from its actual current transform avoids the old mid-cycle snap.
  const a=introLogo.getBoundingClientRect(), b=dest.getBoundingClientRect();
  if(!(a.width&&b.width&&b.height))return finish();
+ const liveTransform=getComputedStyle(introLogo).transform;
+ const arrowTransform=arrow?getComputedStyle(arrow).transform:'none';
+ const matrix=new DOMMatrix(liveTransform==='none'?undefined:liveTransform);
+ const baseX=a.left-matrix.e, baseY=a.top-matrix.f;
+ const startTransform=`translate3d(${matrix.e}px,${matrix.f}px,0) scale(1,1)`;
+ const endTransform=`translate3d(${b.left-baseX}px,${b.top-baseY}px,0) scale(${b.width/a.width},${b.height/a.height})`;
+ if(arrow)arrow.style.transform=arrowTransform==='none'?'matrix(1,0,0,1,0,0)':arrowTransform;
  intro.classList.add('ht-docking');
- Object.assign(introLogo.style,{left:a.left+'px',top:a.top+'px',width:a.width+'px',transform:'none',transformOrigin:'top left'});
- const anim=introLogo.animate([{transform:'translate(0,0) scale(1,1)'},{transform:`translate(${b.left-a.left}px,${b.top-a.top}px) scale(${b.width/a.width},${b.height/a.height})`}],{duration:350,easing:'cubic-bezier(.22,.72,.22,1)',fill:'forwards'});
- introBg?.animate([{opacity:1},{opacity:0}],{duration:300,easing:'ease-out',fill:'forwards'});
+ introLogo.style.transformOrigin='0 0';
+ introLogo.style.transform=startTransform;
+ const anim=introLogo.animate([{transform:startTransform},{transform:endTransform}],{duration:480,easing:'cubic-bezier(.42,0,.18,1)',fill:'forwards'});
+ if(arrow)arrow.animate([{transform:arrow.style.transform},{transform:'matrix(1,0,0,1,0,0)'}],{duration:275,easing:'cubic-bezier(.25,.65,.28,1)',fill:'forwards'});
+ introBg?.animate([{opacity:1},{opacity:0,offset:.88},{opacity:0}],{duration:480,easing:'ease-in-out',fill:'forwards'});
+ performance.mark('motion:intro:docking');
  anim.finished.then(finish,finish);
- // A throttled tab must never leave the brand hidden.
- setTimeout(()=>{if(intro.isConnected)finish()},600);
+ // No artificial waiting: a slow/throttled device still reveals its usable UI.
+ setTimeout(finish,900);
 }
 function retry(show){
  const box=$('#uiFeedback'),button=$('.ui-retry');
