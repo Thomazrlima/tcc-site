@@ -1,7 +1,7 @@
 // A presentation-only layer. No changes to calculations, data, routing, controls, or layout.
 const root=document.documentElement, $=(s,p=document)=>p.querySelector(s);
 const shell=$('#shell'), still=matchMedia('(prefers-reduced-motion:reduce)');
-const intro=$('#ht-motion-intro'), introLogo=$('#ht-motion-logo'), introBg=$('#ht-motion-intro-bg');
+const intro=$('#ht-motion-intro'), introLogo=$('#ht-motion-logo'), introBg=$('#ht-motion-intro-bg'), logoFrames=$('#ht-motion-logo-elastic');
 const bar=Object.assign(document.createElement('div'),{className:'ui-progress'});
 bar.setAttribute('aria-hidden','true');document.body.append(bar);
 
@@ -34,33 +34,57 @@ function currentView(){
  const main=$('main:not([data-cortina]):not([hidden])',shell);
  return main?.querySelector('.view:not(.hidden)')||null;
 }
+// The brand animation is the exact, one-shot lossless WebP approved in the preview.
+// Its native playback is independent of the data engine. The static SVG is the
+// immediate fallback and final frame; the moving box has invariant dimensions.
+let elasticUntil=0, elasticTimer=0;
+function settleMark(){
+ clearTimeout(elasticTimer);
+ introLogo?.classList.remove('ht-elastic-playing');
+}
+function playMark(){
+ if(!intro?.isConnected||docking||still.matches||!logoFrames?.naturalWidth)return;
+ introLogo.classList.add('ht-elastic-playing');
+ elasticUntil=performance.now()+820;
+ performance.mark('motion:elastic:started');
+ elasticTimer=setTimeout(settleMark,820);
+}
+if(logoFrames){
+ if(logoFrames.complete)playMark();
+ else logoFrames.addEventListener('load',playMark,{once:true});
+}
 function reveal(){
  if(docking||!intro?.isConnected)return;
  docking=true;
- const dest=$('.halftime-brand .halftime-lockup',shell), arrow=$('.ht-arrow',introLogo);
- const finish=()=>{if(!intro.isConnected)return;root.classList.remove('ht-motion-opening');intro.remove();performance.mark('motion:intro:ready')};
- if(still.matches||!introLogo||!dest||root.classList.contains('boot-error'))return finish();
- // FLIP on the compositor: the logo stays in a single layout box. Releasing the
- // elastic arrow from its actual current transform avoids the old mid-cycle snap.
- const a=introLogo.getBoundingClientRect(), b=dest.getBoundingClientRect();
- if(!(a.width&&b.width&&b.height))return finish();
- const liveTransform=getComputedStyle(introLogo).transform;
- const arrowTransform=arrow?getComputedStyle(arrow).transform:'none';
- const matrix=new DOMMatrix(liveTransform==='none'?undefined:liveTransform);
- const baseX=a.left-matrix.e, baseY=a.top-matrix.f;
- const startTransform=`translate3d(${matrix.e}px,${matrix.f}px,0) scale(1,1)`;
- const endTransform=`translate3d(${b.left-baseX}px,${b.top-baseY}px,0) scale(${b.width/a.width},${b.height/a.height})`;
- if(arrow)arrow.style.transform=arrowTransform==='none'?'matrix(1,0,0,1,0,0)':arrowTransform;
- intro.classList.add('ht-docking');
- introLogo.style.transformOrigin='0 0';
- introLogo.style.transform=startTransform;
- const anim=introLogo.animate([{transform:startTransform},{transform:endTransform}],{duration:480,easing:'cubic-bezier(.42,0,.18,1)',fill:'forwards'});
- if(arrow)arrow.animate([{transform:arrow.style.transform},{transform:'matrix(1,0,0,1,0,0)'}],{duration:275,easing:'cubic-bezier(.25,.65,.28,1)',fill:'forwards'});
- introBg?.animate([{opacity:1},{opacity:0,offset:.88},{opacity:0}],{duration:480,easing:'ease-in-out',fill:'forwards'});
- performance.mark('motion:intro:docking');
- anim.finished.then(finish,finish);
- // No artificial waiting: a slow/throttled device still reveals its usable UI.
- setTimeout(finish,900);
+ const finish=()=>{if(!intro?.isConnected)return;settleMark();root.classList.remove('ht-motion-opening');intro.remove();performance.mark('motion:intro:ready')};
+ if(still.matches||!introLogo||root.classList.contains('boot-error'))return finish();
+ // On a warm load the real interface is already available; the decorative layer
+ // is pointer-transparent and begins fading immediately. No data request waits.
+ const remaining=Math.max(0,Math.min(820,elasticUntil-performance.now()));
+ if(remaining>0)introBg?.animate([{opacity:1},{opacity:.14}],{duration:remaining,easing:'ease-out',fill:'forwards'});
+ const dock=()=>{
+  if(!intro.isConnected)return;
+  settleMark();
+  const dest=$('.halftime-brand .halftime-lockup',shell);
+  if(!dest)return finish();
+  // Single stable box: only translate and uniform-scale the approved mark.
+  const a=introLogo.getBoundingClientRect(),b=dest.getBoundingClientRect();
+  if(!(a.width&&b.width&&b.height))return finish();
+  const matrix=new DOMMatrix(getComputedStyle(introLogo).transform==='none'?undefined:getComputedStyle(introLogo).transform);
+  const baseX=a.left-matrix.e,baseY=a.top-matrix.f;
+  const startTransform=`translate3d(${matrix.e}px,${matrix.f}px,0) scale(1,1)`;
+  const endTransform=`translate3d(${b.left-baseX}px,${b.top-baseY}px,0) scale(${b.width/a.width},${b.height/a.height})`;
+  const bgOpacity=introBg?getComputedStyle(introBg).opacity:'0';
+  intro.classList.add('ht-docking');
+  introLogo.style.transformOrigin='0 0';introLogo.style.transform=startTransform;
+  // Cubic easing sampled to reproduce the approved continuous glide.
+  const anim=introLogo.animate([{transform:startTransform},{transform:endTransform}],{duration:530,easing:'cubic-bezier(.42,0,.18,1)',fill:'forwards'});
+  introBg?.animate([{opacity:bgOpacity},{opacity:0}],{duration:530,easing:'ease-in-out',fill:'forwards'});
+  performance.mark('motion:intro:docking');
+  anim.finished.then(finish,finish);
+  setTimeout(finish,950);
+ };
+ if(remaining>0)setTimeout(dock,remaining);else dock();
 }
 function retry(show){
  const box=$('#uiFeedback'),button=$('.ui-retry');

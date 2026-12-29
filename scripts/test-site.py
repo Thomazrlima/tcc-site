@@ -62,6 +62,7 @@ with sync_playwright() as p:
     assert page.evaluate("window.__motionTest.opening"), "abertura não foi montada"
     assert page.evaluate("window.__motionTest.docked && window.__motionTest.layoutStable"), "encaixe da logo mudou a caixa de layout"
     assert page.evaluate("performance.getEntriesByName('motion:intro:docking').length===1"), "encaixe não executou exatamente uma vez"
+    assert page.evaluate("performance.getEntriesByName('motion:elastic:started').length===1"), "sequência de quadros aprovada não foi reproduzida"
     assert not page.locator('#boardChips').is_visible(), "chips do campo voltaram"
     assert not page.locator('#board #fillNote p.fora-lista').is_visible(), "aviso do elenco voltou ao campo tático"
     assert not page.locator('#board #clubRankBrief>.rank-coverage').is_visible(), "aviso de cobertura voltou"
