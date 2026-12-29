@@ -89,18 +89,17 @@ with sync_playwright() as p:
         page.click(f"[data-nav={view}]")
         page.wait_for_function(VISIBLE, arg=f"#{view}", timeout=60000)
     # Compare real players, not only the empty comparison view.
-    page.click("[data-nav=players]")
-    page.wait_for_function("document.querySelectorAll('#players tbody [data-compare]').length >= 2", timeout=60000)
-    page.locator("#players tbody [data-compare]").nth(0).click()
-    page.locator("#players tbody [data-compare]").nth(1).click()
+    # No celular a coluna de comparar do mercado é ocultada; use os controles
+    # visíveis nos cartões do Campo tático, como faz o usuário.
+    page.wait_for_function(VISIBLE, arg="#boardResults [data-compare]", timeout=60000)
+    page.locator("#boardResults [data-compare]:visible").nth(0).click()
+    page.locator("#boardResults [data-compare]:visible").nth(1).click()
     page.click("[data-nav=compare]")
     page.wait_for_function("!!document.querySelector('#comparison table thead') && !!document.querySelector('#comparison table tbody tr')", timeout=60000)
     assert page.evaluate("window.__contentMotion.length === 0"), "títulos ou elementos analíticos ainda foram animados"
     assert page.evaluate("Array.from(document.querySelectorAll('#compare h1,#comparison table,#comparison table thead,#comparison tbody tr')).every(e=>getComputedStyle(e).animationName==='none')"), "tabela de comparação recebeu animação CSS"
-    page.click("[data-nav=players]")
-    page.wait_for_function("document.querySelectorAll('#players tbody [data-compare][aria-pressed=true]').length >= 2", timeout=60000)
-    page.locator("#players tbody [data-compare][aria-pressed=true]").first.click()
-    page.locator("#players tbody [data-compare][aria-pressed=true]").first.click()
+    page.locator("#compareTray [data-compare]:visible").first.click()
+    page.locator("#compareTray [data-compare]:visible").first.click()
     defeitos.conferir(page)
     # Desktop and reduced-motion: same real layout, no stranded intro.
     desk = browser.new_page(viewport={"width": 1440, "height": 900}, reduced_motion="reduce")
