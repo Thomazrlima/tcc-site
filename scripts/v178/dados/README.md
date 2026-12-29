@@ -1,6 +1,6 @@
 # Dados da V178
 
-Duas correções de cálculo (zero observado e bolas longas do goleiro), a decisão do autor sobre o goleiro (gols evitados divide o peso com a % de defesas da FotMob; sem o dado, fica com o peso inteiro) e as funções de apresentação. Dados e listas por jogador ficam só no tcc-dados.
+Duas correções de cálculo (zero observado e bolas longas do goleiro), a decisão do autor sobre o goleiro (gols evitados divide o peso com a % de defesas da FotMob, da classificação ou do perfil no mesmo recorte, inclusive em quem só tem o total da competição; sem o dado, fica com o peso inteiro e a janela avisa) e as funções de apresentação. Dados e listas por jogador ficam só no tcc-dados.
 
 | Arquivo | Para quê |
 |---|---|

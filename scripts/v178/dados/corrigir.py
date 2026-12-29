@@ -210,25 +210,40 @@ def perfis_do_site():
 
 def temporada(indice, censo, R, alvos):
     """Notas gerais de quem trocou de clube na mesma liga: a fonte traz um recorte único da competição."""
-    corr, sem, perfis = {}, [], perfis_do_site()
+    corr, sem, perfis, goleiros = {}, [], perfis_do_site(), {}
+    pdf = perfis_defesas()
     for k, s in indice['season'].items():
         (fase, *_), e = next((q, e) for q, e in censo.items() if q[0] == s['league'] and q[1] == s['providerId'] and e['min'] == s['minutes'])
         # Sem goleiro e sem função cujo percentil mude, a nota publicada já está certa.
         muda = 'GK' in e['funcoes'] or any(R['antes'].get((fase, f, m)) != R['depois'].get((fase, f, m)) or m in e['zeros'] for f in e['funcoes'] for m in PAINEL if m in GR_MEDIDAS[f] and (fase, f, m) in R['depois'])
         if not muda: continue
         extra = perfis.get((s['providerId'], s['minutes']), {})
+        # % de defesas do goleiro: a mesma regra dos demais (classificação; senão o perfil no mesmo recorte).
+        pd, origem = e['pd'] if fase in R['rd'] else None, 'painel'
+        if 'GK' in e['funcoes'] and not num(pd):
+            x, p = {**extra, **e['depois']}, pdf.get((s['providerId'], s['minutes'], e['jogos']))
+            if fase in R['rd'] and p and 'saves' in x and fecha_defesas(p[0], p[1], x['saves'], s['minutes']): pd, origem = p[0], 'perfil'
+            else: pd, origem = None, 'falta'
         for neutro in (True, False):
             r = {}
             for lado in ('antes', 'depois'):
                 v = {**extra, **e[lado]}; pcts = {f: {m: percentil(R[lado][fase, f, m], v[m]) for m in GR_MEDIDAS[f] if (fase, f, m) in R[lado] and m in v} for f in e['funcoes']}
-                if lado == 'depois' and num(e['pd']) and fase in R['rd'] and 'GK' in pcts: pcts['GK']['savePct'] = percentil(R['rd'][fase], e['pd'])
+                if lado == 'depois' and num(pd) and 'GK' in pcts: pcts['GK']['savePct'] = percentil(R['rd'][fase], round(pd, 1))
                 if lado == 'antes': ok = [f for f in e['funcoes'] if elegivel(pcts[f], f)]
                 c = dict(phase=fase, minutes=s['minutes'], provisional=s['minutes'] < 900, roles=dict.fromkeys(ok, 1), detail=dict(roles=pcts), neutralMissing=neutro); r[lado] = geral(c, alvos, goleiro_v177=lado == 'antes')[0]
             if r['antes'] is not None and abs(r['antes'] - s['general']) < 1e-9:
                 if abs(r['depois'] - r['antes']) > 1e-9: corr[k] = [s['general'], r['depois']]
+                if 'GK' in e['funcoes']:
+                    q = pcts['GK'].pop('savePct', None)
+                    goleiros[k] = dict(savePct=pd, percentil=q, origem=origem, semDefesas=geral(c, alvos)[0])
                 break
-        else: sem.append([k, sorted(FUNCAO[f] for f in e['funcoes']), s['general']])
-    return corr, sem
+        else:
+            sem.append([k, sorted(FUNCAO[f] for f in e['funcoes']), s['general']])
+            # Nota que a fórmula não reproduz fica como publicada; sem % de defesas, a janela avisa do mesmo jeito.
+            if 'GK' in e['funcoes']:
+                assert not num(pd), f'% de defesas existe, mas a nota não se reproduz: {k}'
+                goleiros[k] = dict(savePct=None, percentil=None, origem='falta', semDefesas=None)
+    return corr, sem, goleiros
 
 
 def main():
@@ -236,7 +251,7 @@ def main():
     indice = json.loads(Path(o.indice).read_text()); tmp = abrir_fontes(o.fontes)
     try: paineis, censo = ler_censo(tmp); alvos = alvos_do_laboratorio(tmp)
     finally: shutil.rmtree(tmp, ignore_errors=True)
-    prova = evidencia(paineis, censo); R = montar(indice, paineis, censo, alvos); season, season_sem = temporada(indice, censo, R, alvos)
+    prova = evidencia(paineis, censo); R = montar(indice, paineis, censo, alvos); season, season_sem, season_gk = temporada(indice, censo, R, alvos)
     C, rows = indice['candidates'], indice['rows']
     # Zeros para o painel técnico: só atletas que o site conhece, por fase + jogador + minutos.
     ids = {str(c['player']) for c in C.values()} | {s['providerId'] for s in indice['season'].values()}
@@ -258,7 +273,7 @@ def main():
             if d[m] is None and zero and num(d['minutes']) and sum(e['min'] for _, e in es) >= d['minutes']: z.append(m)
             if d[m] and zero: conflito.append((r['key'], r['name'], m, d[m]))
         if z: cartao[f"{r['league']}|{r['id']}"] = z
-    dados = dict(versao='V178', candidatos=R['corr'], temporada=season, perfil=perfil, cartao=cartao)
+    dados = dict(versao='V178', candidatos=R['corr'], temporada=season, temporadaGoleiro=season_gk, perfil=perfil, cartao=cartao)
     texto = 'export const correcoes178=' + json.dumps(dados, ensure_ascii=False, separators=(',', ':')) + ';\n'; alvo = DADOS / 'dist/correcoes-v178-data.mjs'
     if o.conferir:
         if not alvo.exists() or alvo.read_text() != texto: raise SystemExit('dist/correcoes-v178-data.mjs não corresponde às fontes')
@@ -272,7 +287,7 @@ def main():
         for f in sorted(e['funcoes']):
             el = [elegivel({m for m in GR_MEDIDAS[f] if (q[0], f, m) in R[lado] and m in {**e[lado], **extra}}, f) for lado in ('antes', 'depois')]
             if el == [False, True] and not (k and f in C[k]['roles']): ganho.append(dict(fase=q[0], nome=e['nome'], minutos=e['min'], funcao=FUNCAO[f], chave=k))
-    relatorio = dict(evidencia=prova, percentisReproduzidos=R['percentis'], notasReproduzidas=len(C), atletasComZeroNovo=sum(bool(set(v['valores']) & set(PAINEL)) for v in R['corr'].values()), zerosPorMedida=dict(collections.Counter(m for v in R['corr'].values() for m in v['valores'] if m in PAINEL)), origemDaPorcentagemDeDefesas=dict(collections.Counter(R['defesas'].values())), goleirosSemPorcentagemDeDefesas=[[k, C[k]['name'], C[k]['minutes']] for k, v in R['defesas'].items() if v == 'falta'], goleirosComPorcentagemDoPerfil=[[k, C[k]['name'], C[k]['minutes']] for k, v in R['defesas'].items() if v == 'perfil'], fasesSemReferenciaDeDefesas=sorted({k[0] for k in censo} - set(R['rd'])), medidasQueVoltaram=sorted('|'.join(k) for k in set(R['depois']) - set(R['antes'])), temporadaCorrigida=season, temporadaNaoReproduzida=season_sem, conflitosComOTotalDoSite=conflito, funcoesQuePassariamATerNota=ganho, goleiroSoSemBolasLongas=R['meio'], origemDefesasPorGoleiro=R['defesas'], goleiros=sum('GK' in c['roles'] for c in C.values()), goleirosComPercentilDeBolasLongas=sum(num(c['detail']['roles'].get('GK', {}).get('longPasses')) for c in C.values()), cartao=len(cartao), perfil=len(perfil))
+    relatorio = dict(evidencia=prova, percentisReproduzidos=R['percentis'], notasReproduzidas=len(C), atletasComZeroNovo=sum(bool(set(v['valores']) & set(PAINEL)) for v in R['corr'].values()), zerosPorMedida=dict(collections.Counter(m for v in R['corr'].values() for m in v['valores'] if m in PAINEL)), origemDaPorcentagemDeDefesas=dict(collections.Counter(R['defesas'].values())), goleirosSemPorcentagemDeDefesas=[[k, C[k]['name'], C[k]['minutes']] for k, v in R['defesas'].items() if v == 'falta'], goleirosComPorcentagemDoPerfil=[[k, C[k]['name'], C[k]['minutes']] for k, v in R['defesas'].items() if v == 'perfil'], fasesSemReferenciaDeDefesas=sorted({k[0] for k in censo} - set(R['rd'])), medidasQueVoltaram=sorted('|'.join(k) for k in set(R['depois']) - set(R['antes'])), temporadaCorrigida=season, temporadaNaoReproduzida=season_sem, goleirosDeTotalDaCompeticao=season_gk, conflitosComOTotalDoSite=conflito, funcoesQuePassariamATerNota=ganho, goleiroSoSemBolasLongas=R['meio'], origemDefesasPorGoleiro=R['defesas'], goleiros=sum('GK' in c['roles'] for c in C.values()), goleirosComPercentilDeBolasLongas=sum(num(c['detail']['roles'].get('GK', {}).get('longPasses')) for c in C.values()), cartao=len(cartao), perfil=len(perfil))
     (DADOS / 'docs/v178').mkdir(parents=True, exist_ok=True); (DADOS / 'docs/v178/correcoes-relatorio.json').write_text(json.dumps(relatorio, ensure_ascii=False, indent=1) + '\n')
     print(json.dumps({k: (len(v) if k in ('temporadaCorrigida', 'funcoesQuePassariamATerNota', 'goleiroSoSemBolasLongas', 'origemDefesasPorGoleiro') else v) for k, v in relatorio.items()}, ensure_ascii=False, indent=1)); print('arquivo', alvo.stat().st_size)
 
