@@ -5,7 +5,7 @@
 // 2. a nota geral do goleiro deixa de contar bolas longas certas, que a fonte não traz, e divide o
 //    peso de gols evitados com a % de defesas (ver fotmob-ranking-v178.mjs).
 import {correcoes178} from './correcoes-v178-data.mjs';
-import {rankingTechnicalRecords as registros} from './profile-ranking-evidence-v133.mjs';
+import {rankingTechnicalRecords as registros} from './profile-ranking-evidence-v178.mjs';
 const igual=(a,b)=>Number.isFinite(a)&&Number.isFinite(b)&&Math.abs(a-b)<1e-6;
 const METRICAS={g:'goals_p90',a:'assists_p90',c:'chances_created_p90',b:'big_chances_created_p90'};
 export function installCorrecoes178(index,overlay,season){
