@@ -167,7 +167,8 @@ img[data-crest]{overflow:hidden;color:transparent;font-size:0}
 .fill-note .fora-lista{margin:0 0 8px;color:var(--warning);font-size:13px;line-height:1.5}
 
 .rank-coverage{margin:6px 0 0;color:var(--muted);font-size:12.5px;line-height:1.45}
-.coverage-roles{margin-bottom:14px}
+.coverage-roles{margin-bottom:14px;padding:16px}
+.season-stats:has(>.stat:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .coverage-roles h2{margin:0 0 12px;font-size:18px}
 .table-wide{overflow-x:auto}
 .table-wide table{width:100%;min-width:860px;border-collapse:collapse;font-size:12.5px}
