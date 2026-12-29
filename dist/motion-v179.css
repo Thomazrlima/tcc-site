@@ -1,19 +1,13 @@
 /* Motion only. Existing layout, colors, typography, controls and data remain unchanged. */
 #ht-motion-intro{position:fixed;inset:0;z-index:120;pointer-events:none;isolation:isolate;--ht-coral:#f04421}
 #ht-motion-intro-bg{position:absolute;inset:0;background:#121318}
-#ht-motion-logo{position:absolute;left:50%;top:50%;width:min(320px,72vw);height:auto;transform:translate(-50%,-56%);overflow:visible;will-change:transform}
-/* A continuous elastic movement. Matched transform functions avoid matrix jumps
-   between keyframes and keep the wordmark, detached dot and arrow anchor intact. */
-#ht-motion-logo .ht-arrow{transform-box:view-box;transform-origin:24px 190px;will-change:transform;animation:ht-arrow 1.52s cubic-bezier(.42,0,.32,1) infinite}
-@keyframes ht-arrow{
- 0%,100%{transform:translate(0,0) scale(1,1)}
- 19%{transform:translate(-2px,2px) scale(.94,.94)}
- 43%{transform:translate(8px,-12px) scale(1.10,1.13)}
- 65%{transform:translate(-1px,1px) scale(.985,.98)}
- 83%{transform:translate(0,0) scale(1.005,1.008)}
-}
+#ht-motion-logo{position:absolute;left:50%;top:50%;width:min(320px,72vw);height:auto;aspect-ratio:727/230;transform:translate(-50%,-56%);overflow:visible;will-change:transform}
+#ht-motion-logo-static{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+/* The actual approved frames are decoded as one lightweight image. No JS path deformation. */
+#ht-motion-logo-elastic{position:absolute;display:none!important;width:109.6286%;height:auto;max-width:none;left:-4.8143%;top:-21.739%;pointer-events:none}
+#ht-motion-logo.ht-elastic-playing #ht-motion-logo-elastic{display:block!important}
+#ht-motion-logo.ht-elastic-playing #ht-motion-logo-static{visibility:hidden}
 #ht-motion-intro .ht-goal-loader{position:absolute;left:50%;top:calc(50% + min(65px,17vw));width:196px;height:58px;transform:translateX(-50%)}
-#ht-motion-intro.ht-docking .ht-arrow{animation:none}
 #ht-motion-intro.ht-docking .ht-goal-loader{opacity:0;transition:opacity 240ms ease-out}
 html.ht-motion-opening .halftime-brand .halftime-lockup{visibility:hidden}
 html.boot-error #ht-motion-intro{display:none!important}
@@ -41,7 +35,9 @@ html.boot-error.ht-motion-opening .halftime-brand .halftime-lockup{visibility:vi
 .ui-progress.ht-network{height:3px;opacity:1}
 .ui-progress.ht-network::before{animation:ui-progress 1.3s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){
- #ht-motion-logo .ht-arrow,.ht-goal-loader *,.ht-motion-img-pending{animation:none!important;transform:none}
+ .ht-goal-loader *,.ht-motion-img-pending{animation:none!important;transform:none}
+ #ht-motion-logo-elastic{display:none!important}
+ #ht-motion-logo-static{visibility:visible!important}
  .ht-goal-loader .ht-ball{transform:translate(100px,30px)}
  #ht-motion-intro .ht-goal-loader{transition:none}
 }
