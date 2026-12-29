@@ -22,11 +22,17 @@ def conferir(p):
     # Nota da ficha: sempre da temporada aberta.
     p.click("[data-nav=players]"); pronto(); inicial = contagem()
     p.click("#marketFilter"); p.fill("#budget", "3 milhões"); p.fill("#maxAge", "45"); p.click("#applyFilters")
-    p.fill("#playerSearch", "Robson"); p.wait_for_function("document.querySelectorAll('#marketResults tbody tr').length < 25")
-    lista = p.evaluate("""() => { const b = [...document.querySelectorAll('#marketResults tbody [data-profile]')].find(b => b.closest('tr').innerText.includes('Novorizontino'));
-      const n = b.closest('tr').querySelector('.score-trigger').innerText; b.click(); return n }""")
-    p.wait_for_function(FICHA, timeout=60000)
-    assert numero(p.inner_text(".hero-value")) == numero(lista), "ficha de 2026 diverge da lista"
+    # Sem nomes no teste: abre as linhas em ordem até achar uma ficha que tenha também 2025.
+    for n in range(40):
+        lista = p.evaluate("""n => { const r = [...document.querySelectorAll('#marketResults tbody tr')].filter(r => r.querySelector('.score-trigger'))[n];
+          const nota = r.querySelector('.score-trigger').innerText; r.querySelector('[data-profile]').click(); return nota }""", n)
+        p.wait_for_function(FICHA, timeout=60000)
+        assert numero(p.inner_text(".hero-value")) == numero(lista), "ficha de 2026 diverge da lista"
+        if p.evaluate("[...document.querySelectorAll('#profileSeason option')].some(o => o.text.startsWith('2025'))"):
+            break
+        p.click("[data-nav=players]"); pronto()
+    else:
+        raise AssertionError("nenhuma ficha com 2025 para conferir")
     for temporada in ("2025", "2024"):
         i = p.evaluate("t => [...document.querySelectorAll('#profileSeason option')].find(o => o.text.startsWith(t))?.value", temporada)
         if i is None:
