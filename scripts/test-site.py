@@ -54,8 +54,12 @@ with sync_playwright() as p:
     page.wait_for_function("!document.querySelector('#ht-motion-intro') && !document.documentElement.classList.contains('ht-motion-opening')", timeout=30000)
     assert page.locator(".halftime-lockup").first.is_visible(), "logo não encaixou no cabeçalho"
     assert page.evaluate("window.__motionTest.opening"), "abertura não foi montada"
+    assert not page.locator('#boardChips').is_visible(), "chips do campo voltaram"
+    assert not page.locator('#board #fillNote p.fora-lista').is_visible(), "aviso do elenco voltou ao campo tático"
+    assert not page.locator('#board #clubRankBrief>.rank-coverage').is_visible(), "aviso de cobertura voltou"
     page.click("[data-nav=players]")
     page.wait_for_function(VISIBLE, arg="#players [data-profile]", timeout=60000)
+    assert not page.locator('#marketChips').is_visible(), "microfiltros da lista voltaram"
     name = page.locator("#players [data-profile]:visible").first
     expected = name.inner_text().strip()
     name.click()
@@ -63,6 +67,7 @@ with sync_playwright() as p:
                            " return p && p.offsetParent && p.innerText.includes(n) }", arg=expected, timeout=60000)
     page.wait_for_function("document.querySelector('#profileContent').getAttribute('aria-busy') === 'false'", timeout=60000)
     page.wait_for_function("!document.querySelector('#profileContent .ht-goal-loader')", timeout=10000)
+    assert not page.locator('#profile .panel.confirmar').is_visible(), "confirmar antes da proposta voltou"
     if delayed:
         assert page.evaluate("window.__motionTest.goal"), "ficha assíncrona ficou sem mini-gols"
     for view in ("clubs", "compare", "sources", "board"):

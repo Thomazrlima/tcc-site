@@ -145,6 +145,33 @@ const observer=new MutationObserver(records=>{
  refresh()
 });
 observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['class','hidden','aria-busy','open']});
+// These are presentation edits explicitly requested after the animation approval.
+function requestedCleanup(){
+ const notice=$('#board #fillNote p.fora-lista');
+ const club=$('#clubSelect'),season=$('#clubSeason'),panel=$('#clubPanel');
+ const applies=notice&&panel&&club?.value===$('#boardClub')?.value&&['2026','official','snapshot'].includes(season?.value);
+ const old=panel?.querySelector(':scope > .ht-club-roster-notice');
+ if(!applies){old?.remove()}
+ else if(!old||old.textContent!==notice.textContent){
+  old?.remove();
+  const copy=notice.cloneNode(true);
+  copy.className='ht-club-roster-notice';
+  const head=panel.querySelector(':scope > .club-head');
+  if(head)head.after(copy);else panel.prepend(copy);
+ }
+ // Do not alter the roster or the original warning text; it is shown only in Clubes.
+ const hint=$('#board #slotHint');
+ if(hint&&/ · fora da lista de /.test(hint.textContent))hint.textContent=hint.textContent.replace(/ · fora da lista de .*$/,'');
+ for(const slot of document.querySelectorAll('#board #slots [aria-label*=", fora da lista do clube de "]')){
+  slot.setAttribute('aria-label',slot.getAttribute('aria-label').split(', fora da lista do clube de ')[0]);
+ }
+ // Keep the original reset behavior available within the filter dialog, without chips in the pages.
+ const dialog=$('#filterDialog'),reset=dialog?.querySelector('.ht-filter-reset');
+ const source=$('#boardChips .filter-reset,#marketChips .filter-reset');
+ if(dialog?.open&&source&&!reset){const copy=source.cloneNode(true);copy.className='text-button ht-filter-reset';dialog.querySelector('#applyFilters')?.before(copy)}
+ else if(reset&&(!source||!dialog?.open))reset.remove();
+}
+
 function sync(){
  const v=currentView(), key=v?.id, box=$('#uiFeedback'), failed=root.classList.contains('boot-error')||/^Falha/.test(box?.textContent||'');
  if(failed){engine='failed';reveal()}
@@ -154,7 +181,7 @@ function sync(){
   if(first||key!==active){active=key;first=false;enter(v,true)}else if(newNodes.length)enter(v,false,newNodes);
  }
  newNodes=[];
- manageText();manageSkeleton(v);retry(failed);
+ manageText();manageSkeleton(v);retry(failed);requestedCleanup();
  const hasLocal=[...textHosts,...skeletonHosts].some(viewportVisible);
  const busy=!failed&&(engine==='loading'||requestCount>0||[...document.querySelectorAll('[aria-busy=true]')].some(visible));
  bar.classList.toggle('on',busy&&!hasLocal&&!intro?.isConnected);
