@@ -29,7 +29,9 @@ globalThis.__saida={candidates:fotmobRanking.candidates,destinations:fotmobRanki
 s=s.replace(/INDIVIDUAIS_DO_BUILD/g,'[]').replace(/MOTOR_COM_PACOTES/g,'false');fs.writeFileSync(path.join(T,'__extrair.mjs'),s);
 for(const f of ['startup.mjs'])if(fs.existsSync(path.join(T,f)))fs.writeFileSync(path.join(T,f),fs.readFileSync(path.join(T,f),'utf8').replace(/INDIVIDUAIS_DO_BUILD/g,'[]').replace(/MOTOR_COM_PACOTES/g,'false'));
 const no=new Proxy(function(){},{get:(_,p)=>p===Symbol.toPrimitive?()=>'':p==='then'?undefined:no,set:()=>true,apply:()=>no,construct:()=>no});
-Object.defineProperty(globalThis,'window',{value:globalThis,configurable:true});globalThis.document=no;globalThis.localStorage={getItem:()=>null,setItem(){},removeItem(){}};globalThis.location={reload(){},search:'',hash:'',href:'http://local/'};
+Object.defineProperty(globalThis,'window',{value:globalThis,configurable:true});globalThis.document=no;
+// O histórico do navegador (historico.mjs) é criado já no import do motor.
+Object.assign(globalThis,{history:{state:null,replaceState(){},pushState(){},back(){}},addEventListener(){},HTMLDialogElement:class{}});globalThis.localStorage={getItem:()=>null,setItem(){},removeItem(){}};globalThis.location={reload(){},search:'',hash:'',href:'http://local/'};
 globalThis.fetch=async u=>{const f=path.join(T,String(u).replace(/^\.\//,'').split('?')[0]);return fs.existsSync(f)?new Response(fs.readFileSync(f)):new Response(null,{status:404})};
 const avisos=[];console.warn=(...a)=>avisos.push(a.map(String).join(' '));
 await import(pathToFileURL(path.join(T,'__extrair.mjs')));

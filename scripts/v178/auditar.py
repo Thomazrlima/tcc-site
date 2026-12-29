@@ -58,7 +58,7 @@ def v178(tmp, reserva=False):
     shutil.copytree(RAIZ / 'src', r / 'src'); shutil.copy2(RAIZ / 'scripts/build-motor.mjs', r / 'scripts'); (r / 'dist').symlink_to(RAIZ / 'dist')
     d = r / 'dados'; (d / 'dist').mkdir(parents=True); (d / 'src').symlink_to(DADOS / 'src')
     for p in (DADOS / 'dist').iterdir():
-        if 'v178' not in p.name: (d / 'dist' / p.name).symlink_to(p)
+        if not re.match(r'(engine|shell|startup|fichas|sob-demanda)-', p.name) or 'v178' not in p.name: (d / 'dist' / p.name).symlink_to(p)
     with open(r / 'src/motor/motor.mjs', 'a') as f: f.write(EXTRACAO)
     subprocess.run(['node', r / 'scripts/build-motor.mjs'], check=True, capture_output=True, env={**os.environ, 'HALFTIME_DADOS_DIR': str(d)})
     return (d / 'dist' / ('engine-fallback-v178.mjs' if reserva else 'engine-v178.mjs')).read_text()

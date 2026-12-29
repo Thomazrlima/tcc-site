@@ -24,7 +24,7 @@ def motor_da_busca(tmp):
     (tmp / 'scripts').mkdir(); shutil.copytree(RAIZ / 'src', tmp / 'src'); shutil.copy2(RAIZ / 'scripts/build-motor.mjs', tmp / 'scripts'); (tmp / 'dist').symlink_to(RAIZ / 'dist')
     d = tmp / 'dados'; (d / 'dist').mkdir(parents=True); (d / 'src').symlink_to(DADOS / 'src')
     for p in (DADOS / 'dist').iterdir():
-        if 'v178' not in p.name: (d / 'dist' / p.name).symlink_to(p)
+        if not re.match(r'(engine|shell|startup|fichas|sob-demanda)-', p.name) or 'v178' not in p.name: (d / 'dist' / p.name).symlink_to(p)
     m = tmp / 'src/motor/motor.mjs'; s = m.read_text()
     for de, para in (('let res=distinctClubCandidates([...f.ranked,...f.unscored])', 'let res=([...f.ranked,...f.unscored])'),
                      ('state.marketResults=rs;', 'state.marketResults=rs;window.chavesDaBusca=rs.map(r=>[String(r.id),[r.name,...(r.identityAliases||[])].map(normName)]);'),

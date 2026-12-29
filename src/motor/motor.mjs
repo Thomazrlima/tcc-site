@@ -25,13 +25,13 @@ import {espnBridgeOnly} from './espn-role-bridge-v153.mjs';
 function seasonOnly(index,row,options,data){return seasonOnlyBase(index,row,options,data)??espnBridgeOnly(index,row,options)??iagoBridgeOnly(index,row,options)??rodineiBridgeOnly(index,row,options)??christianBridgeOnly(index,row,options)??dmBridgeOnly166(index,row,options)}
 import {rankProjectedProfit} from './sort-profit-v135.mjs';
 import {decodePackedMarket} from './market-history-packed-v135.mjs';
-import {rankingTechnicalRecords} from './profile-ranking-evidence-v133.mjs';
+import {installCorrecoes178,zerosCartao178,rankingTechnicalRecords} from './correcoes-v178.mjs';
 import {presentationRecord} from './presentation-record-v131.mjs';
 import {marketProfileIndex,applyVerifiedMarketProfile} from './market-profile-v130.mjs';
 import {marketRelinkIndex,applyMarketRelink} from './market-identity-v129.mjs';
 import {marketPatchIndex,applyMarketPatch} from './current-market-patch-v123.mjs';
 import {officialSportLookup,enrichOfficialSport} from './official-sport-link-v120.mjs';
-import {rankFotmobV105 as rankFotmobCore,resolveCandidate as fotmobCandidate,resolveDestination as fotmobDestination,contextualScore as fotmobContextualScore,fotmobRole} from './fotmob-ranking-v164.mjs';
+import {rankFotmobV105 as rankFotmobCore,resolveCandidate as fotmobCandidate,resolveDestination as fotmobDestination,contextualScore as fotmobContextualScore,fotmobRole} from './fotmob-ranking-v178.mjs';
 import {technicalProfilePanel,bindTechnicalProfiles,historicalTechnicalAvailable,loadHistoricalTechnical,historicalTechnicalProfilePanel} from './profile-technical-v178.mjs';
 import {loadRosterOverlay,loadHistoricalSupplement,historicalSupplementHistory,displayNameRegistry,applyDisplayName} from './historical-overlays-v155.mjs';
 import {loadHistoricalCbfCatalog,emptyCbfClubCatalog,historicalCbfMeta,historicalCbfClubIds,loadHistoricalCbfRoster} from './historical-cbf-clubs-v119.mjs';
@@ -92,7 +92,7 @@ if(scoreDataVersion==='v115'&&['V126','V128','V129'].includes(identityOverlay?.v
 if(identityOverlay?.version==='V129'){try{const x=await recovery137Promise,cs=Object.entries(x?.candidates||{}),ps=Object.entries(x?.profiles||{});if(x?.version!=='V142'||cs.length!==87||ps.length!==41||cs.some(([k,c])=>identityOverlay.candidates[k]||fotmobRanking.candidates[k]||k!==c.verifiedPhase.split('-')[0]+'|'+c.canonicalId+'|'+c.canonicalClubId||!Number.isFinite(c.general)||!c.identitySha256||c.minutes<600||!c.detail?.roles)||ps.some(([k])=>identityOverlay.profiles[k]))throw Error('Recovery V137 inválida');Object.assign(identityOverlay.candidates,x.candidates);Object.assign(identityOverlay.profiles,x.profiles);if(scoreDataVersion==='v115')for(const [k,c] of cs)if(c.minutes>=900||(c.provisional===true&&c.minutes>=600))fotmobRanking.candidates[k]=c;}catch(e){console.warn('Recuperação V137 indisponível; V136 preservada',e)}}
 await respiro();
 installRepairScores(fotmobRanking,identityOverlay);
-const season139=await season139Promise;installNeutralScore(fotmobRanking,season139,identityOverlay);installShortScore(fotmobRanking,identityOverlay);installRoleCalibration(fotmobRanking,identityOverlay);installResidual(fotmobRanking,identityOverlay);installPositionRecovery(fotmobRanking,identityOverlay);installResidual159(fotmobRanking,identityOverlay);installLuca163(fotmobRanking,identityOverlay);installBritez164(fotmobRanking,identityOverlay);
+const season139=await season139Promise;installNeutralScore(fotmobRanking,season139,identityOverlay);installShortScore(fotmobRanking,identityOverlay);installRoleCalibration(fotmobRanking,identityOverlay);installResidual(fotmobRanking,identityOverlay);installPositionRecovery(fotmobRanking,identityOverlay);installResidual159(fotmobRanking,identityOverlay);installLuca163(fotmobRanking,identityOverlay);installBritez164(fotmobRanking,identityOverlay);installCorrecoes178(fotmobRanking,identityOverlay,season139);
 function rankFotmobV105(index,rows,options={}){
  const result=rankFotmobCore(index,rows,options);
  if(options.mode==='club'||options.role)return result;
@@ -104,7 +104,7 @@ function rankFotmobV105(index,rows,options={}){
 document.documentElement.dataset.scoreDataVersion=scoreDataVersion;
 async function loadTechnicalCounts(){try{const m=await requiredData('technical-counts-manifest-v131.json');if(m.version!=='V130-source-audit'||m.files.length!==4||m.total!==716)throw Error('Manifesto técnico inválido');const result={version:m.version,sourceManifest:m.sourceManifest,patches:{}};for(const part of await Promise.all(m.files.map(requiredData))){if(part.version!==m.version)throw Error('Versão técnica divergente');for(const [key,v]of Object.entries(part.patches||{})){if(result.patches[key])throw Error('Duplicata técnica');result.patches[key]=v;}}if(Object.keys(result.patches).length!==m.total)throw Error('Cobertura técnica incompleta');return result}catch(e){console.warn('Detalhes técnicos V131 indisponíveis',e);return null}}
 const [technicalCounts,annualDisplayPolicy]=await Promise.all([loadTechnicalCounts(),requiredData('annual-display-v131.json').catch(()=>null)]);
-const statDisplay=r=>displayESPN160(r,verifiedSeasonDisplay(r,presentationRecord(r,fotmobCandidate(fotmobRanking,r),technicalCounts,annualDisplayPolicy)));
+const statDisplay=r=>zerosCartao178(r,displayESPN160(r,verifiedSeasonDisplay(r,presentationRecord(r,fotmobCandidate(fotmobRanking,r),technicalCounts,annualDisplayPolicy))));
 
 const lowerFiles=["lower-uru1-01-v110.json"];
 const lowerCurrent=await Promise.all(lowerFiles.map(requiredData)).then(x=>{const rows=x.flatMap(v=>v.players||[]);if(rows.length!==363)throw Error('Base descritiva incompleta: '+rows.length);return rows;}).catch(e=>{document.querySelector('main').innerHTML='<div class="panel empty-result"><h2>Dados indisponíveis nesta carga</h2><p>Não foi possível carregar todas as ligas. Tente novamente.</p><button id="retryDataLoad" class="primary">Recarregar</button></div>';$('retryDataLoad').onclick=()=>location.reload();throw e;});
