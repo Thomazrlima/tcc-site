@@ -11,7 +11,8 @@ export function lerLinha(botao){
  const linha=botao.closest('tr,article.candidate,.club-row,.slot-current'),d=botao.dataset,vaga=linha?.matches('.slot-current');
  const visivel=texto(botao)||(vaga?texto(linha.querySelector('#slotHint')):'');
  const r={id:d.profile,liga:d.league||'',fonte:d.source,observacao:d.observationKey,nome:visivel,avatar:'',clube:'',divisao:'',posicao:'',numeros:{},valor:'',data:'',projecao:'',nota:'',faixa:'',rotuloNota:''};
- if(!linha||vaga)return r;
+ // O cabeçalho do comparador é uma linha com vários atletas: dela não se copia nada.
+ if(!linha||vaga||linha.closest('thead'))return r;
  const html=s=>linha.querySelector(s)?.outerHTML||'';
  r.avatar=html('.avatar');
  r.clube=[...linha.querySelectorAll('.crest')].map(x=>x.outerHTML).join('')+html('.club-label');
