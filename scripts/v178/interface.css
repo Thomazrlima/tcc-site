@@ -20,6 +20,8 @@
 /* Esqueleto da tela: ocupa o lugar de <main> sempre que ele estiver oculto, sem JavaScript. */
 .boot{display:block;max-width:1580px;margin:auto;padding:19px clamp(14px,3vw,40px) 26px}
 main:not([hidden])+.boot{display:none}
+/* O rodapé nasce abaixo da dobra: conteúdo que chega depois não o empurra à vista. */
+main{min-height:100vh}
 /* Uma só camada animada: um brilho por bloco atrasava o shell em aparelhos lentos. */
 .boot .skeleton::after{content:none}
 .boot-grid,.boot-list{animation:boot-pulse 1.1s ease-in-out infinite alternate}
