@@ -15,7 +15,7 @@ function loader(){
 const introGoal=loader();intro?.append(introGoal);
 const marked=name=>performance.getEntriesByName(name,'mark').length>0;
 let engine=marked('live:ready')?'ready':marked('live:start')?'loading':'idle';
-let queued=false, active=null, first=true, docking=false, lastInput=0;
+let queued=false, docking=false, lastInput=0;
 let requestCount=0;
 
 function refresh(){if(!queued){queued=true;requestAnimationFrame(()=>{queued=false;sync()})}}
@@ -94,35 +94,8 @@ function retry(show){
  add.addEventListener('click',e=>{e.stopPropagation();location.reload()});box.append(add);
 }
 
-// Animate meaningful blocks independently; never animate offscreen rows or introduce layout shifts.
-const seen=new WeakSet(), running=new WeakMap();
-const blocks='.head,.market-tools,.club-toolbar,.market-summary,.panel,.candidate,.source-grid>article,.club-row,.player-hero,.profile-tabs,.profile-grid>*,tbody>tr,#boardResults>article,#sourceCoverage>*,#comparison>*,.board-grid>*,.board-layout>*,.pitch,.board-controls,.board-card,.market-chips';
-function enter(view,full=false,added=[]){
- if(!view||still.matches)return;
- let list=[];
- if(full){
-  list=[...view.querySelectorAll(blocks),...view.children].sort((a,b)=>a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING?-1:1);
- }else{
-  for(const n of added)if(n.nodeType===1&&view.contains(n)){
-   if(n.matches(blocks))list.push(n);
-   list.push(...n.querySelectorAll(blocks));
-  }
- }
- let filtered=[];
- for(const e of list){
-  if(filtered.length>=12)break;
-  if(e.matches('.ht-goal-loader,.skeleton,[data-carregando]')||!viewportVisible(e)||(!full&&seen.has(e)))continue;
-  // Do not animate both a wrapper and its children. Keep the content groups separate.
-  if(filtered.some(p=>p===e||p.contains(e)))continue;
-  if(!e.matches('.head,.market-tools,.club-toolbar,.market-summary,.player-hero,.profile-tabs,.candidate,.club-row,tbody>tr') && [...e.querySelectorAll(blocks)].some(child=>child!==e&&viewportVisible(child)&&!child.matches('.skeleton,[data-carregando]')))continue;
-  filtered.push(e);
- }
- filtered.forEach((e,i)=>{
-  seen.add(e);running.get(e)?.cancel();
-  const a=e.animate([{opacity:.42,transform:'translate3d(0,10px,0)'},{opacity:1,transform:'translate3d(0,-1px,0)',offset:.82},{opacity:1,transform:'translate3d(0,0,0)'}],{duration:230,delay:Math.min(i*35,140),easing:'cubic-bezier(.2,.65,.25,1)',fill:'backwards'});
-  running.set(e,a);
- });
-}
+// Conteúdo analítico é estático. Animação permanece apenas na abertura e
+// durante esperas reais; títulos, fotos, linhas, cards e gráficos não se movem.
 // Existing loading labels are kept for assistive technology, but the visual is the goal animation.
 const pendingText=/^\s*(Carregando(?:\s|…|\.|$)|Procurando também fora dos filtros)/i;
 const waitingSelectors='.empty-result,.panel,.incumbent-body p,.fora-filtros,#uiFeedback,#marketCount,#fillNote,#fillNote span,#fillNote p,#boardNote,#profileContent h1';
@@ -172,10 +145,9 @@ function images(parent=document){
 function doneImage(e){if(e.target instanceof HTMLImageElement){e.target.classList.remove('ht-motion-img-pending');imgObserver.unobserve(e.target)}}
 document.addEventListener('load',doneImage,true);document.addEventListener('error',doneImage,true);
 
-let newNodes=[];
 const observer=new MutationObserver(records=>{
  for(const m of records)if(m.type==='childList'){
-  for(const n of m.addedNodes)if(n.nodeType===1&&!n.matches('.ht-goal-loader,.ui-progress')){newNodes.push(n);images(n)}
+  for(const n of m.addedNodes)if(n.nodeType===1&&!n.matches('.ht-goal-loader,.ui-progress')){images(n)}
  }
  refresh()
 });
@@ -213,9 +185,7 @@ function sync(){
  // A real usable shell, not the invisible engine handoff, triggers docking.
  if(v&&visible(v)){
   if(intro?.isConnected&&!docking)reveal();
-  if(first||key!==active){active=key;first=false;enter(v,true)}else if(newNodes.length)enter(v,false,newNodes);
  }
- newNodes=[];
  manageText();manageSkeleton(v);retry(failed);requestedCleanup();
  const hasLocal=[...textHosts,...skeletonHosts].some(viewportVisible);
  const busy=!failed&&(engine==='loading'||requestCount>0||[...document.querySelectorAll('[aria-busy=true]')].some(visible));

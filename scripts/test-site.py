@@ -43,7 +43,13 @@ with sync_playwright() as p:
         time.sleep(0.55)
         route.continue_()
     page.route("**/fichas-v178/*.json.gz", delay_profile)
-    page.add_init_script("""document.addEventListener('DOMContentLoaded', () => {
+    page.add_init_script("""window.__contentMotion = [];
+    const nativeAnimate = Element.prototype.animate;
+    Element.prototype.animate = function(...args) {
+      if (this.closest('main, dialog') && !this.closest('.ht-goal-loader, .skeleton, [data-carregando]')) window.__contentMotion.push(this.tagName + '.' + this.className);
+      return nativeAnimate.apply(this, args);
+    };
+    document.addEventListener('DOMContentLoaded', () => {
       window.__motionTest = { goal: false, opening: !!document.querySelector('#ht-motion-intro'), docked: false, layoutStable: true };
       new MutationObserver(() => {
         if (document.querySelector('#profileContent .ht-goal-loader')) window.__motionTest.goal = true;
@@ -82,6 +88,19 @@ with sync_playwright() as p:
     for view in ("clubs", "compare", "sources", "board"):
         page.click(f"[data-nav={view}]")
         page.wait_for_function(VISIBLE, arg=f"#{view}", timeout=60000)
+    # Compare real players, not only the empty comparison view.
+    page.click("[data-nav=players]")
+    page.wait_for_function("document.querySelectorAll('#players tbody [data-compare]').length >= 2", timeout=60000)
+    page.locator("#players tbody [data-compare]").nth(0).click()
+    page.locator("#players tbody [data-compare]").nth(1).click()
+    page.click("[data-nav=compare]")
+    page.wait_for_function("!!document.querySelector('#comparison table thead') && !!document.querySelector('#comparison table tbody tr')", timeout=60000)
+    assert page.evaluate("window.__contentMotion.length === 0"), "títulos ou elementos analíticos ainda foram animados"
+    assert page.evaluate("Array.from(document.querySelectorAll('#compare h1,#comparison table,#comparison table thead,#comparison tbody tr')).every(e=>getComputedStyle(e).animationName==='none')"), "tabela de comparação recebeu animação CSS"
+    page.click("[data-nav=players]")
+    page.wait_for_function("document.querySelectorAll('#players tbody [data-compare][aria-pressed=true]').length >= 2", timeout=60000)
+    page.locator("#players tbody [data-compare][aria-pressed=true]").first.click()
+    page.locator("#players tbody [data-compare][aria-pressed=true]").first.click()
     defeitos.conferir(page)
     # Desktop and reduced-motion: same real layout, no stranded intro.
     desk = browser.new_page(viewport={"width": 1440, "height": 900}, reduced_motion="reduce")
