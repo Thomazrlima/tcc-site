@@ -14,11 +14,26 @@ npm test        # monta e testa num navegador (exige playwright)
 
 O build usa `../tcc-dados`, se existir, ou baixa o repositório sozinho, e confere o SHA-256 de cada arquivo. Não envie dados do `tcc-dados` para cá: este repositório é público.
 
-## Versão operacional atual (V177, 28/12/2026)
+## Versão atual: V178 (28/12/2026)
 
-[Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site).
+[Abrir o Halftime](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site) (o endereço publicado pode ainda estar na versão anterior).
 
-**Escopo ativo: 10 ligas**, incluindo Série A/B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. Série C/D excluídas por cobertura insuficiente; preservadas no acervo acadêmico. 3.552 recortes atleta–liga, 3.140 valores de mercado (88,4%), 3.013 projeções (96,0% dos preços), 2.511 scores (70,7%) e 2.309 recortes com score, preço e projeção. Série A: 478/515 notas com ≥300 minutos (92,8%); Série B: 439/539 (81,4%). Uruguai permanece sem score técnico, pois a evidência não é suficiente. A redução do universo é uma mudança de escopo, não prova de melhora preditiva.
+**10 ligas:** Brasileirão Série A e B, Argentina, México, Colômbia, Uruguai, Chile, Equador, Peru e Bolívia. As Séries C e D ficam fora por cobertura insuficiente. São 3.552 recortes atleta–liga, 3.140 valores de mercado (88,4%), 3.013 projeções (96,0% dos valores), 2.511 notas (70,7%) e 2.309 recortes com nota, valor e projeção. Entre quem tem 300 minutos ou mais, há nota para 478 de 515 na Série A (92,8%) e 439 de 539 na Série B (81,4%). O Uruguai não tem nota técnica, por falta de evidência.
+
+- **Campo tático, Jogadores, Clubes, Comparar e Dados**, com seleção de temporada e orçamento.
+- **Nota geral** e **encaixe no clube**, de 0 a 100, por função e com peso da liga. Valor de mercado e projeção até junho de 2027 não entram na nota; a margem de erro da projeção aparece só no "?".
+- Gols, assistências e chances valem 0 quando a fonte cobre o atleta e ele não tem nenhum; sem cobertura, aparece "—".
+- Goleiros: bolas longas certas saíram da nota, e gols evitados divide o peso com a % de defesas quando a fonte a traz.
+- O índice ofensivo (55% assistências, 35% gols e 10% continuidade) vale até 2025.
+- Fontes: FotMob, ESPN, CBF e Transfermarkt. Nenhum dado ausente é inventado.
+
+Decisões e auditoria: [docs/v178](docs/v178/AUDITORIA.md) · [glossário](docs/v178/GLOSSARIO.md). Testes no navegador, sobre o site montado: `scripts/test-site.py`, `scripts/v178/testar-voltar.py` e `scripts/v178/testar-transferidos.py`.
+
+## Histórico de releases
+
+O texto abaixo descreve versões anteriores, com os termos e números da época.
+
+### V133 a V177
 
 - [V177 — paridade das estatísticas](docs/v177/README.md): mesma fonte e exposição no cartão resumido/avançado, métricas complementares sem repetição.
 
@@ -44,7 +59,7 @@ O build usa `../tcc-dados`, se existir, ou baixa o repositório sozinho, e confe
 
 - [V165 — Rodinei e Christian: identificação, equivalências, testes e limites](docs/v165/README.md).
 
-- Campo tático, jogadores, clubes, comparação e dados; seletor visual com escudos, temporadas e orçamento.
+- Campo tático, jogadores, clubes, comparação e dados (V177); seletor visual com escudos, temporadas e orçamento.
 - Score geral e encaixe por função e clube, com ponderação de liga; preço e projeção separados do score.
 - Ficha com métricas resumidas e avançadas no mesmo painel. Recuperação verificável de 437 recortes técnicos e enriquecimento de 63; dados detalhados carregados por fragmentos.
 - Fontes: FotMob, ESPN, CBF e Transfermarkt. Nenhum dado ausente é inventado. Projeção até junho de 2027 condicionada à qualidade da referência disponível.
@@ -79,7 +94,7 @@ O código é público; bases derivadas extensas e arquivos detalhados permanecem
 
 - V140: mais sete scores brasileiros, oito recortes de estatísticas resumidas recuperados com fonte coerente, 2.156 recortes completos; correção de identidade/mercado, cache reconstruído e QA mobile 390px. O motor e dados derivados (score-recovery-v140.json, season-general-v140.json, market-scout-v140.mjs e season-display-v140.mjs) permanecem no Site publicado e no repositório acadêmico privado, junto das evidências; restaure-os para executar o código público. Veja [V140](docs/v140/README.md).
 
-## Histórico de releases
+
 
 ### V123 (arquivado)
 
@@ -93,7 +108,7 @@ O código é público; bases derivadas extensas e arquivos detalhados permanecem
 
 V123 utiliza FotMob como fonte técnica preferencial, ESPN complementar, CBF para os recortes oficiais no Brasil e Transfermarkt para avaliações financeiras datadas. O score contextual experimental está disponível na temporada Atual; as temporadas históricas preservam a metodologia anterior. A nota considera percentis ponderados por posição, necessidades coletivas e força relativa de liga; não estima preço de contratação. Não há nota quando identidade, função, recorte ou métricas não são suficientes. 1.798 atletas vinculados de 2.882 atletas únicos na coorte técnica (62,4%); 174 destinos contextualizados em nove ligas. Série C, Série D e Uruguai integram a consulta descritiva, com dados oficiais; não recebem score sem cobertura técnica equivalente. No universo completo de 12 ligas são 6.427 atletas únicos. A cobertura não é a totalidade dos elencos ou do universo FotMob.
 
-Para executar uma cópia histórica completa da V123 com os insumos daquela versão, sirva o respectivo diretório `dist` por HTTP. Para a V177 atual, use o build descrito no início deste README. A integração usa `dist/fotmob-ranking-v108.mjs` e `dist/fotmob-ranking-index-v115.json`; o código está separado dos conjuntos acadêmicos privados. Confira [QA responsivo](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/qa-responsive-v108.html) e [registro V108](docs/QA-V108.md), [universo V115](docs/full-universe-v115.json) e [auditoria de sensibilidade](docs/SENSIBILIDADE-V110.md).
+Para executar uma cópia histórica completa da V123 com os insumos daquela versão, sirva o respectivo diretório `dist` por HTTP. Para a versão atual, use o build descrito no início deste README. A integração usa `dist/fotmob-ranking-v108.mjs` e `dist/fotmob-ranking-index-v115.json`; o código está separado dos conjuntos acadêmicos privados. Confira [QA responsivo](https://scout-sul-thomaz.admirablepeacock64.chatgpt.site/qa-responsive-v108.html) e [registro V108](docs/QA-V108.md), [universo V115](docs/full-universe-v115.json) e [auditoria de sensibilidade](docs/SENSIBILIDADE-V110.md).
 
 
 ## Fluxo real da aplicação (V119)

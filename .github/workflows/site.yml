@@ -19,9 +19,21 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      # Usa a branch de mesmo nome no tcc-dados, se existir; senão, a main.
       - uses: actions/checkout@v4
+        id: dados
+        continue-on-error: true
         with:
           repository: Thomazrlima/tcc-dados
+          ref: ${{ github.head_ref || github.ref_name }}
+          token: ${{ secrets.TCC_DADOS_TOKEN }}
+          path: .halftime-cache/tcc-dados
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        if: steps.dados.outcome == 'failure'
+        with:
+          repository: Thomazrlima/tcc-dados
+          ref: main
           token: ${{ secrets.TCC_DADOS_TOKEN }}
           path: .halftime-cache/tcc-dados
           persist-credentials: false

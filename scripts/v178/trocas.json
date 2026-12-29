@@ -1,0 +1,2172 @@
+[
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Score geral estimado por equivalência",
+  "para": "'Nota geral estimada por equivalência",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Score geral estimado por equivalência",
+  "para": "'Nota geral estimada por equivalência",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Score geral: média dos encaixes",
+  "para": "'Nota geral: média dos encaixes",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Score geral: média dos encaixes",
+  "para": "'Nota geral: média dos encaixes",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "estimativa de score geral a partir",
+  "para": "estimativa de nota geral a partir",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "estimativa de score geral a partir",
+  "para": "estimativa de nota geral a partir",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": ":'Score geral')+' · 2026</strong>'",
+  "para": ":'Nota geral')+' · 2026</strong>'",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": ":'Score geral')+' · 2026</strong>'",
+  "para": ":'Nota geral')+' · 2026</strong>'",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<p>Score por função e liga, com fonte",
+  "para": "<p>Nota por função e liga, com fonte",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<p>Score por função e liga, com fonte",
+  "para": "<p>Nota por função e liga, com fonte",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "?'Encaixe':'Score geral'):'')",
+  "para": "?'Encaixe':'Nota geral'):'')",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "?'Encaixe':'Score geral'):'')",
+  "para": "?'Encaixe':'Nota geral'):'')",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Score de encaixe'",
+  "para": "'Encaixe'",
+  "ocorrencias": 1,
+  "motivo": "Encaixe já é a nota contextual; o mesmo valor aparece como \"Encaixe\" no cartão."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Score de encaixe'",
+  "para": "'Encaixe'",
+  "ocorrencias": 1,
+  "motivo": "Encaixe já é a nota contextual; o mesmo valor aparece como \"Encaixe\" no cartão."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "(query.latest?'Score geral':",
+  "para": "(query.latest?'Nota geral':",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "(query.latest?'Score geral':",
+  "para": "(query.latest?'Nota geral':",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<h3>Score geral</h3>",
+  "para": "<h3>Nota geral</h3>",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<h3>Score geral</h3>",
+  "para": "<h3>Nota geral</h3>",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Equivalência de score geral para ponta",
+  "para": "Equivalência de nota geral para ponta",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Equivalência de score geral para ponta",
+  "para": "Equivalência de nota geral para ponta",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<p>Score geral da competição",
+  "para": "<p>Nota geral da competição",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<p>Score geral da competição",
+  "para": "<p>Nota geral da competição",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<p>Score FotMob por função",
+  "para": "<p>Nota FotMob por função",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<p>Score FotMob por função",
+  "para": "<p>Nota FotMob por função",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "atletas. Score não mede",
+  "para": "atletas. O índice não mede",
+  "ocorrencias": 1,
+  "motivo": "A frase explica o índice ofensivo de 2025, não a nota de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "atletas. Score não mede",
+  "para": "atletas. O índice não mede",
+  "ocorrencias": 1,
+  "motivo": "A frase explica o índice ofensivo de 2025, não a nota de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "valor de mercado; score e minutagem divididos",
+  "para": "valor de mercado; nota e minutagem divididas",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "valor de mercado; score e minutagem divididos",
+  "para": "valor de mercado; nota e minutagem divididas",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Scores',total.score]",
+  "para": "['Notas',total.score]",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Scores',total.score]",
+  "para": "['Notas',total.score]",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<small>Score + mercado + projeção</small>",
+  "para": "<small>Nota, valor de mercado e projeção</small>",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<small>Score + mercado + projeção</small>",
+  "para": "<small>Nota, valor de mercado e projeção</small>",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<small>Score sem preço</small>",
+  "para": "<small>Nota sem valor de mercado</small>",
+  "ocorrencias": 1,
+  "motivo": "Valor de mercado é avaliação publicada, não preço de negociação."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<small>Score sem preço</small>",
+  "para": "<small>Nota sem valor de mercado</small>",
+  "ocorrencias": 1,
+  "motivo": "Valor de mercado é avaliação publicada, não preço de negociação."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<small>Preço sem score</small>",
+  "para": "<small>Valor de mercado sem nota</small>",
+  "ocorrencias": 1,
+  "motivo": "Valor de mercado é avaliação publicada, não preço de negociação."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<small>Preço sem score</small>",
+  "para": "<small>Valor de mercado sem nota</small>",
+  "ocorrencias": 1,
+  "motivo": "Valor de mercado é avaliação publicada, não preço de negociação."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "track('Score',r.score",
+  "para": "track('Nota',r.score",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "track('Score',r.score",
+  "para": "track('Nota',r.score",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "tem simultaneamente preço menor ou igual",
+  "para": "tem simultaneamente valor de mercado menor ou igual",
+  "ocorrencias": 1,
+  "motivo": "Valor de mercado é avaliação publicada, não preço de negociação."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "tem simultaneamente preço menor ou igual",
+  "para": "tem simultaneamente valor de mercado menor ou igual",
+  "ocorrencias": 1,
+  "motivo": "Valor de mercado é avaliação publicada, não preço de negociação."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Não usa a estimativa de preço.",
+  "para": "Não usa a projeção.",
+  "ocorrencias": 1,
+  "motivo": "A estimativa financeira do site se chama projeção."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Não usa a estimativa de preço.",
+  "para": "Não usa a projeção.",
+  "ocorrencias": 1,
+  "motivo": "A estimativa financeira do site se chama projeção."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "O preço não entra na nota.",
+  "para": "O valor de mercado não entra na nota.",
+  "ocorrencias": 1,
+  "motivo": "Valor de mercado é avaliação publicada, não preço de negociação."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "O preço não entra na nota.",
+  "para": "O valor de mercado não entra na nota.",
+  "ocorrencias": 1,
+  "motivo": "Valor de mercado é avaliação publicada, não preço de negociação."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "A triagem financeira aceita preços do ano e do anterior; preços mais antigos",
+  "para": "A triagem financeira aceita avaliações do ano e do anterior; avaliações mais antigas",
+  "ocorrencias": 1,
+  "motivo": "Valor de mercado é avaliação publicada, não preço de negociação."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "A triagem financeira aceita preços do ano e do anterior; preços mais antigos",
+  "para": "A triagem financeira aceita avaliações do ano e do anterior; avaliações mais antigas",
+  "ocorrencias": 1,
+  "motivo": "Valor de mercado é avaliação publicada, não preço de negociação."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Atletas simulados não representam",
+  "para": "Jogadores simulados não representam",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Atletas simulados não representam",
+  "para": "Jogadores simulados não representam",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "outra liga do mesmo atleta)",
+  "para": "outra liga do mesmo jogador)",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "outra liga do mesmo atleta)",
+  "para": "outra liga do mesmo jogador)",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "O mesmo atleta pode aparecer",
+  "para": "O mesmo jogador pode aparecer",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "O mesmo atleta pode aparecer",
+  "para": "O mesmo jogador pode aparecer",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Atleta do elenco'",
+  "para": "'Jogador do elenco'",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Atleta do elenco'",
+  "para": "'Jogador do elenco'",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "placeholder=\"Buscar atleta no elenco\" aria-label=\"Buscar atleta no elenco\"",
+  "para": "placeholder=\"Buscar jogador no elenco\" aria-label=\"Buscar jogador no elenco\"",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "placeholder=\"Buscar atleta no elenco\" aria-label=\"Buscar atleta no elenco\"",
+  "para": "placeholder=\"Buscar jogador no elenco\" aria-label=\"Buscar jogador no elenco\"",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Sem atleta nesse recorte.",
+  "para": "Nenhum jogador neste recorte.",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Sem atleta nesse recorte.",
+  "para": "Nenhum jogador neste recorte.",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Atleta inserido como hipótese",
+  "para": "'Jogador inserido como hipótese",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Atleta inserido como hipótese",
+  "para": "'Jogador inserido como hipótese",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "new Set(rs.map(r=>r.id)).size+' atletas'",
+  "para": "contagem(new Set(rs.map(r=>r.id)).size,'jogador','jogadores')",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga. Corrige também \"1 atletas\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "new Set(rs.map(r=>r.id)).size+' atletas'",
+  "para": "contagem(new Set(rs.map(r=>r.id)).size,'jogador','jogadores')",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga. Corrige também \"1 atletas\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "textContent=rs.length+' atletas'",
+  "para": "textContent=contagem(rs.length,'jogador','jogadores')",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga. Corrige também \"1 atletas\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "textContent=rs.length+' atletas'",
+  "para": "textContent=contagem(rs.length,'jogador','jogadores')",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga. Corrige também \"1 atletas\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "textContent=rs.length+(keeperBasis==='observed'?' registros informativos':' goleiros elegíveis')",
+  "para": "textContent=keeperBasis==='observed'?contagem(rs.length,'registro informativo','registros informativos'):contagem(rs.length,'goleiro elegível','goleiros elegíveis')",
+  "ocorrencias": 1,
+  "motivo": "Singular correto."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "textContent=rs.length+(keeperBasis==='observed'?' registros informativos':' goleiros elegíveis')",
+  "para": "textContent=keeperBasis==='observed'?contagem(rs.length,'registro informativo','registros informativos'):contagem(rs.length,'goleiro elegível','goleiros elegíveis')",
+  "ocorrencias": 1,
+  "motivo": "Singular correto."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "textContent=rs.length+(active.role==='Goalkeeper'&&keeperBasis==='observed'?' registros':' candidatos')",
+  "para": "textContent=active.role==='Goalkeeper'&&keeperBasis==='observed'?contagem(rs.length,'registro','registros'):contagem(rs.length,'candidato','candidatos')",
+  "ocorrencias": 1,
+  "motivo": "Singular correto."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "textContent=rs.length+(active.role==='Goalkeeper'&&keeperBasis==='observed'?' registros':' candidatos')",
+  "para": "textContent=active.role==='Goalkeeper'&&keeperBasis==='observed'?contagem(rs.length,'registro','registros'):contagem(rs.length,'candidato','candidatos')",
+  "ocorrencias": 1,
+  "motivo": "Singular correto."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": " · Apenas atletas com dados",
+  "para": " · Apenas jogadores com dados",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": " · Apenas atletas com dados",
+  "para": " · Apenas jogadores com dados",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "||'Atleta',photo",
+  "para": "||'Jogador',photo",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "||'Atleta',photo",
+  "para": "||'Jogador',photo",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Atleta fora dos critérios do grupo",
+  "para": "'Jogador fora dos critérios do grupo",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Atleta fora dos critérios do grupo",
+  "para": "'Jogador fora dos critérios do grupo",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "na fonte para este atleta.",
+  "para": "na fonte para este jogador.",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "na fonte para este atleta.",
+  "para": "na fonte para este jogador.",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "FICHA DO ATLETA",
+  "para": "FICHA DO JOGADOR",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "FICHA DO ATLETA",
+  "para": "FICHA DO JOGADOR",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "pelo identificador do atleta.",
+  "para": "pelo identificador do jogador.",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "pelo identificador do atleta.",
+  "para": "pelo identificador do jogador.",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Selecione até três atletas na lista de observação.",
+  "para": "Nenhum jogador selecionado. Use “Comparar” em Jogadores ou no Campo tático para escolher até três.",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga. \"Lista de observação\" não existe na interface."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Selecione até três atletas na lista de observação.",
+  "para": "Nenhum jogador selecionado. Use “Comparar” em Jogadores ou no Campo tático para escolher até três.",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga. \"Lista de observação\" não existe na interface."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Atletas observados na base TCC",
+  "para": "'Jogadores observados na base TCC",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Atletas observados na base TCC",
+  "para": "'Jogadores observados na base TCC",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "total do atleta na liga",
+  "para": "total do jogador na liga",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "total do atleta na liga",
+  "para": "total do jogador na liga",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Carregando atletas relacionados",
+  "para": "Carregando jogadores relacionados",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Carregando atletas relacionados",
+  "para": "Carregando jogadores relacionados",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Atletas do recorte'",
+  "para": "'Jogadores do recorte'",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Atletas do recorte'",
+  "para": "'Jogadores do recorte'",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'HISTÓRICO DO ATLETA'",
+  "para": "'HISTÓRICO DO JOGADOR'",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'HISTÓRICO DO ATLETA'",
+  "para": "'HISTÓRICO DO JOGADOR'",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "A comparação comporta três atletas.",
+  "para": "A comparação comporta três jogadores.",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "A comparação comporta três atletas.",
+  "para": "A comparação comporta três jogadores.",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Atleta adicionado à comparação.':'Atleta retirado da comparação.'",
+  "para": "'Jogador adicionado à comparação.':'Jogador removido da comparação.'",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga. A ação é \"remover\" em toda a interface."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Atleta adicionado à comparação.':'Atleta retirado da comparação.'",
+  "para": "'Jogador adicionado à comparação.':'Jogador removido da comparação.'",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga. A ação é \"remover\" em toda a interface."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "aria-label=\"Retirar da vaga\" title=\"Retirar da vaga\"",
+  "para": "aria-label=\"Remover da vaga\" title=\"Remover da vaga\"",
+  "ocorrencias": 1,
+  "motivo": "A ação é \"remover\" em toda a interface."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "aria-label=\"Retirar da vaga\" title=\"Retirar da vaga\"",
+  "para": "aria-label=\"Remover da vaga\" title=\"Remover da vaga\"",
+  "ocorrencias": 1,
+  "motivo": "A ação é \"remover\" em toda a interface."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "dribble:'Dribles ganhos /90'",
+  "para": "dribble:'Dribles certos /90'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "dribble:'Dribles ganhos /90'",
+  "para": "dribble:'Dribles certos /90'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "claims:'Saídas altas /90',sweeper:",
+  "para": "claims:'Saídas aéreas /90',sweeper:",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário). \"Saídas aéreas\" é o termo do artigo."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "claims:'Saídas altas /90',sweeper:",
+  "para": "claims:'Saídas aéreas /90',sweeper:",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário). \"Saídas aéreas\" é o termo do artigo."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['save_pct','Defesas']",
+  "para": "['save_pct','Taxa de defesas']",
+  "ocorrencias": 1,
+  "motivo": "O valor mostrado é percentual, não contagem."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['save_pct','Defesas']",
+  "para": "['save_pct','Taxa de defesas']",
+  "ocorrencias": 1,
+  "motivo": "O valor mostrado é percentual, não contagem."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Conversão de chutes']",
+  "para": "'Conversão de finalizações']",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Conversão de chutes']",
+  "para": "'Conversão de finalizações']",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['shot_accuracy_pct','Chutes no alvo']",
+  "para": "['shot_accuracy_pct','Precisão das finalizações']",
+  "ocorrencias": 1,
+  "motivo": "O valor é percentual; \"Chutes no alvo\" nomeia a contagem."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['shot_accuracy_pct','Chutes no alvo']",
+  "para": "['shot_accuracy_pct','Precisão das finalizações']",
+  "ocorrencias": 1,
+  "motivo": "O valor é percentual; \"Chutes no alvo\" nomeia a contagem."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Precisão dos chutes (%)'",
+  "para": "'Precisão das finalizações (%)'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Precisão dos chutes (%)'",
+  "para": "'Precisão das finalizações (%)'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Finalizações no alvo /90'",
+  "para": "'Chutes no alvo /90'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Finalizações no alvo /90'",
+  "para": "'Chutes no alvo /90'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['No alvo','/j']",
+  "para": "['Chutes no alvo','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['No alvo','/j']",
+  "para": "['Chutes no alvo','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Chutes no alvo','%']",
+  "para": "['Precisão das finalizações','%']",
+  "ocorrencias": 1,
+  "motivo": "O valor é percentual; \"Chutes no alvo\" nomeia a contagem."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Chutes no alvo','%']",
+  "para": "['Precisão das finalizações','%']",
+  "ocorrencias": 1,
+  "motivo": "O valor é percentual; \"Chutes no alvo\" nomeia a contagem."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Chances claras','/j']",
+  "para": "['Grandes chances','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Chances claras','/j']",
+  "para": "['Grandes chances','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Finalizações','/j']",
+  "para": "['Finalizações','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Finalizações','/j']",
+  "para": "['Finalizações','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Escanteios','/j']",
+  "para": "['Escanteios','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Escanteios','/j']",
+  "para": "['Escanteios','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Faltas','/j']",
+  "para": "['Faltas','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Faltas','/j']",
+  "para": "['Faltas','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Chutes sofridos','/j']",
+  "para": "['Chutes sofridos','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Chutes sofridos','/j']",
+  "para": "['Chutes sofridos','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Gols marcados','/j']",
+  "para": "['Gols marcados','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Gols marcados','/j']",
+  "para": "['Gols marcados','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Gols sofridos','/j']",
+  "para": "['Gols sofridos','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Gols sofridos','/j']",
+  "para": "['Gols sofridos','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Passes','/j']",
+  "para": "['Passes','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Passes','/j']",
+  "para": "['Passes','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Recuperações','/j']",
+  "para": "['Recuperações','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Recuperações','/j']",
+  "para": "['Recuperações','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Duelos ganhos','/j']",
+  "para": "['Duelos ganhos','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Duelos ganhos','/j']",
+  "para": "['Duelos ganhos','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Interceptações','/j']",
+  "para": "['Interceptações','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Interceptações','/j']",
+  "para": "['Interceptações','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Desarmes','/j']",
+  "para": "['Desarmes','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Desarmes','/j']",
+  "para": "['Desarmes','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Cruzamentos','/j']",
+  "para": "['Cruzamentos','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Cruzamentos','/j']",
+  "para": "['Cruzamentos','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Bolas longas','/j']",
+  "para": "['Bolas longas','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Bolas longas','/j']",
+  "para": "['Bolas longas','/jogo']",
+  "ocorrencias": 1,
+  "motivo": "Unidade por extenso, igual ao diálogo de 2026."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Recuperações terço final/jogo'",
+  "para": "'Recuperações no terço final/jogo'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Recuperações terço final/jogo'",
+  "para": "'Recuperações no terço final/jogo'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Passes certos',f.raw.passAccuracy,'%']",
+  "para": "['Acerto de passes',f.raw.passAccuracy,'%']",
+  "ocorrencias": 1,
+  "motivo": "O valor é percentual; \"Passes certos/jogo\" é outra métrica no diálogo ao lado."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Passes certos',f.raw.passAccuracy,'%']",
+  "para": "['Acerto de passes',f.raw.passAccuracy,'%']",
+  "ocorrencias": 1,
+  "motivo": "O valor é percentual; \"Passes certos/jogo\" é outra métrica no diálogo ao lado."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<small>Sem sofrer</small>",
+  "para": "<small>Sem sofrer gols</small>",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<small>Sem sofrer</small>",
+  "para": "<small>Sem sofrer gols</small>",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "clean sheets e gols sofridos consideram",
+  "para": "jogos sem sofrer gols e gols sofridos consideram",
+  "ocorrencias": 1,
+  "motivo": "Termo em inglês."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "clean sheets e gols sofridos consideram",
+  "para": "jogos sem sofrer gols e gols sofridos consideram",
+  "ocorrencias": 1,
+  "motivo": "Termo em inglês."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Sem sofrer gol (completos)'",
+  "para": "'Jogos sem sofrer gols (completos)'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Sem sofrer gol (completos)'",
+  "para": "'Jogos sem sofrer gols (completos)'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Jogos sem gol e gols sofridos consideram",
+  "para": "Jogos sem sofrer gols e gols sofridos consideram",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Jogos sem gol e gols sofridos consideram",
+  "para": "Jogos sem sofrer gols e gols sofridos consideram",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'% de defesas'",
+  "para": "'Taxa de defesas'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'% de defesas'",
+  "para": "'Taxa de defesas'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Taxa de defesas (%)'",
+  "para": "'Taxa de defesas'",
+  "ocorrencias": 1,
+  "motivo": "O valor já traz o sinal %."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Taxa de defesas (%)'",
+  "para": "'Taxa de defesas'",
+  "ocorrencias": 1,
+  "motivo": "O valor já traz o sinal %."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['Chutes',",
+  "para": "['Finalizações',",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['Chutes',",
+  "para": "['Finalizações',",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<th>Def./90</th>",
+  "para": "<th>Def. /90</th>",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<th>Def./90</th>",
+  "para": "<th>Def. /90</th>",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'DEFESAS/90'",
+  "para": "'DEFESAS /90'",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'DEFESAS/90'",
+  "para": "'DEFESAS /90'",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "data-label=\"Defesas/90\"",
+  "para": "data-label=\"Defesas /90\"",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "data-label=\"Defesas/90\"",
+  "para": "data-label=\"Defesas /90\"",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Gols/90 <i",
+  "para": "Gols /90 <i",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Gols/90 <i",
+  "para": "Gols /90 <i",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Assistências/90</div>",
+  "para": "Assistências /90</div>",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Assistências/90</div>",
+  "para": "Assistências /90</div>",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Gols / 90'",
+  "para": "'Gols /90'",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Gols / 90'",
+  "para": "'Gols /90'",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Assist. / 90'",
+  "para": "'Assistências /90'",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Assist. / 90'",
+  "para": "'Assistências /90'",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "GOLS / 90<",
+  "para": "GOLS /90<",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "GOLS / 90<",
+  "para": "GOLS /90<",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "ASSISTÊNCIAS / 90<",
+  "para": "ASSISTÊNCIAS /90<",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "ASSISTÊNCIAS / 90<",
+  "para": "ASSISTÊNCIAS /90<",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Gols por 90'",
+  "para": "'Gols /90'",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Gols por 90'",
+  "para": "'Gols /90'",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Assistências por 90'",
+  "para": "'Assistências /90'",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Assistências por 90'",
+  "para": "'Assistências /90'",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "' G/90 · '",
+  "para": "' G /90 · '",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "' G/90 · '",
+  "para": "' G /90 · '",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "' A/90</title>",
+  "para": "' A /90</title>",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "' A/90</title>",
+  "para": "' A /90</title>",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<th>G/90</th><th>A/90</th><th>Valor</th>",
+  "para": "<th>G /90</th><th>A /90</th><th>Valor de mercado</th>",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\". \"Valor\" era valor de mercado."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<th>G/90</th><th>A/90</th><th>Valor</th>",
+  "para": "<th>G /90</th><th>A /90</th><th>Valor de mercado</th>",
+  "ocorrencias": 1,
+  "motivo": "Taxa por 90 minutos sempre escrita \" /90\". \"Valor\" era valor de mercado."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Percentil gols'",
+  "para": "'Percentil de gols'",
+  "ocorrencias": 1,
+  "motivo": "Rótulo por extenso."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Percentil assist.'",
+  "para": "'Percentil de assistências'",
+  "ocorrencias": 1,
+  "motivo": "Rótulo por extenso."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<th>Ass.</th>",
+  "para": "<th>Assist.</th>",
+  "ocorrencias": 2,
+  "motivo": "Uma só abreviação de assistências."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<th>Ass.</th>",
+  "para": "<th>Assist.</th>",
+  "ocorrencias": 2,
+  "motivo": "Uma só abreviação de assistências."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "AVALIAÇÃO OBSERVADA",
+  "para": "VALOR DE MERCADO",
+  "ocorrencias": 1,
+  "motivo": "Mesmo número chamado de valor de mercado no resto da ficha."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "AVALIAÇÃO OBSERVADA",
+  "para": "VALOR DE MERCADO",
+  "ocorrencias": 1,
+  "motivo": "Mesmo número chamado de valor de mercado no resto da ficha."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<small>Pé</small>",
+  "para": "<small>Pé dominante</small>",
+  "ocorrencias": 1,
+  "motivo": "Mesmo campo, mesmo rótulo nas duas fichas."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<small>Pé</small>",
+  "para": "<small>Pé dominante</small>",
+  "ocorrencias": 1,
+  "motivo": "Mesmo campo, mesmo rótulo nas duas fichas."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "':'Perfil do clube';let content",
+  "para": "':'Perfil de jogo';let content",
+  "ocorrencias": 1,
+  "motivo": "O botão que abre o diálogo se chama \"Perfil de jogo\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "':'Perfil do clube';let content",
+  "para": "':'Perfil de jogo';let content",
+  "ocorrencias": 1,
+  "motivo": "O botão que abre o diálogo se chama \"Perfil de jogo\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Nenhum goleiro atende aos critérios",
+  "para": "Nenhum goleiro atende aos filtros",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Nenhum goleiro atende aos critérios",
+  "para": "Nenhum goleiro atende aos filtros",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Nenhum jogador atende aos critérios.",
+  "para": "Nenhum jogador atende aos filtros.",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Nenhum jogador atende aos critérios.",
+  "para": "Nenhum jogador atende aos filtros.",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Dentro dos critérios'",
+  "para": "'Dentro dos filtros'",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Dentro dos critérios'",
+  "para": "'Dentro dos filtros'",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'Fora dos critérios'",
+  "para": "'Fora dos filtros'",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'Fora dos critérios'",
+  "para": "'Fora dos filtros'",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Nenhum clube nesse recorte.",
+  "para": "Nenhum clube neste recorte.",
+  "ocorrencias": 1,
+  "motivo": "Demonstrativo uniforme."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Nenhum clube nesse recorte.",
+  "para": "Nenhum clube neste recorte.",
+  "ocorrencias": 1,
+  "motivo": "Demonstrativo uniforme."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Informe um teto válido, por exemplo",
+  "para": "Informe um orçamento válido, por exemplo",
+  "ocorrencias": 1,
+  "motivo": "O campo se chama Orçamento."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Informe um teto válido, por exemplo",
+  "para": "Informe um orçamento válido, por exemplo",
+  "ocorrencias": 1,
+  "motivo": "O campo se chama Orçamento."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "com valor dentro do teto e dos filtros.",
+  "para": "com valor de mercado dentro do orçamento e dos filtros.",
+  "ocorrencias": 1,
+  "motivo": "O campo se chama Orçamento."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "com valor dentro do teto e dos filtros.",
+  "para": "com valor de mercado dentro do orçamento e dos filtros.",
+  "ocorrencias": 1,
+  "motivo": "O campo se chama Orçamento."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "avaliação fora do teto ou indisponível",
+  "para": "valor de mercado acima do orçamento ou indisponível",
+  "ocorrencias": 1,
+  "motivo": "O campo se chama Orçamento."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "avaliação fora do teto ou indisponível",
+  "para": "valor de mercado acima do orçamento ou indisponível",
+  "ocorrencias": 1,
+  "motivo": "O campo se chama Orçamento."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "['IDADE ADICIONAL','Faixa etária']",
+  "para": "['IDADE','Faixa etária']",
+  "ocorrencias": 1,
+  "motivo": "\"Idade adicional\" não descreve o filtro."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "['IDADE ADICIONAL','Faixa etária']",
+  "para": "['IDADE','Faixa etária']",
+  "ocorrencias": 1,
+  "motivo": "\"Idade adicional\" não descreve o filtro."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": ">Jul/2026 · cadastro congelado<",
+  "para": ">jul/2026 · cadastro congelado<",
+  "ocorrencias": 1,
+  "motivo": "Mês abreviado em minúscula, como em \"Projeção jun/27\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": ">Jul/2026 · cadastro congelado<",
+  "para": ">jul/2026 · cadastro congelado<",
+  "ocorrencias": 1,
+  "motivo": "Mês abreviado em minúscula, como em \"Projeção jun/27\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Cadastro out/25",
+  "para": "Cadastro out/2025",
+  "ocorrencias": 1,
+  "motivo": "Data do cadastro com ano completo."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Cadastro out/25",
+  "para": "Cadastro out/2025",
+  "ocorrencias": 1,
+  "motivo": "Data do cadastro com ano completo."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Cadastro jul/26",
+  "para": "Cadastro jul/2026",
+  "ocorrencias": 1,
+  "motivo": "Data do cadastro com ano completo."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Cadastro jul/26",
+  "para": "Cadastro jul/2026",
+  "ocorrencias": 1,
+  "motivo": "Data do cadastro com ano completo."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "current2026:'Temporada 2026',",
+  "para": "current2026:'Temporada 2026',current2026espn:'ESPN · temporada 2026',",
+  "ocorrencias": 1,
+  "motivo": "A origem ESPN caía no rótulo genérico \"Recorte atual\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "current2026:'Temporada 2026',",
+  "para": "current2026:'Temporada 2026',current2026espn:'ESPN · temporada 2026',",
+  "ocorrencias": 1,
+  "motivo": "A origem ESPN caía no rótulo genérico \"Recorte atual\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "esc(f.phase)+'</small>'",
+  "para": "esc(faseNome(f.phase,competitionName))+'</small>'",
+  "ocorrencias": 1,
+  "motivo": "Nome do campeonato no lugar do código interno."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "esc(f.phase)+'</small>'",
+  "para": "esc(faseNome(f.phase,competitionName))+'</small>'",
+  "ocorrencias": 1,
+  "motivo": "Nome do campeonato no lugar do código interno."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'<p>Recorte '+esc(f.sourcePhase)",
+  "para": "'<p>Recorte: '+esc(faseNome(f.sourcePhase,competitionName))",
+  "ocorrencias": 1,
+  "motivo": "Nome do campeonato no lugar do código interno."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'<p>Recorte '+esc(f.sourcePhase)",
+  "para": "'<p>Recorte: '+esc(faseNome(f.sourcePhase,competitionName))",
+  "ocorrencias": 1,
+  "motivo": "Nome do campeonato no lugar do código interno."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<h2>'+esc(t.name)+' · perfil de jogo</h2>",
+  "para": "<h2>'+esc(shortClub(archive.clubs[t.clubId]||t.name,[t.clubId]))+' · perfil de jogo</h2>",
+  "ocorrencias": 1,
+  "motivo": "Mesmo nome curto do clube usado na tela de origem."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<h2>'+esc(t.name)+' · perfil de jogo</h2>",
+  "para": "<h2>'+esc(shortClub(archive.clubs[t.clubId]||t.name,[t.clubId]))+' · perfil de jogo</h2>",
+  "ocorrencias": 1,
+  "motivo": "Mesmo nome curto do clube usado na tela de origem."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<p>FotMob · '+esc(t.phase)+'",
+  "para": "<p>FotMob · '+esc(faseNome(t.phase,competitionName))+'",
+  "ocorrencias": 1,
+  "motivo": "Nome do campeonato no lugar do código interno."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<p>FotMob · '+esc(t.phase)+'",
+  "para": "<p>FotMob · '+esc(faseNome(t.phase,competitionName))+'",
+  "ocorrencias": 1,
+  "motivo": "Nome do campeonato no lugar do código interno."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "[k]||k)+'</b><span>'+fmt(v)+'</span></div>'",
+  "para": "[k]||k)+'</b><span>'+fmt(v)+(Number.isFinite(v)&&['possession','finishing','passAccuracy'].includes(k)?'%':'')+'</span></div>'",
+  "ocorrencias": 1,
+  "motivo": "Posse, conversão e acerto de passes apareciam sem %."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "[k]||k)+'</b><span>'+fmt(v)+'</span></div>'",
+  "para": "[k]||k)+'</b><span>'+fmt(v)+(Number.isFinite(v)&&['possession','finishing','passAccuracy'].includes(k)?'%':'')+'</span></div>'",
+  "ocorrencias": 1,
+  "motivo": "Posse, conversão e acerto de passes apareciam sem %."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "fmt(m?.value)+(unit==='%'?'%':'')",
+  "para": "fmt(m?.value)+(unit==='%'&&Number.isFinite(m?.value)?'%':'')",
+  "ocorrencias": 1,
+  "motivo": "Valor ausente aparecia como \"—%\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "fmt(m?.value)+(unit==='%'?'%':'')",
+  "para": "fmt(m?.value)+(unit==='%'&&Number.isFinite(m?.value)?'%':'')",
+  "ocorrencias": 1,
+  "motivo": "Valor ausente aparecia como \"—%\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "roleLabels[r.role]||r.role||r.macro||'—'",
+  "para": "roleLabels[r.role]||r.role||setorNome(r.macro)||'—'",
+  "ocorrencias": 1,
+  "motivo": "Sem função específica aparecia \"defensor\", em minúscula e fora do padrão do setor."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "roleLabels[r.role]||r.role||r.macro||'—'",
+  "para": "roleLabels[r.role]||r.role||setorNome(r.macro)||'—'",
+  "ocorrencias": 1,
+  "motivo": "Sem função específica aparecia \"defensor\", em minúscula e fora do padrão do setor."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "esc(k.charAt(0).toUpperCase()+k.slice(1))",
+  "para": "esc(setorNome(k))",
+  "ocorrencias": 2,
+  "motivo": "Mesmo nome de setor em todas as temporadas."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "esc(k.charAt(0).toUpperCase()+k.slice(1))",
+  "para": "esc(setorNome(k))",
+  "ocorrencias": 2,
+  "motivo": "Mesmo nome de setor em todas as temporadas."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "b.weight+' kg'",
+  "para": "fmt(Number(b.weight))+' kg'",
+  "ocorrencias": 1,
+  "motivo": "Vírgula decimal: \"88,9 kg\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "b.weight+' kg'",
+  "para": "fmt(Number(b.weight))+' kg'",
+  "ocorrencias": 1,
+  "motivo": "Vírgula decimal: \"88,9 kg\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "safe(b.nationality)",
+  "para": "safe(paisPt(b.nationality))",
+  "ocorrencias": 1,
+  "motivo": "País em português."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "safe(b.nationality)",
+  "para": "safe(paisPt(b.nationality))",
+  "ocorrencias": 1,
+  "motivo": "País em português."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "esc(safe(keeper.nationality))",
+  "para": "esc(safe(paisPt(keeper.nationality)))",
+  "ocorrencias": 1,
+  "motivo": "País em português."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "esc(safe(keeper.nationality))",
+  "para": "esc(safe(paisPt(keeper.nationality)))",
+  "ocorrencias": 1,
+  "motivo": "País em português."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "esc(latest.source)",
+  "para": "esc(fontePt(latest.source))",
+  "ocorrencias": 1,
+  "motivo": "Procedência em português."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "esc(latest.source)",
+  "para": "esc(fontePt(latest.source))",
+  "ocorrencias": 1,
+  "motivo": "Procedência em português."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "esc(v.source)",
+  "para": "esc(fontePt(v.source))",
+  "ocorrencias": 1,
+  "motivo": "Procedência em português."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "esc(v.source)",
+  "para": "esc(fontePt(v.source))",
+  "ocorrencias": 1,
+  "motivo": "Procedência em português."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "map(([k,v])=>k+': '+(v||'indisponível')).join(' · '))+'</p>",
+  "para": "map(([k,v])=>campoPt(k)+': '+(v||'indisponível')).join(' · ')||'não informada')+'</p>",
+  "ocorrencias": 1,
+  "motivo": "Nomes de campo em inglês; linha ficava vazia sem procedência."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "map(([k,v])=>k+': '+(v||'indisponível')).join(' · '))+'</p>",
+  "para": "map(([k,v])=>campoPt(k)+': '+(v||'indisponível')).join(' · ')||'não informada')+'</p>",
+  "ocorrencias": 1,
+  "motivo": "Nomes de campo em inglês; linha ficava vazia sem procedência."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "<p>Campos biográficos: '",
+  "para": "<p>Fonte dos campos biográficos: '",
+  "ocorrencias": 1,
+  "motivo": "A lista mostra a fonte de cada campo."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "<p>Campos biográficos: '",
+  "para": "<p>Fonte dos campos biográficos: '",
+  "ocorrencias": 1,
+  "motivo": "A lista mostra a fonte de cada campo."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "Object.keys(b.conflicts||{}).join(', ')",
+  "para": "Object.keys(b.conflicts||{}).map(campoPt).join(', ')",
+  "ocorrencias": 1,
+  "motivo": "Nomes de campo em inglês."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "Object.keys(b.conflicts||{}).join(', ')",
+  "para": "Object.keys(b.conflicts||{}).map(campoPt).join(', ')",
+  "ocorrencias": 1,
+  "motivo": "Nomes de campo em inglês."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "class=\"chart-text\">€'+label(v*max)",
+  "para": "class=\"chart-text\">€ '+label(v*max)",
+  "ocorrencias": 1,
+  "motivo": "Espaço entre símbolo e valor, como em \"€ 300.000\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "class=\"chart-text\">€'+label(v*max)",
+  "para": "class=\"chart-text\">€ '+label(v*max)",
+  "ocorrencias": 1,
+  "motivo": "Espaço entre símbolo e valor, como em \"€ 300.000\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "class=\"chart-text\">'+esc(all[0].date)+'",
+  "para": "class=\"chart-text\">'+esc(fmtDate(all[0].date))+'",
+  "ocorrencias": 1,
+  "motivo": "Data ISO no eixo do gráfico."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "class=\"chart-text\">'+esc(all[0].date)+'",
+  "para": "class=\"chart-text\">'+esc(fmtDate(all[0].date))+'",
+  "ocorrencias": 1,
+  "motivo": "Data ISO no eixo do gráfico."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "class=\"chart-text\">'+esc(all.at(-1).date)+'",
+  "para": "class=\"chart-text\">'+esc(fmtDate(all.at(-1).date))+'",
+  "ocorrencias": 1,
+  "motivo": "Data ISO no eixo do gráfico."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "class=\"chart-text\">'+esc(all.at(-1).date)+'",
+  "para": "class=\"chart-text\">'+esc(fmtDate(all.at(-1).date))+'",
+  "ocorrencias": 1,
+  "motivo": "Data ISO no eixo do gráfico."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "class=\"chart-text\">'+Math.round(max*v)+'",
+  "para": "class=\"chart-text\">'+fmt(Math.round(max*v))+'",
+  "ocorrencias": 1,
+  "motivo": "Ponto de milhar no eixo de minutos."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "class=\"chart-text\">'+Math.round(max*v)+'",
+  "para": "class=\"chart-text\">'+fmt(Math.round(max*v))+'",
+  "ocorrencias": 1,
+  "motivo": "Ponto de milhar no eixo de minutos."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "class=\"chart-text\">'+Math.round(v*max)+'",
+  "para": "class=\"chart-text\">'+fmt(v*max)+'",
+  "ocorrencias": 1,
+  "motivo": "Com máximo 1 ou 2 o arredondamento repetia marcas: \"0 0 1 1 1\"."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "class=\"chart-text\">'+Math.round(v*max)+'",
+  "para": "class=\"chart-text\">'+fmt(v*max)+'",
+  "ocorrencias": 1,
+  "motivo": "Com máximo 1 ou 2 o arredondamento repetia marcas: \"0 0 1 1 1\"."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "'<button class=\"secondary\" data-compare=\"'+r.id+'\" data-league=\"'+esc(r.league)+'\">'",
+  "para": "'<button class=\"secondary\" data-compare=\"'+r.id+'\" data-league=\"'+esc(r.league)+'\" aria-pressed=\"'+state.selected.has(r.id)+'\" aria-label=\"'+(state.selected.has(r.id)?'Remover ':'Comparar ')+esc(r.name)+'\">'",
+  "ocorrencias": 1,
+  "motivo": "Selecionado, o botão só tinha um ícone sem nome acessível."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "'<button class=\"secondary\" data-compare=\"'+r.id+'\" data-league=\"'+esc(r.league)+'\">'",
+  "para": "'<button class=\"secondary\" data-compare=\"'+r.id+'\" data-league=\"'+esc(r.league)+'\" aria-pressed=\"'+state.selected.has(r.id)+'\" aria-label=\"'+(state.selected.has(r.id)?'Remover ':'Comparar ')+esc(r.name)+'\">'",
+  "ocorrencias": 1,
+  "motivo": "Selecionado, o botão só tinha um ícone sem nome acessível."
+ },
+ {
+  "arquivo_fonte": "app-v177.mjs",
+  "de": "import {contagem,melhorQue,maisQue} from './rotulos-v178.mjs';",
+  "para": "import {paisPt,fontePt,faseNome,setorNome,campoPt,contagem,melhorQue,maisQue} from './rotulos-v178.mjs';",
+  "ocorrencias": 1,
+  "motivo": "Rótulos usados pelas trocas."
+ },
+ {
+  "arquivo_fonte": "engine-fallback-src-v177.mjs",
+  "de": "import {rank,leagues} from './rank.mjs';",
+  "para": "import {rank,leagues} from './rank.mjs';import {paisPt,fontePt,faseNome,setorNome,campoPt,contagem} from './rotulos-v178.mjs';",
+  "ocorrencias": 1,
+  "motivo": "Módulo novo com rótulos em português."
+ },
+ {
+  "arquivo_fonte": "percentile-readout-v174.mjs",
+  "de": "'Passes longos certos'",
+  "para": "'Bolas longas certas'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "percentile-readout-v174.mjs",
+  "de": "'Cortes'",
+  "para": "'Afastamentos'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário). \"Afastamentos\" é o termo do artigo."
+ },
+ {
+  "arquivo_fonte": "percentile-readout-v174.mjs",
+  "de": "'Ações fora da área'",
+  "para": "'Ações fora do gol'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário). É o termo do artigo."
+ },
+ {
+  "arquivo_fonte": "profile-technical-v177.mjs",
+  "de": "'Finalizações certas /90'",
+  "para": "'Chutes no alvo /90'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "profile-technical-v177.mjs",
+  "de": "shot_conversion_pct:'Conversão'",
+  "para": "shot_conversion_pct:'Conversão de finalizações'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "profile-technical-v177.mjs",
+  "de": "'Taxa de defesas (%)'",
+  "para": "'Taxa de defesas'",
+  "ocorrencias": 1,
+  "motivo": "O valor já traz o sinal %."
+ },
+ {
+  "arquivo_fonte": "profile-technical-v177.mjs",
+  "de": "'Saídas altas /90'",
+  "para": "'Saídas aéreas /90'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "profile-technical-v177.mjs",
+  "de": "'Jogos sem sofrer gol /90'",
+  "para": "'Jogos sem sofrer gols /90'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "profile-technical-v177.mjs",
+  "de": "'Jogos sem sofrer gol'",
+  "para": "'Jogos sem sofrer gols'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "club-fit.mjs",
+  "de": "'Chutes no alvo (%)'",
+  "para": "'Precisão das finalizações (%)'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "club-fit.mjs",
+  "de": "'Aproveitamento dos duelos'",
+  "para": "'Duelos ganhos (%)'",
+  "ocorrencias": 1,
+  "motivo": "Um nome por métrica (ver glossário)."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": ">Score geral</option>",
+  "para": ">Nota geral</option>",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": ">Menor valor</option>",
+  "para": ">Menor valor de mercado</option>",
+  "ocorrencias": 1,
+  "motivo": "Rótulo completo."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": ">Maior lucro projetado</option>",
+  "para": ">Maior diferença projetada</option>",
+  "ocorrencias": 1,
+  "motivo": "É a mesma \"Diferença projetada\" dos cartões; o artigo diz que ela não deve ser lida como lucro."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "Atletas selecionados para comparação",
+  "para": "Jogadores selecionados para comparação",
+  "ocorrencias": 1,
+  "motivo": "Na interface a pessoa é \"jogador\"; \"atleta\" fica para amostras estatísticas e para o recorte atleta–liga."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": ">Buscar do zero</button>",
+  "para": ">Limpar simulação</button>",
+  "ocorrencias": 1,
+  "motivo": "Executa a mesma ação do botão \"Limpar simulação\"."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "aria-label=\"Teto em euros; exemplo 300 mil\"",
+  "para": "aria-label=\"Orçamento em euros; exemplo 300 mil\"",
+  "ocorrencias": 2,
+  "motivo": "O campo se chama Orçamento."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "aria-label=\"Teto de mercado\"",
+  "para": "aria-label=\"Orçamento em euros\"",
+  "ocorrencias": 1,
+  "motivo": "O campo se chama Orçamento."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "<p>O teto usa a avaliação publicada, não o preço negociado.</p>",
+  "para": "<p>O orçamento usa o valor de mercado publicado, não o preço negociado.</p>",
+  "ocorrencias": 1,
+  "motivo": "O campo se chama Orçamento."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "O teto usa avaliação publicada, não preço negociado.",
+  "para": "O orçamento usa o valor de mercado publicado, não o preço negociado.",
+  "ocorrencias": 1,
+  "motivo": "O campo se chama Orçamento."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "<p>O teto usa avaliação de mercado datada; projeção financeira é separada do score.",
+  "para": "<p>O orçamento usa o valor de mercado datado; a projeção é separada da nota.",
+  "ocorrencias": 1,
+  "motivo": "Nota é o nome único do resultado de 0 a 100, como no artigo; \"score\" sai do texto visível."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "aria-label=\"Critérios aplicados\" title=\"Critérios aplicados\"",
+  "para": "aria-label=\"Filtros aplicados\" title=\"Filtros aplicados\"",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "Ajustar critérios",
+  "para": "Ajustar filtros",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": ">Idade dos critérios</option>",
+  "para": ">Idade dos filtros</option>",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "aria-label=\"Idade adicional\"",
+  "para": "aria-label=\"Faixa etária\"",
+  "ocorrencias": 1,
+  "motivo": "Mesmo nome do seletor."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "aria-label=\"Sobre os critérios e o recorte\" title=\"Sobre os critérios e o recorte\"",
+  "para": "aria-label=\"Sobre os filtros e o recorte\" title=\"Sobre os filtros e o recorte\"",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "Critérios compartilhados com o campo. Produção da liga, recorte 2025. As avaliações de mercado não são preços contratados.",
+  "para": "Filtros compartilhados com o Campo tático. Os valores de mercado são avaliações publicadas, não preços contratados.",
+  "ocorrencias": 1,
+  "motivo": "\"Recorte 2025\" estava defasado: a tela abre em 2026."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "Critérios de recrutamento</h2>",
+  "para": "Filtros</h2>",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": ">Aplicar critérios</button>",
+  "para": ">Aplicar filtros</button>",
+  "ocorrencias": 1,
+  "motivo": "O botão, o diálogo e as mensagens usam \"filtros\"; \"critérios\" fica para regra de estudo."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "Minutos mín.<",
+  "para": "Minutos mínimos<",
+  "ocorrencias": 1,
+  "motivo": "Por extenso, como em Competições."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "Idade mín.<",
+  "para": "Idade mínima<",
+  "ocorrencias": 1,
+  "motivo": "Por extenso."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "Idade máx.<",
+  "para": "Idade máxima<",
+  "ocorrencias": 1,
+  "motivo": "Por extenso."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "<strong>Score padrão do Halftime</strong>",
+  "para": "<strong>Índice ofensivo padrão (2025)</strong>",
+  "ocorrencias": 1,
+  "motivo": "Os pesos assistências/gols/continuidade só entram no índice ofensivo de 2025, não na nota de 2026."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": ">Restaurar score padrão</button>",
+  "para": ">Restaurar pesos padrão</button>",
+  "ocorrencias": 1,
+  "motivo": "O botão restaura os pesos."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "2.511 notas esportivas na base atual. A V172 conferiu os 3.552 recortes e recuperou 37 posições específicas sem alterar as notas.",
+  "para": "2.511 notas em 3.552 recortes atleta–liga na base atual. A auditoria da V177 conferiu os 3.552 recortes sem diferença em notas, valores de mercado ou projeções.",
+  "ocorrencias": 1,
+  "motivo": "Versão citada defasada (docs/v177)."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "<h2>Validação do índice</h2>",
+  "para": "<h2>Validação da nota</h2>",
+  "ocorrencias": 1,
+  "motivo": "O texto trata da nota atual, não do índice ofensivo de 2025."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "id=\"clubStyleTitle\">Estilo de jogo</h2>",
+  "para": "id=\"clubStyleTitle\">Perfil de jogo</h2>",
+  "ocorrencias": 1,
+  "motivo": "O botão que abre o diálogo se chama \"Perfil de jogo\"."
+ },
+ {
+  "arquivo_fonte": "index.html",
+  "de": "<button class=\"icon-button\" id=\"closeFilter\">",
+  "para": "<button class=\"icon-button\" id=\"closeFilter\" aria-label=\"Fechar filtros\">",
+  "ocorrencias": 1,
+  "motivo": "Botão só com ícone, sem nome acessível."
+ }
+]
