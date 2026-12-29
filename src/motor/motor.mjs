@@ -26,6 +26,7 @@ function seasonOnly(index,row,options,data){return seasonOnlyBase(index,row,opti
 import {rankProjectedProfit} from './sort-profit-v135.mjs';
 import {decodePackedMarket} from './market-history-packed-v135.mjs';
 import {installCorrecoes178,zerosCartao178,rankingTechnicalRecords} from './correcoes-v178.mjs';
+import {goleiroTemporada178} from './correcoes-v178.mjs';
 import {presentationRecord} from './presentation-record-v131.mjs';
 import {marketProfileIndex,applyVerifiedMarketProfile} from './market-profile-v130.mjs';
 import {marketRelinkIndex,applyMarketRelink} from './market-identity-v129.mjs';
@@ -355,7 +356,7 @@ const NAO_DE_GOLEIRO=new Set(['goals','assists','chances','bigChances']);
 const fmMetricNames={goals:'Gols /90',assists:'Assistências /90',xg:'xG /90',xa:'xA /90',shotsOn:'Chutes no alvo /90',passes:'Passes certos /90',longPasses:'Bolas longas certas /90',lineBreak:'Passes que quebram linhas /90',chances:'Chances criadas /90',bigChances:'Grandes chances criadas /90',dribble:'Dribles certos /90',boxTouches:'Toques na área /90',tackles:'Desarmes /90',interceptions:'Interceptações /90',recoveries:'Recuperações /90',clearances:'Afastamentos /90',finalThirdRecoveries:'Recuperações no terço final /90',goalsPrevented:'Gols evitados /90',savePct:'% de defesas',claims:'Saídas aéreas /90',sweeper:'Ações fora do gol /90'};
 // A nota geral aberta: quanto vale em cada função e os indicadores da função do jogador.
 function funcoesDaNota(r){
- const f=r.fotmobScore,m=f?.minutes,avisos=(m>=300&&m<600?'<p>Jogou pouco: a nota foi puxada para o meio da escala.</p>':m>=600&&m<900?'<p>Menos de 900 minutos em campo: nota menos segura. Aqui ela não recebe ajuste.</p>':'')+(f?.role==='GK'&&f.metrics?.some(x=>!Number.isFinite(x.percentile))?'<p>O peso da medida sem dado foi dividido entre as outras.</p>':''),c=fotmobCandidate(fotmobRanking,r),defesas=c?.roles?.GK?defesasNaNota178(c,keeperCardSummary(r,statDisplay(r),espn2026,c))?.texto:null,notas=avisos+(defesas?'<p>'+esc(defesas)+'</p>':'');
+ const f=r.fotmobScore,m=f?.minutes,avisos=(m>=300&&m<600?'<p>Jogou pouco: a nota foi puxada para o meio da escala.</p>':m>=600&&m<900?'<p>Menos de 900 minutos em campo: nota menos segura. Aqui ela não recebe ajuste.</p>':'')+(f?.role==='GK'&&f.metrics?.some(x=>!Number.isFinite(x.percentile))?'<p>O peso da medida sem dado foi dividido entre as outras.</p>':''),c=fotmobCandidate(fotmobRanking,r)||(f?.seasonOnly?goleiroTemporada178(r):null),defesas=c?.roles?.GK?defesasNaNota178(c,keeperCardSummary(r,statDisplay(r),espn2026,c))?.texto:null,notas=avisos+(defesas?'<p>'+esc(defesas)+'</p>':'');
  if(r.fotmobMode==='club')return notas;const explica=notaDaFuncao178(r,c,f?.score).texto,fs=Object.entries(c?.roles||{}).filter(([,x])=>Number.isFinite(x.general)).sort((a,b)=>b[1].general-a[1].general);if(!fs.length)return notas;
  const k=fotmobRole(r.role);return notas+(explica?'<p>'+esc(explica)+'</p>':'')+(fs.length>1?'<div class="nota-por-funcao">'+fs.map(([f,x])=>'<div class="current-score-row"><b>'+esc(nomeDaFuncao[f]||f)+'</b><b data-score-band="'+scoreBand(x.general)+'">'+scoreNumber(x.general)+'</b></div>').join('')+'</div>':'')+renderPercentileReadout(c,c.roles[k]?k:fs[0][0],competitionName);
 }

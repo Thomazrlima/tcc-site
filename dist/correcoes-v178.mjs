@@ -27,6 +27,11 @@ export function installCorrecoes178(index,overlay,season){
  if(recusadas)console.warn('Correções V178: '+recusadas+' registros divergentes foram mantidos como estavam');
  return {aplicadas,recusadas};
 }
+// % de defesas de quem só tem o total da competição (dois clubes na mesma liga), no formato que a janela lê.
+export function goleiroTemporada178(r){
+ const g=correcoes178.temporadaGoleiro?.[[r.league,r.season,r.id].join('|')];if(!g)return null;
+ const p={savePct:g.percentil},v={savePct:g.savePct};return {roles:{GK:{}},detail:{values:v,roles:{GK:p}}};
+}
 // Gols e assistências do cartão, da lista, da comparação e da ficha.
 export function zerosCartao178(r,d){
  const z=correcoes178.cartao[r.league+'|'+r.id];if(!z||!d)return d;
