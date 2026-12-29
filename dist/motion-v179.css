@@ -47,3 +47,7 @@ html.boot-error.ht-motion-opening .halftime-brand .halftime-lockup{visibility:vi
 #board #slots .slot.fora-lista:not(:focus-visible) .slot-core{outline:none;outline-offset:0}
 #clubPanel>.ht-club-roster-notice{margin:0 0 12px;color:var(--muted);font-size:13px;line-height:1.5}
 #filterDialog>.ht-filter-reset{display:block;margin:8px auto;color:var(--accent);text-decoration:underline}
+
+/* Feedback: painel analítico não movimenta títulos, dados, linhas nem diálogos.
+   Os indicadores de espera e a animação aprovada da marca continuam ativos. */
+.view-enter,.view-enter.view-detail,dialog[open],dialog[open]::backdrop{animation:none!important}

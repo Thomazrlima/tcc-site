@@ -1,7 +1,6 @@
-// Same loading/assembly treatment in the independent competitions explorer.
+// Only real loading indicators in the independent competitions explorer.
 // All original DOM and data controls are kept.
 const result=document.getElementById('results');
-const reduce=matchMedia('(prefers-reduced-motion:reduce)');
 const loader=()=>{
  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
  svg.setAttribute('class','ht-goal-loader');svg.setAttribute('viewBox','0 0 200 40');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');
@@ -11,24 +10,17 @@ const loader=()=>{
 if(result){
  const addLoading=el=>{if(!el.querySelector('.ht-goal-loader')){el.classList.add('ht-loading-text');el.append(loader())}};
  if(!result.hasChildNodes()){const el=document.createElement('div');el.className='empty';el.setAttribute('role','status');el.textContent='Carregando registros…';result.append(el);addLoading(el)}
- const seen=new WeakSet();
- const enter=el=>{
-  if(reduce.matches||seen.has(el))return;seen.add(el);const r=el.getBoundingClientRect();
-  if(r.height&&r.top<innerHeight&&r.bottom>0)el.animate([{opacity:.45,transform:'translateY(8px)'},{opacity:1,transform:'translateY(0)'}],{duration:220,easing:'ease-out'});
- };
  const imageObserver=new IntersectionObserver(es=>{for(const {target,isIntersecting} of es){if(isIntersecting&&!target.complete)target.classList.add('ht-motion-img-pending');if(target.complete)imageObserver.unobserve(target)}});
  const sync=()=>{
   const waiting=result.querySelector('.empty');
   if(waiting&&/^Carregando/.test(waiting.textContent))addLoading(waiting);
   else {
    if(waiting){waiting.classList.remove('ht-loading-text');waiting.querySelector('.ht-goal-loader')?.remove()}
-   for(const e of [...result.querySelectorAll('tbody>tr,.result-card,.player-card'),...result.children].slice(0,18))enter(e);
   }
   result.querySelectorAll('img:not(.ht-motion-img-pending)').forEach(i=>{if(!i.complete)imageObserver.observe(i)});
  };
  const observer=new MutationObserver(sync);observer.observe(result,{subtree:true,childList:true,characterData:true});
  document.addEventListener('load',e=>{if(e.target instanceof HTMLImageElement)e.target.classList.remove('ht-motion-img-pending')},true);
  document.addEventListener('error',e=>{if(e.target instanceof HTMLImageElement)e.target.classList.remove('ht-motion-img-pending')},true);
- for(const el of document.querySelectorAll('main>.intro,main>.explore,main>.scope'))enter(el);
  sync();
 }
