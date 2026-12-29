@@ -103,7 +103,7 @@ function manageText(){
  for(const el of textHosts)if(!el.isConnected||!isWaitingText(el)){
   el.classList.remove('ht-loading-text');el.querySelector(':scope > .ht-goal-loader')?.remove();textHosts.delete(el);
  }
- for(const el of candidates)if(isWaitingText(el)&&!textHosts.has(el)){
+ for(const el of candidates)if(isWaitingText(el)&&(!textHosts.has(el)||!el.querySelector(':scope > .ht-goal-loader'))){
   el.classList.add('ht-loading-text');el.append(loader());textHosts.add(el);
  }
 }
@@ -116,7 +116,7 @@ function manageSkeleton(view){
  const selected=new Set();
  for(const area of areas){
   const sk=area.matches('.skeleton')?area:area.querySelector('.skeleton');
-  if(!sk||!viewportVisible(sk)||selected.has(sk))continue;
+  if(!sk||!visible(sk)||selected.has(sk))continue;
   if(sk.clientHeight<24||sk.clientWidth<75)continue;
   if([...selected].some(e=>area.contains(e)))continue;
   selected.add(sk);

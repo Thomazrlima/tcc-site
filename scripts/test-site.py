@@ -78,6 +78,8 @@ with sync_playwright() as p:
         desk.click(f"[data-nav={view}]")
         desk.wait_for_function(VISIBLE, arg=f"#{view}", timeout=60000)
     assert desk.locator(".halftime-lockup").first.is_visible()
+    desk.goto(base + "latam-v100.html")
+    desk.wait_for_function("document.querySelector('#results').children.length > 0 && !document.querySelector('#results .ht-goal-loader') && !document.querySelector('#results').textContent.includes('Carregando registros')", timeout=60000)
     browser.close()
 
 assert not problems, "\n".join(problems)
