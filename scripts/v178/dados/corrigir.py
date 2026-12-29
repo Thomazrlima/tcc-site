@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Duas correções de cálculo da V178: zero observado tratado como ausente e bolas longas do goleiro.
+"""Correções da V178: zero observado tratado como ausente, bolas longas do goleiro e % de defesas na nota do goleiro.
 
   node scripts/v178/dados/extrair.mjs /tmp/antes.json --sem-correcoes
   python3 scripts/v178/dados/corrigir.py --indice /tmp/antes.json --fontes ../tcc/reproducao/halftime-v104
@@ -9,6 +9,8 @@ Vira zero apenas quando (a) o painel da medida existe na fase, (b) o atleta est�
 fase e clube e (c) nenhuma outra fonte do mesmo recorte traz valor. Sem painel ou sem cobertura, continua ausente.
 Goleiro: a fonte não traz bolas longas certas para goleiros em nenhuma fase; a medida valia zero e agora sai, com o
 peso redistribuído entre as medidas que têm dado (mesma regra de dist/fotmob-ranking-v178.mjs).
+Por decisão do autor, o peso de gols evitados é dividido ao meio com a % de defesas, sempre do FotMob e do mesmo recorte
+da nota: do painel da fase ou, na falta, do perfil individual já guardado. Contagens da ESPN não entram.
 Antes de gravar, o programa refaz os percentis e as notas publicados e para se algo não bater.
 Só escreve no tcc-dados: dist/correcoes-v178-data.mjs e docs/v178/.
 """
@@ -54,6 +56,7 @@ def ler_censo(tmp):
             if x is not None: v[m] = x * 90 / mn if total else x
         for m, x in perfis.get((fase, jogador, time, mn, jogos), {}).items(): v.setdefault(m, x)
         e.update(min=mn, jogos=jogos, antes=v, funcoes={POSICAO[p] for p in e['pos'] if p in POSICAO})
+        e['pd'] = e['s'].get('_save_percentage', (None,))[0]; e['gc'] = e['s'].get('_save_percentage', (None, None))[1]
         e['zeros'] = [m for m, campo in PAINEL.items() if e['minutos'] and m not in v and (fase, campo) in paineis]
         e['depois'] = {**v, **{m: 0.0 for m in e['zeros']}}
     return paineis, censo
@@ -92,12 +95,52 @@ def referencias(censo, qual):
     return r
 
 
+def referencia_defesas(censo):
+    grupos = collections.defaultdict(list)
+    for (fase, *_), e in censo.items():
+        if e['min'] >= 900 and 'GK' in e['funcoes']: grupos[fase].append(e['pd'])
+    r = {}
+    for fase, l in grupos.items():
+        v = sorted(x for x in l if num(x))
+        if len(v) >= max(8, math.ceil(.7 * len(l))) and len(set(v)) > 1: r[fase] = v
+    return r
+
+
+def perfis_defesas():
+    """% de defesas e gols sofridos em perfis do FotMob já guardados, por jogador da fonte, minutos e jogos."""
+    r = {}
+    for base in (DADOS / 'dist', RAIZ / 'dist'):
+        for f in sorted([*base.glob('*.json'), *base.glob('*-data.mjs')]):
+            t = f.read_text()
+            if '"save_pct"' not in t: continue
+            try: pilha = [json.loads(t if f.suffix == '.json' else t[t.index('{'):t.rindex('}') + 1])]
+            except ValueError: continue
+            while pilha:
+                x = pilha.pop()
+                if isinstance(x, dict):
+                    m = x.get('metrics')
+                    if isinstance(m, dict) and x.get('providerId') and x.get('minutes') and 'fotmob.com' in str(x.get('link')) and num((m.get('save_pct') or {}).get('v')) and num((m.get('goals_conceded_p90') or {}).get('v')):
+                        k = (str(x['providerId']), x['minutes'], x.get('games')); v = (m['save_pct']['v'], m['goals_conceded_p90']['v'] * x['minutes'] / 90)
+                        if k in r and abs(r[k][0] - v[0]) > .051: raise SystemExit(f'Perfis divergentes de % de defesas: {k}')
+                        r[k] = v
+                    pilha += [v for v in x.values() if isinstance(v, (dict, list))]
+                elif isinstance(x, list): pilha += [v for v in x if isinstance(v, (dict, list))]
+    return r
+
+
+def fecha_defesas(pd, gols, taxa, minutos, folga=.051):
+    """A medida é defesas ÷ (defesas + gols sofridos), com a taxa de defesas da própria fonte."""
+    s = round(pd * gols / (100 - pd)); return abs(100 * s / (s + gols) - pd) <= folga and abs(s * 90 / minutos - taxa) <= folga
+
+
 def percentil(v, x): return 100 * (bisect.bisect_left(v, x) + bisect.bisect_right(v, x)) / 2 / len(v)
 
 
 def montar(indice, paineis, censo, alvos):
     antes, depois = referencias(censo, 'antes'), referencias(censo, 'depois'); C = indice['candidates']; novos, corr = {}, {}
-    percentis = 0
+    percentis = 0; meio = {}; rd, perfil_pd = referencia_defesas(censo), perfis_defesas(); origem = {}
+    for k, e in censo.items():
+        if num(e['pd']) and 'saves' in e['antes'] and not fecha_defesas(e['pd'], e['gc'], e['antes']['saves'], e['min']): raise SystemExit(f'% de defesas com outra definição: {k}')
     for k, c in C.items():
         chave = (c['phase'], str(c['player']), str(c['team'])); e = censo.get(chave)
         if not e: raise SystemExit(f'{k} não está no censo da fonte')
@@ -114,6 +157,14 @@ def montar(indice, paineis, censo, alvos):
                 if m not in GR_MEDIDAS[f] or (c['phase'], f, m) not in depois or not num(n['detail']['values'].get(m)): continue
                 q = percentil(depois[c['phase'], f, m], n['detail']['values'][m])
                 if not num(pp.get(m)) or abs(q - pp[m]) > 1e-9: pp[m] = q; pct.setdefault(f, {})[m] = q
+        if goleiro:
+            pd = e['pd']; origem[k] = 'painel'
+            if not num(pd):
+                p = perfil_pd.get((str(c['player']), c['minutes'], e['jogos']))
+                if p and fecha_defesas(p[0], p[1], c['detail']['values']['saves'], c['minutes']): pd = p[0]; origem[k] = 'perfil'
+                else: pd = None; origem[k] = 'falta'
+            if num(pd) and c['phase'] in rd: valores['savePct'] = n['detail']['values']['savePct'] = pd; pct['GK'] = dict(savePct=percentil(rd[c['phase']], round(pd, 1))); n['detail']['roles']['GK'].update(pct['GK'])
+            else: origem[k] = 'falta'
         novos[k] = n
         if not valores and not pct and not goleiro: continue
         item = dict(antes=c['general'], valores=valores)
@@ -121,10 +172,12 @@ def montar(indice, paineis, censo, alvos):
             g2, r2 = geral(n, alvos); g0, r0 = geral(n, alvos, neutro=False)
             if set(r2) != set(r): raise SystemExit(f'Função mudou de elegibilidade: {k}')
             n['general'] = g2
+            if goleiro:
+                m = copy.deepcopy(n); m['detail']['roles']['GK'].pop('savePct', None); meio[k] = geral(m, alvos)[0]
             for f in r2: n['roles'][f]['general'] = r2[f]
             item.update(depois=g2, pct=pct, funcoes={f: [c['roles'][f]['general'], r2[f], (r2[f] - r0[f]) if c.get('neutralMissing') and f != 'GK' else 0] for f in r2})
         corr[k] = item
-    return dict(corr=corr, novos=novos, antes=antes, depois=depois, percentis=percentis)
+    return dict(corr=corr, novos=novos, antes=antes, depois=depois, percentis=percentis, defesas=origem, rd=rd, meio=meio)
 
 
 GR_MEDIDAS = {f: {m for _, ms in g.values() for m in ms} for f, g in GRUPOS.items()}
@@ -168,6 +221,7 @@ def temporada(indice, censo, R, alvos):
             r = {}
             for lado in ('antes', 'depois'):
                 v = {**extra, **e[lado]}; pcts = {f: {m: percentil(R[lado][fase, f, m], v[m]) for m in GR_MEDIDAS[f] if (fase, f, m) in R[lado] and m in v} for f in e['funcoes']}
+                if lado == 'depois' and num(e['pd']) and fase in R['rd'] and 'GK' in pcts: pcts['GK']['savePct'] = percentil(R['rd'][fase], e['pd'])
                 if lado == 'antes': ok = [f for f in e['funcoes'] if elegivel(pcts[f], f)]
                 c = dict(phase=fase, minutes=s['minutes'], provisional=s['minutes'] < 900, roles=dict.fromkeys(ok, 1), detail=dict(roles=pcts), neutralMissing=neutro); r[lado] = geral(c, alvos, goleiro_v177=lado == 'antes')[0]
             if r['antes'] is not None and abs(r['antes'] - s['general']) < 1e-9:
@@ -218,9 +272,9 @@ def main():
         for f in sorted(e['funcoes']):
             el = [elegivel({m for m in GR_MEDIDAS[f] if (q[0], f, m) in R[lado] and m in {**e[lado], **extra}}, f) for lado in ('antes', 'depois')]
             if el == [False, True] and not (k and f in C[k]['roles']): ganho.append(dict(fase=q[0], nome=e['nome'], minutos=e['min'], funcao=FUNCAO[f], chave=k))
-    relatorio = dict(evidencia=prova, percentisReproduzidos=R['percentis'], notasReproduzidas=len(C), atletasComZeroNovo=sum(bool(v['valores']) for v in R['corr'].values()), zerosPorMedida=dict(collections.Counter(m for v in R['corr'].values() for m in v['valores'])), medidasQueVoltaram=sorted('|'.join(k) for k in set(R['depois']) - set(R['antes'])), temporadaCorrigida=season, temporadaNaoReproduzida=season_sem, conflitosComOTotalDoSite=conflito, funcoesQuePassariamATerNota=ganho, goleiros=sum('GK' in c['roles'] for c in C.values()), goleirosComPercentilDeBolasLongas=sum(num(c['detail']['roles'].get('GK', {}).get('longPasses')) for c in C.values()), cartao=len(cartao), perfil=len(perfil))
+    relatorio = dict(evidencia=prova, percentisReproduzidos=R['percentis'], notasReproduzidas=len(C), atletasComZeroNovo=sum(bool(set(v['valores']) & set(PAINEL)) for v in R['corr'].values()), zerosPorMedida=dict(collections.Counter(m for v in R['corr'].values() for m in v['valores'] if m in PAINEL)), origemDaPorcentagemDeDefesas=dict(collections.Counter(R['defesas'].values())), goleirosSemPorcentagemDeDefesas=[[k, C[k]['name'], C[k]['minutes']] for k, v in R['defesas'].items() if v == 'falta'], goleirosComPorcentagemDoPerfil=[[k, C[k]['name'], C[k]['minutes']] for k, v in R['defesas'].items() if v == 'perfil'], fasesSemReferenciaDeDefesas=sorted({k[0] for k in censo} - set(R['rd'])), medidasQueVoltaram=sorted('|'.join(k) for k in set(R['depois']) - set(R['antes'])), temporadaCorrigida=season, temporadaNaoReproduzida=season_sem, conflitosComOTotalDoSite=conflito, funcoesQuePassariamATerNota=ganho, goleiroSoSemBolasLongas=R['meio'], origemDefesasPorGoleiro=R['defesas'], goleiros=sum('GK' in c['roles'] for c in C.values()), goleirosComPercentilDeBolasLongas=sum(num(c['detail']['roles'].get('GK', {}).get('longPasses')) for c in C.values()), cartao=len(cartao), perfil=len(perfil))
     (DADOS / 'docs/v178').mkdir(parents=True, exist_ok=True); (DADOS / 'docs/v178/correcoes-relatorio.json').write_text(json.dumps(relatorio, ensure_ascii=False, indent=1) + '\n')
-    print(json.dumps({k: (len(v) if k in ('temporadaCorrigida', 'funcoesQuePassariamATerNota') else v) for k, v in relatorio.items()}, ensure_ascii=False, indent=1)); print('arquivo', alvo.stat().st_size)
+    print(json.dumps({k: (len(v) if k in ('temporadaCorrigida', 'funcoesQuePassariamATerNota', 'goleiroSoSemBolasLongas', 'origemDefesasPorGoleiro') else v) for k, v in relatorio.items()}, ensure_ascii=False, indent=1)); print('arquivo', alvo.stat().st_size)
 
 
 if __name__ == '__main__': main()

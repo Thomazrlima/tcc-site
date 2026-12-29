@@ -17,6 +17,15 @@ export function notaDaFuncao178(jogador,candidato,geral){
  return {...base,mostrar:outras.length>0,texto:outras.length?'A nota geral é a média das '+notas.length+' funções em que ele foi avaliado.':null};
 }
 
+// Janela da nota do goleiro. cartao = {savePct,source} do resumo mostrado (keeperCardSummary), quando houver.
+export function defesasNaNota178(candidato,cartao=null){
+ if(!candidato?.roles?.GK)return null;
+ const v=candidato.detail?.values?.savePct,p=candidato.detail?.roles?.GK?.savePct;
+ if(Number.isFinite(p)&&Number.isFinite(v))return {usada:true,valor:v,percentil:p,texto:null};
+ const c=Number.isFinite(cartao?.savePct)&&cartao.source!=='FotMob';
+ return {usada:false,valor:null,percentil:null,texto:'Falta a % de defesas deste goleiro na fonte da nota. Por isso, gols evitados vale sozinho o peso que os dois dividiriam.'+(c?' O cartão mostra '+cartao.savePct.toLocaleString('pt-BR',{maximumFractionDigits:2})+'%, da '+cartao.source+'. A conta é a mesma, mas as duas fontes nem sempre contam o mesmo número de defesas; a nota não mistura fontes.':'')};
+}
+
 // Somente para dentro do "?" da projeção. O dono decidiu não mostrar margem na lista, no cartão nem na ficha.
 const METODOS={
  'V91-H1-exploratory':{rotulo:'Valor, idade, liga e desempenho',usaDesempenho:true,texto:'A conta usa o último valor de mercado, a idade, a liga, a posição e também minutos, gols e assistências.'},

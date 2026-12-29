@@ -31,11 +31,13 @@ export function contextualScore(candidate,role,target){
   const cv=Object.entries(mixed).reduce((s,[k,w])=>s+(Number.isFinite(pct[k])?w:0),0);if(cv>=.7)weights=mixed;else if(policy==='WMasked')return null;
  }
  // V178: a fonte não traz bolas longas certas para goleiros. A medida sai e o peso vai para as que têm dado.
- if(role==='GK'){delete weights.longPasses;const s=Object.values(weights).reduce((x,y)=>x+y,0);for(const k in weights)weights[k]/=s;}
+ if(role==='GK'){delete weights.longPasses;const s=Object.values(weights).reduce((x,y)=>x+y,0);for(const k in weights)weights[k]/=s;
+  // Decisão do autor: gols evitados divide o peso com % de defesas. Sem esse dado, fica com o peso todo.
+  if(Number.isFinite(pct.savePct))weights.savePct=weights.goalsPrevented=weights.goalsPrevented/2;}
  let coverage=0,score=0;const metrics=[];
  for(const [m,weight] of Object.entries(weights)){const p=pct[m];const observed=Number.isFinite(p);if(observed){coverage+=weight;score+=weight*p;}metrics.push({metric:m,weight,value:candidate.detail.values?.[m]??null,percentile:observed?p:null})}
  const from=opta[leagueOf(candidate.phase)],to=opta[target.league];if(coverage<.7||!Number.isFinite(from)||!Number.isFinite(to))return null;
- const factor=Math.min(1,from/to),neutralCorrection=candidate.neutralMissing&&role!=='GK'?Math.max(0,1-coverage)*50*factor:0;const measured=(role==='GK'?score/coverage:score)*factor+neutralCorrection,shrink=candidate.shortExposure?candidate.minutes/(candidate.minutes+1200):1,adjusted=50*factor+(measured-50*factor)*shrink;return {score:adjusted,rolePolicy:policy,rolePolicies:candidate.rolePolicies,neutralCorrection:neutralCorrection*shrink,exposureCorrection:adjusted-measured,shortExposure:candidate.shortExposure===true,lowerExposure:candidate.lowerExposure===true,coverage,factor,role,metrics,sourcePhase:candidate.phase,targetPhase:target.phase,source:candidate.source||'FotMob · avaliação por função',provisional:candidate.provisional===true};
+ const factor=Math.min(1,from/to),neutralCorrection=candidate.neutralMissing&&role!=='GK'?Math.max(0,1-coverage)*50*factor:0;const measured=(role==='GK'?score/coverage:score)*factor+neutralCorrection,shrink=candidate.shortExposure?candidate.minutes/(candidate.minutes+1200):1,adjusted=50*factor+(measured-50*factor)*shrink;return {score:adjusted,rolePolicy:policy,rolePolicies:candidate.rolePolicies,neutralCorrection:neutralCorrection*shrink,exposureCorrection:adjusted-measured,shortExposure:candidate.shortExposure===true,lowerExposure:candidate.lowerExposure===true,coverage,factor,role,metrics,sourcePhase:candidate.phase,targetPhase:target.phase,source:candidate.source||'FotMob · avaliação por função',provisional:candidate.provisional===true,...(role==='GK'?{semDefesas:!Number.isFinite(pct.savePct)}:{})};
 }
 // This function never widens the already eligible app pool. Pass the exact result of filterByMarketYear + age/role/league/club filters.
 export function rankFotmobV105(index,eligibleRows,{destination=null,role=null,mode='general',incumbent=null}={}){

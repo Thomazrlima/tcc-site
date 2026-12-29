@@ -52,6 +52,8 @@ def nota(c, funcao, alvo, neutro=None, encolher=None, ajustar_pesos=None, goleir
     if w is None: return None
     novo_gk = funcao == 'GK' and not goleiro_v177
     if novo_gk: w = {m: v for m, v in w.items() if m != 'longPasses'}; t = sum(w.values()); w = {m: v / t for m, v in w.items()}
+    # Metade do peso de gols evitados vai para % de defesas; sem esse dado, gols evitados fica com o peso todo.
+    if novo_gk and num(pct.get('savePct')): w['savePct'] = w['goalsPrevented'] = w['goalsPrevented'] / 2
     if ajustar_pesos: w = ajustar_pesos(w, funcao)
     cob = sum(v for m, v in w.items() if num(pct.get(m)))
     if cob < .7: return None

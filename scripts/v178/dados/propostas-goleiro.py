@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compara, sem aplicar, formas de limitar o peso de "gols evitados" no goleiro.  propostas-goleiro.py INDICE_DEPOIS.json FONTES"""
+"""Refaz a comparação que embasou a decisão do goleiro ("% defesas divide" é a opção aplicada) e a estabilidade entre torneios.  propostas-goleiro.py INDICE_DEPOIS.json FONTES"""
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
@@ -8,15 +8,13 @@ from scipy.stats import spearmanr
 B = json.loads(Path(sys.argv[1]).read_text()); tmp = abrir_fontes(sys.argv[2]); pa, ce = ler_censo(tmp); L = alvos_do_laboratorio(tmp); shutil.rmtree(tmp)
 nome = {r['key']: r for r in B['rows'] if r['key']}; C = {k: c for k, c in B['candidates'].items() if 'GK' in c['roles']}
 sport = next(t for t in B['destinations'].values() if str(t['clubId']) == '8718')
-for (f, j, t), e in ce.items():
-    if '_save_percentage' in e['s']: e['pd'] = e['s']['_save_percentage'][0]
 ref = collections.defaultdict(list)
 for k, e in ce.items():
-    if e['min'] >= 900 and 'GK' in e['funcoes'] and 'pd' in e: ref[k[0]].append(e['pd'])
+    if e['min'] >= 900 and 'GK' in e['funcoes'] and num(e['pd']): ref[k[0]].append(e['pd'])
 for v in ref.values(): v.sort()
 sem = 0
 for k, c in C.items():
-    e = ce[c['phase'], str(c['player']), str(c['team'])]; c['pd'] = percentil(ref[c['phase']], e['pd']) if 'pd' in e else None; sem += c['pd'] is None
+    e = ce[c['phase'], str(c['player']), str(c['team'])]; c['pd'] = c['detail']['roles']['GK'].get('savePct'); sem += c['pd'] is None
 print('goleiros', len(C), 'sem % de defesas na fonte', sem)
 
 
@@ -40,12 +38,12 @@ def g(c, modo):
     return media([media([media(v) for v in d.values()]) for d in lig.values()])
 
 
-modos = ['aplicada', 'passes herdam', 'teto 50', 'teto 40', '% defesas divide', 'minutos', 'teto 50 + minutos']
+modos = ['só sem bolas longas', '% defesas divide', 'passes herdam', 'teto 50', 'teto 40', 'minutos', 'teto 50 + minutos']
 R = {m: {k: g(c, m) for k, c in C.items()} for m in modos}
-assert all(abs(R['aplicada'][k] - C[k]['general']) < 1e-9 for k in C)
+assert all(abs(R['% defesas divide'][k] - C[k]['general']) < 1e-9 for k in C)
 for m in modos:
-    o = sorted(C, key=lambda k: -R[m][k]); d = [abs(R[m][k] - R['aplicada'][k]) for k in C]; w = valor(next(iter(C.values())), sport, m)[1]
-    print(f"\n{m}: peso no Sport {({a: round(100 * b, 1) for a, b in w.items()})}; mudança média {media(d):.1f}, máxima {max(d):.1f}; ordem parecida {spearmanr([R[m][k] for k in C], [R['aplicada'][k] for k in C]).statistic:.3f}; média {media(list(R[m].values())):.1f}")
+    o = sorted(C, key=lambda k: -R[m][k]); d = [abs(R[m][k] - R['só sem bolas longas'][k]) for k in C]; w = valor(next(iter(C.values())), sport, m)[1]
+    print(f"\n{m}: peso no Sport {({a: round(100 * b, 1) for a, b in w.items()})}; mudança média {media(d):.1f}, máxima {max(d):.1f}; ordem parecida {spearmanr([R[m][k] for k in C], [R['só sem bolas longas'][k] for k in C]).statistic:.3f}; média {media(list(R[m].values())):.1f}")
     print('  top 10:', '; '.join(f"{nome[k]['name']} {R[m][k]:.1f}" for k in o[:10] if k in nome))
     for q in ('Rossi', 'Everson', 'Gabriel Delfim'):
         for k in o:
@@ -71,6 +69,6 @@ for m in modos:
             return {n: percentil(R0[n], q['antes'][n]) for n in R0 if n in q['antes']}
         fa = next(k[0] for k, v in ce.items() if v is e); fb = next(k[0] for k, v in ce.items() if v is h)
         if 'goalsPrevented' not in e['antes'] or 'goalsPrevented' not in h['antes']: continue
-        def nt(q, fase): return valor(dict(phase=fase, minutes=q['min'], detail=dict(roles=dict(GK=pct(q, fase))), pd=percentil(ref[fase], q['pd']) if 'pd' in q else None), sport, m)[0]
+        def nt(q, fase): return valor(dict(phase=fase, minutes=q['min'], detail=dict(roles=dict(GK=pct(q, fase))), pd=percentil(ref[fase], q['pd']) if num(q['pd']) else None), sport, m)[0]
         x.append(nt(e, fa)); y.append(nt(h, fb)); z.append(h['antes']['goalsPrevented'])
     print(f"{m}: nota do 1º x nota do 2º torneio {spearmanr(x, y).statistic:.2f}; diferença média {media([abs(a - b) for a, b in zip(x, y)]):.1f} (n={len(x)})")

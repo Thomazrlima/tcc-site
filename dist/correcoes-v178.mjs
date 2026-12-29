@@ -1,8 +1,9 @@
-// V178, duas correções de cálculo:
+// V178, correções de cálculo e a nova nota do goleiro:
 // 1. gols, assistências, chances e grandes chances valem 0 quando a fonte cobre o atleta e ele não tem nenhuma.
 //    A fonte só lista quem tem 1 ou mais; até a V177 quem não aparecia era tratado como "sem dado".
 //    Sem cobertura da medida na fase ou sem minutos do atleta na fonte, o dado continua ausente.
-// 2. a nota geral do goleiro deixa de contar bolas longas certas, que a fonte não traz (ver fotmob-ranking-v178.mjs).
+// 2. a nota geral do goleiro deixa de contar bolas longas certas, que a fonte não traz, e divide o
+//    peso de gols evitados com a % de defesas (ver fotmob-ranking-v178.mjs).
 import {correcoes178} from './correcoes-v178-data.mjs';
 import {rankingTechnicalRecords as registros} from './profile-ranking-evidence-v133.mjs';
 const igual=(a,b)=>Number.isFinite(a)&&Number.isFinite(b)&&Math.abs(a-b)<1e-6;

@@ -54,11 +54,14 @@ gk = [l for l in g if l[0] in {r['id'] for r in B['rows'] if r['role'] == 'Goalk
 resumo = dict(contagens=conta(B), geral=res(d), goleiros=res([l[6] for l in gk]), linha=res([l[6] for l in so]), comZeroPreenchido=res([l[6] for l in com]), semZeroProprio=res([l[6] for l in g if not l[7]]), maiorQueda=linha(queda), maiorAlta=linha(alta), encaixes=dict(**res(v), combinacoesNovas=len(novos), conferidosComOMotor=conferidos), cartoesComGolsOuAssistenciasPreenchidos=cartao, sport=tops)
 destino = DADOS / 'docs/v178'; destino.mkdir(parents=True, exist_ok=True)
 lg = [[r['id'], r['name'], r['league'], r['minutes'], A['candidates'][r['key']]['general'], B['candidates'][r['key']]['general'], A['encaixes'][r['key'] + '|GK'][isport], B['encaixes'][r['key'] + '|GK'][isport]] for r in B['rows'] if r['key'] and 'GK' in B['candidates'][r['key']]['roles']]
+rel = json.loads((destino / 'correcoes-relatorio.json').read_text()); chave = {r['id'] + r['league']: r['key'] for r in B['rows'] if r['key']}
 pos = lambda i: {l[0] + l[2]: n for n, l in enumerate(sorted(lg, key=lambda l: -l[i]), 1)}
 pa, pd = pos(4), pos(5)
 with open(destino / 'goleiros-antes-depois.csv', 'w', newline='') as fh:
-    w = csv.writer(fh); w.writerow('id nome liga minutos geral_antes geral_depois encaixe_sport_antes encaixe_sport_depois ordem_antes ordem_depois'.split())
-    for l in sorted(lg, key=lambda l: -l[5]): w.writerow([*l[:4], *(f'{x:.2f}' for x in l[4:]), pa[l[0] + l[2]], pd[l[0] + l[2]]])
+    w = csv.writer(fh); w.writerow('id nome liga minutos geral_antes geral_depois encaixe_sport_antes encaixe_sport_depois ordem_antes ordem_depois geral_so_sem_bolas_longas defesas_pct percentil_defesas origem_defesas'.split())
+    for l in sorted(lg, key=lambda l: -l[5]):
+        k = chave[l[0] + l[2]]; v, q = B['candidates'][k]['detail']['values'], B['candidates'][k]['detail']['roles']['GK']
+        w.writerow([*l[:4], *(f'{x:.2f}' for x in l[4:]), pa[l[0] + l[2]], pd[l[0] + l[2]], f"{rel['goleiroSoSemBolasLongas'][k]:.2f}", *((f"{v['savePct']:.1f}", f"{q['savePct']:.1f}") if num(q.get('savePct')) else ('', '')), rel['origemDefesasPorGoleiro'][k]])
 print('goleiros', len(lg))
 with open(destino / 'mudancas-por-atleta.csv', 'w', newline='') as fh:
     w = csv.writer(fh); w.writerow('id nome liga funcao antes depois diferenca zeros_preenchidos'.split())
