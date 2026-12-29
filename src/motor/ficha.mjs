@@ -19,7 +19,7 @@ export function lerLinha(botao){
  const nota=linha.querySelector('.score-trigger');
  if(nota){r.nota=(texto(nota.querySelector('span')).match(/\d+(?:[.,]\d+)?/)||[''])[0];r.faixa=nota.dataset.scoreBand||'';r.rotuloNota=texto(nota.querySelector(':scope > small'))}
  if(linha.matches('tr')){
-  r.posicao=texto(linha.cells[2]);
+  r.posicao=texto(linha.cells[2].firstChild);
   for(const c of linha.querySelectorAll('td[data-label]')){
    const k=c.dataset.label;
    if(ROTULOS[k])r.numeros[ROTULOS[k]]=texto(c);
@@ -38,11 +38,11 @@ export const blocoVazio=(titulo,tipo='card')=>'<div class="panel wide" data-carr
 export const abas=ativa=>'<div class="profile-tabs"><div class="profile-tab-list" aria-label="Seções da ficha">'+ABAS.map(([k,v])=>'<button type="button" data-profile-tab="'+k+'" aria-pressed="'+(k===ativa)+'" class="'+(k===ativa?'on':'')+'">'+v+'</button>').join('')+'</div></div>';
 export function esqueleto(r,aba='overview'){
  const n=Object.entries(r.numeros),valor=x=>x&&x!=='—'?'<b>'+esc(x)+'</b>':'';
- const temporada='<div class="panel wide season-summary"><h3>'+(n.length?'Temporada 2026':'Temporada')+'</h3><div class="season-stats">'+['Jogos','Minutos','Gols','Assistências'].map(k=>'<div class="stat">'+(r.numeros[k]?'<b>'+esc(r.numeros[k])+'</b>':linhaVazia(1))+'<span>'+k+'</span></div>').join('')+'</div></div>';
+ const temporada='<div class="panel wide season-summary"><h3>'+(n.length?'Temporada 2026':'Temporada')+'</h3><div class="season-stats">'+['Jogos','Minutos','Gols','Assistências'].slice(0,/Goleiro/.test(r.posicao)?2:4).map(k=>'<div class="stat">'+(r.numeros[k]?'<b>'+esc(r.numeros[k])+'</b>':linhaVazia(1))+'<span>'+k+'</span></div>').join('')+'</div></div>';
  const mercado='<div class="panel wide valuation-summary"><h3>Valor de mercado</h3><div class="latest-value"><small>'+esc(r.data)+'</small>'+(valor(r.valor)||linhaVazia(1))+'</div>'+(r.projecao&&r.projecao!=='—'?'<div class="money-line projected"><span>Projeção jun/27</span><strong>'+esc(r.projecao)+'</strong></div>':'')+'</div>';
  const nota=r.nota?'<section class="panel wide club-fit-profile"><div class="club-fit-primary"><b>'+esc(r.rotuloNota||'Nota')+'</b><strong data-score-band="'+esc(r.faixa)+'">'+esc(r.nota)+'</strong></div></section>':'';
  const corpo={overview:temporada+mercado+nota+blocoVazio('Desempenho técnico')+blocoVazio('Evolução da produção','chart')+blocoVazio('Histórico de temporadas'),stats:temporada+blocoVazio('Desempenho técnico'),history:blocoVazio('Gols e assistências','chart')+blocoVazio('Trajetória por temporada e liga'),market:mercado+blocoVazio('Evolução do valor de mercado','chart'),injury:blocoVazio('Lesões e afastamentos reportados'),method:blocoVazio('Procedência e cálculo')}[aba];
- return '<div class="player-hero">'+(r.avatar||'<span class="avatar skeleton skeleton-avatar" aria-hidden="true"></span>')+'<div><span class="crumb">FICHA DO ATLETA</span><h1>'+(r.nome?esc(r.nome):'Carregando atleta')+'</h1><div class="club-line">'+(r.clube||linhaVazia(1))+'</div>'+r.divisao+(r.posicao?'<span class="role-pill">'+esc(r.posicao)+'</span>':'')+'</div><div class="hero-value"><span>RECORTE DA FICHA</span>'+linhaVazia(2)+'</div></div>'
+ return '<div class="player-hero">'+(r.avatar||'<span class="avatar skeleton skeleton-avatar" aria-hidden="true"></span>')+'<div><span class="crumb">FICHA DO JOGADOR</span><h1>'+(r.nome?esc(r.nome):'Carregando jogador')+'</h1><div class="club-line">'+(r.clube||linhaVazia(1))+'</div>'+r.divisao+(r.posicao?'<span class="role-pill">'+esc(r.posicao)+'</span>':'')+'</div><div class="hero-value"><span>RECORTE DA FICHA</span>'+linhaVazia(2)+'</div></div>'
  +'<div class="profile-meta" id="athleteBio">'+['Nascimento','Altura','Peso','Pé dominante','Nacionalidade'].map(k=>'<div><small>'+k+'</small>'+linhaVazia(1)+'</div>').join('')+'</div>'+abas(aba)+'<div class="profile-grid '+aba+'">'+corpo+'</div><p class="sr-only" role="status">Carregando a ficha completa'+(r.nome?' de '+esc(r.nome):'')+'.</p>';
 }
 export const aviso=(titulo,detalhe)=>'<div class="panel wide empty-result ficha-aviso" role="alert"><h3>'+esc(titulo)+'</h3><p>'+esc(detalhe)+'</p><button type="button" class="primary" data-ficha-tentar>Tentar novamente</button></div>';

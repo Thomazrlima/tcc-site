@@ -30,7 +30,7 @@ const achar=n=>[path.join(PRIV,n),path.join(PUB,n)].find(f=>fs.existsSync(f));
 
 /* 1. Documentos de inicialização: os mesmos da V154, mais os dois que a V177 embutia no motor. */
 const antigos=[1,2,3].map(i=>JSON.parse(gunzipSync(fs.readFileSync(path.join(PRIV,`startup-v154-${i}.json.gz`)))));
-const EXTRAS=['score-recovery-v142.json','season-general-v140.json'],documentos=new Map();
+const EXTRAS=['score-recovery-v142.json','season-general-v140.json','pe-dominante-v178.json'],documentos=new Map();
 for(const p of antigos)for(const [k,v] of Object.entries(p)){
  const f=achar(k);garantir(f,'Sem arquivo individual para o fallback: '+k);
  garantir(JSON.stringify(json(f))===JSON.stringify(v),'Pacote V154 diverge do arquivo individual: '+k);
@@ -56,11 +56,11 @@ function extrair(nome,texto){
  return out+texto.slice(i);
 }
 const resolver=separar=>({name:'fontes',setup(b){
- b.onResolve({filter:/^motor:dados$/},()=>({path:'dados',namespace:'motor'}));
+ b.onResolve({filter:/^motor:(dados|extra)$/},a=>({path:a.path.slice(6),namespace:'motor'}));
  b.onResolve({filter:/^dompurify$/},()=>({path:path.join(MODULOS,'dompurify/dist/purify.es.mjs')}));
- b.onResolve({filter:/^\.\//},a=>{if(/engine-(fallback-)?v178/.test(a.path))return {external:true};const n=a.path.slice(2),f=[path.join(FONTE,n),path.join(PRIV,n),path.join(PUB,n)].find(x=>fs.existsSync(x));return f?{path:f}:{errors:[{text:'Módulo ausente '+n}]}});
+ b.onResolve({filter:/^\.\//},a=>{if(/(engine-(fallback-)?|shell-extra-)v178/.test(a.path))return {external:true};const n=a.path.slice(2),f=[path.join(FONTE,n),path.join(PRIV,n),path.join(PUB,n)].find(x=>fs.existsSync(x));return f?{path:f}:{errors:[{text:'Módulo ausente '+n}]}});
  b.onLoad({filter:/\.mjs$/},a=>{if(!separar||a.path.startsWith(FONTE)||a.path.startsWith(MODULOS))return;return {contents:extrair(path.basename(a.path),fs.readFileSync(a.path,'utf8')),loader:'js'}});
- b.onLoad({filter:/.*/,namespace:'motor'},()=>({contents:dadosDoShell(),loader:'js'}));
+ b.onLoad({filter:/.*/,namespace:'motor'},a=>({contents:dadosDoShell()[a.path],loader:'js'}));
 }});
 async function empacotar(entrada,pacotes,extra={}){
  const r=await esbuild.build({entryPoints:[path.join(FONTE,entrada)],bundle:true,format:'esm',minify:true,write:false,target:'es2022',legalComments:'eof',charset:'utf8',plugins:[resolver(pacotes)],absWorkingDir:RAIZ,...extra});
@@ -92,15 +92,16 @@ for(const f of [...new Set(sob)].sort()){const b=gz(JSON.stringify(json(achar(f)
 /* 5. Shell com telas, busca e a lista de fichas prontas que correspondem exatamente a este motor. */
 const versao=sha(motor+JSON.stringify(PACOTES)+somaSob.digest('hex'));
 const semOcultar=o=>JSON.parse(JSON.stringify(o).replaceAll(' style=\\"visibility: hidden;\\"',''));
-const telas=semOcultar(json(path.join(SRC,'shell-telas-v177.json'))),busca=semOcultar(json(path.join(SRC,'shell-busca-v177.json')));
+const telas=semOcultar(json(path.join(SRC,'shell-telas-v178.json'))),busca=semOcultar(json(path.join(SRC,'shell-busca-v178.json')));
 function dadosDoShell(){
  const f=path.join(SRC,`fichas-${V}.json`),i=fs.existsSync(f)?json(f):null,ok=i?.versao===versao;
  if(!ok)avisos.push('Fichas prontas ausentes ou de outro motor: o shell usará skeletons. Rode com --fichas.');
  const b64=v=>JSON.stringify(gz(JSON.stringify(v)).toString('base64'));
- return `export const BUILD=${JSON.stringify(V+'-'+versao)},PACOTES=${JSON.stringify(PACOTES)},FICHAS=new Set(${JSON.stringify(ok?i.chaves:[])}),TELAS=${b64(telas)},BUSCA=${b64(busca)};`;
+ const {views:{board,...outras},saved}=telas;
+ return {dados:`export const BUILD=${JSON.stringify(V+'-'+versao)},PACOTES=${JSON.stringify(PACOTES)},FICHAS=new Set(${JSON.stringify(ok?i.chaves:[])}),PRANCHETA=${b64(board)},SALVO=${JSON.stringify(saved)};`,extra:`export const TELAS=${b64(outras)},BUSCA=${b64(busca)};`};
 }
 escrever(`engine-${V}.mjs`,motor);escrever(`engine-fallback-${V}.mjs`,reserva);
-const gerarShell=async()=>{const s=await empacotar('shell.js',false);escrever(`shell-${V}.mjs`,s);return s};
+const gerarShell=async()=>{const s=await empacotar('shell.js',false);escrever(`shell-${V}.mjs`,s);escrever(`shell-extra-${V}.mjs`,await empacotar('extra.js',false));return s};
 let shell=await gerarShell();
 if(process.argv.includes('--fichas')){
  execFileSync('python3',[path.join(RAIZ,'scripts/gerar-fichas.py'),versao],{stdio:'inherit',env:{...process.env,HALFTIME_DADOS_DIR:DADOS}});

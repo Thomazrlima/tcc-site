@@ -1330,23 +1330,9 @@
   "motivo": "Taxa por 90 minutos sempre escrita \" /90\". \"Valor\" era valor de mercado."
  },
  {
-  "arquivo_fonte": "app-v177.mjs",
-  "de": "'Percentil gols'",
-  "para": "'Percentil de gols'",
-  "ocorrencias": 1,
-  "motivo": "Rótulo por extenso."
- },
- {
   "arquivo_fonte": "engine-fallback-src-v177.mjs",
   "de": "'Percentil gols'",
   "para": "'Percentil de gols'",
-  "ocorrencias": 1,
-  "motivo": "Rótulo por extenso."
- },
- {
-  "arquivo_fonte": "app-v177.mjs",
-  "de": "'Percentil assist.'",
-  "para": "'Percentil de assistências'",
   "ocorrencias": 1,
   "motivo": "Rótulo por extenso."
  },
@@ -1905,10 +1891,10 @@
  },
  {
   "arquivo_fonte": "app-v177.mjs",
-  "de": "import {rank,leagues} from './rank.mjs';",
-  "para": "import {rank,leagues} from './rank.mjs';import {paisPt,fontePt,faseNome,setorNome,campoPt,contagem} from './rotulos-v178.mjs';",
+  "de": "import {contagem,melhorQue,maisQue} from './rotulos-v178.mjs';",
+  "para": "import {paisPt,fontePt,faseNome,setorNome,campoPt,contagem,melhorQue,maisQue} from './rotulos-v178.mjs';",
   "ocorrencias": 1,
-  "motivo": "Módulo novo com rótulos em português."
+  "motivo": "Rótulos usados pelas trocas."
  },
  {
   "arquivo_fonte": "engine-fallback-src-v177.mjs",

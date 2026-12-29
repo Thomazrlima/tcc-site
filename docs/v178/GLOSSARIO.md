@@ -49,7 +49,7 @@ Abreviações só em coluna estreita: Assist., Min., Def., % defesas.
 | Taxa | espaço antes da barra | 3,7 /90 |
 | Por partida | por extenso | 15,3 /jogo |
 | Percentual | sem espaço; nunca após valor ausente | 75,51% |
-| Percentil | P + número | P98 |
+| Percentil na tela | “melhor que N%”; “mais que N%” quando ter mais não é ser melhor | melhor que 98% |
 | Número ausente | travessão, nunca zero | — |
 | Texto ausente | "Não disponível" | |
 | Sem evidência para nota | "Sem nota" | |
