@@ -2,11 +2,19 @@
 #ht-motion-intro{position:fixed;inset:0;z-index:120;pointer-events:none;isolation:isolate;--ht-coral:#f04421}
 #ht-motion-intro-bg{position:absolute;inset:0;background:#121318}
 #ht-motion-logo{position:absolute;left:50%;top:50%;width:min(320px,72vw);height:auto;transform:translate(-50%,-56%);overflow:visible;will-change:transform}
-#ht-motion-logo .ht-arrow{transform-box:view-box;transform-origin:24px 190px;animation:ht-arrow 1.25s cubic-bezier(.35,.1,.25,1) infinite}
-@keyframes ht-arrow{0%,100%{transform:none}18%{transform:scale(.91,.91)}44%{transform:translate(17px,-22px) scale(1.14,1.18)}68%{transform:scale(.96,.95)}84%{transform:none}}
+/* A continuous elastic movement. Matched transform functions avoid matrix jumps
+   between keyframes and keep the wordmark, detached dot and arrow anchor intact. */
+#ht-motion-logo .ht-arrow{transform-box:view-box;transform-origin:24px 190px;will-change:transform;animation:ht-arrow 1.52s cubic-bezier(.42,0,.32,1) infinite}
+@keyframes ht-arrow{
+ 0%,100%{transform:translate(0,0) scale(1,1)}
+ 19%{transform:translate(-2px,2px) scale(.94,.94)}
+ 43%{transform:translate(8px,-12px) scale(1.10,1.13)}
+ 65%{transform:translate(-1px,1px) scale(.985,.98)}
+ 83%{transform:translate(0,0) scale(1.005,1.008)}
+}
 #ht-motion-intro .ht-goal-loader{position:absolute;left:50%;top:calc(50% + min(65px,17vw));width:196px;height:58px;transform:translateX(-50%)}
-#ht-motion-intro.ht-docking .ht-arrow{animation:none;transform:none}
-#ht-motion-intro.ht-docking .ht-goal-loader{opacity:0;transition:opacity 110ms}
+#ht-motion-intro.ht-docking .ht-arrow{animation:none}
+#ht-motion-intro.ht-docking .ht-goal-loader{opacity:0;transition:opacity 240ms ease-out}
 html.ht-motion-opening .halftime-brand .halftime-lockup{visibility:hidden}
 html.boot-error #ht-motion-intro{display:none!important}
 html.boot-error.ht-motion-opening .halftime-brand .halftime-lockup{visibility:visible}

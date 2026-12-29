@@ -44,16 +44,24 @@ with sync_playwright() as p:
         route.continue_()
     page.route("**/fichas-v178/*.json.gz", delay_profile)
     page.add_init_script("""document.addEventListener('DOMContentLoaded', () => {
-      window.__motionTest = { goal: false, opening: !!document.querySelector('#ht-motion-intro') };
+      window.__motionTest = { goal: false, opening: !!document.querySelector('#ht-motion-intro'), docked: false, layoutStable: true };
       new MutationObserver(() => {
         if (document.querySelector('#profileContent .ht-goal-loader')) window.__motionTest.goal = true;
-      }).observe(document.body, {subtree: true, childList: true});
+        const logo = document.querySelector('#ht-motion-intro.ht-docking #ht-motion-logo');
+        if (logo) {
+          window.__motionTest.docked = true;
+          // The transform uses a stable layout box, not animated dimensions or positions.
+          window.__motionTest.layoutStable &&= !logo.style.left && !logo.style.top && !logo.style.width;
+        }
+      }).observe(document.body, {subtree: true, childList: true, attributes: true, attributeFilter: ['class']});
     })""")
     page.goto(base)
     page.wait_for_function("!document.querySelector('main').hidden", timeout=30000)
     page.wait_for_function("!document.querySelector('#ht-motion-intro') && !document.documentElement.classList.contains('ht-motion-opening')", timeout=30000)
     assert page.locator(".halftime-lockup").first.is_visible(), "logo não encaixou no cabeçalho"
     assert page.evaluate("window.__motionTest.opening"), "abertura não foi montada"
+    assert page.evaluate("window.__motionTest.docked && window.__motionTest.layoutStable"), "encaixe da logo mudou a caixa de layout"
+    assert page.evaluate("performance.getEntriesByName('motion:intro:docking').length===1"), "encaixe não executou exatamente uma vez"
     assert not page.locator('#boardChips').is_visible(), "chips do campo voltaram"
     assert not page.locator('#board #fillNote p.fora-lista').is_visible(), "aviso do elenco voltou ao campo tático"
     assert not page.locator('#board #clubRankBrief>.rank-coverage').is_visible(), "aviso de cobertura voltou"
