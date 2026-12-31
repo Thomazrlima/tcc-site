@@ -1,5 +1,10 @@
 # Halftime — Inteligência de mercado no futebol
 
+<p align="center">
+  <a href="docs/trailer/halftime-trailer.mp4"><img src="docs/trailer/halftime-trailer.webp" width="540" alt="Trailer do Halftime: monte o time, vire o jogo"></a>
+</p>
+<p align="center"><a href="docs/trailer/halftime-trailer.mp4"><b>▶ Assistir com som (45 s)</b></a><br><sub>Os números do vídeo são ilustrativos.</sub></p>
+
 Aplicação de triagem, não ferramenta de negociação nem recomendação definitiva. Consulta por temporada de 2020 a 2026, com cobertura técnica e financeira variável por liga. O arquivo `dist/data.json` é derivado e deve ser regenerado com os insumos descritos em `dist/manifest.json`.
 
 ## Rodar o site
